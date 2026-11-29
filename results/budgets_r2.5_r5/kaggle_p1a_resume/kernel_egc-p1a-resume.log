@@ -1,0 +1,118 @@
+[{"stream_name":"stderr","time":7.80267912,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.802718592,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.802724672,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.802729171,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.434961409,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.434989694,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.434994381,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.434998092,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":12.490751442,"data":"scripts: ['bl1_condensation.py', 'bl2_features.py', 'bl3_pseudolabels.py', 'bl_common.py', 'queue_driver.py', 'run_settings.py', 'stream_egc.py']\n"}
+,{"stream_name":"stdout","time":13.378264629,"data":"resuming from /kaggle/input/notebooks/adhavansv02/egc-p1a-budgets/results\n"}
+,{"stream_name":"stdout","time":29.583248314,"data":"GPU 0: Tesla T4 14.6 GB\n"}
+,{"stream_name":"stdout","time":29.583279299,"data":"GPU 1: Tesla T4 14.6 GB\n"}
+,{"stream_name":"stdout","time":29.583284001,"data":"torch 2.11.0+cu130 | RAM 31 GB\n"}
+,{"stream_name":"stdout","time":87.367290801,"data":"Downloading http://snap.stanford.edu/ogb/data/nodeproppred/arxiv.zip\n"}
+,{"stream_name":"stdout","time":87.367322672,"data":"Extracting /tmp/bl_data/arxiv.zip\n"}
+,{"stream_name":"stdout","time":87.367327914,"data":"Loading necessary files...\n"}
+,{"stream_name":"stdout","time":87.367332548,"data":"This might take a while.\n"}
+,{"stream_name":"stdout","time":87.367337142,"data":"Processing graphs...\n"}
+,{"stream_name":"stdout","time":87.367341603,"data":"Converting graphs into PyG objects...\n"}
+,{"stream_name":"stdout","time":87.36734611,"data":"Saving...\n"}
+,{"stream_name":"stdout","time":87.367350497,"data":"ogbn-arxiv-real 169343 nodes\n"}
+,{"stream_name":"stdout","time":87.367355054,"data":"  1.0 min\n"}
+,{"stream_name":"stdout","time":308.604631562,"data":"This will download 1.38GB. Will you proceed? (y/N)\n"}
+,{"stream_name":"stdout","time":308.604674119,"data":"Downloading http://snap.stanford.edu/ogb/data/nodeproppred/products.zip\n"}
+,{"stream_name":"stdout","time":308.604682129,"data":"Extracting /tmp/bl_data/products.zip\n"}
+,{"stream_name":"stdout","time":308.604687625,"data":"Loading necessary files...\n"}
+,{"stream_name":"stdout","time":308.604692551,"data":"This might take a while.\n"}
+,{"stream_name":"stdout","time":308.604697474,"data":"Processing graphs...\n"}
+,{"stream_name":"stdout","time":308.604720529,"data":"Converting graphs into PyG objects...\n"}
+,{"stream_name":"stdout","time":308.604725624,"data":"Saving...\n"}
+,{"stream_name":"stdout","time":308.604730119,"data":"ogbn-products 2449029 nodes\n"}
+,{"stream_name":"stdout","time":308.604735009,"data":"  3.7 min\n"}
+,{"stream_name":"stdout","time":308.623829235,"data":"gpu0 on GPU 0: arxiv B3 r0.05\n"}
+,{"stream_name":"stdout","time":308.623854062,"data":"gpu1 on GPU 1: products B3 none-ens-oracle r0.025, products B3 experts r0.025\n"}
+,{"stream_name":"stdout","time":368.658099127,"data":"09:23 0.1 h\n"}
+,{"stream_name":"stdout","time":368.856547721,"data":"  gpu0   arxiv B3 r0.05                     running on GPU 0\n"}
+,{"stream_name":"stdout","time":368.856608528,"data":"  gpu1   products B3 none-ens-oracle r0.025 running on GPU 1\n"}
+,{"stream_name":"stdout","time":368.856614645,"data":"  gpu1   products B3 experts r0.025         waiting\n"}
+,{"stream_name":"stdout","time":2168.66577121,"data":"09:53 0.6 h\n"}
+,{"stream_name":"stdout","time":2168.861906112,"data":"  gpu0   arxiv B3 r0.05                     running on GPU 0\n"}
+,{"stream_name":"stdout","time":2168.86196829,"data":"  gpu1   products B3 none-ens-oracle r0.025 running on GPU 1\n"}
+,{"stream_name":"stdout","time":2168.861974504,"data":"  gpu1   products B3 experts r0.025         waiting\n"}
+,{"stream_name":"stdout","time":3968.670347979,"data":"10:23 1.1 h\n"}
+,{"stream_name":"stdout","time":3968.867713642,"data":"  gpu0   arxiv B3 r0.05                     running on GPU 0\n"}
+,{"stream_name":"stdout","time":3968.8677493,"data":"  gpu1   products B3 none-ens-oracle r0.025 running on GPU 1\n"}
+,{"stream_name":"stdout","time":3968.867754671,"data":"  gpu1   products B3 experts r0.025         waiting\n"}
+,{"stream_name":"stdout","time":5768.676101685,"data":"10:53 1.6 h\n"}
+,{"stream_name":"stdout","time":5768.873575815,"data":"  gpu0   arxiv B3 r0.05                     finished\n"}
+,{"stream_name":"stdout","time":5768.873613294,"data":"  gpu1   products B3 none-ens-oracle r0.025 running on GPU 1\n"}
+,{"stream_name":"stdout","time":5768.873617533,"data":"  gpu1   products B3 experts r0.025         waiting\n"}
+,{"stream_name":"stdout","time":7568.685150785,"data":"11:23 2.1 h\n"}
+,{"stream_name":"stdout","time":7568.881827839,"data":"  gpu0   arxiv B3 r0.05                     finished\n"}
+,{"stream_name":"stdout","time":7568.88186216,"data":"  gpu1   products B3 none-ens-oracle r0.025 FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_none-ens-oracle_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":7568.88186814,"data":"  gpu1   products B3 experts r0.025         running on GPU 1\n"}
+,{"stream_name":"stdout","time":9368.689727171,"data":"11:53 2.6 h\n"}
+,{"stream_name":"stdout","time":9368.887233818,"data":"  gpu0   arxiv B3 r0.05                     finished\n"}
+,{"stream_name":"stdout","time":9368.887284695,"data":"  gpu1   products B3 none-ens-oracle r0.025 FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_none-ens-oracle_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":9368.887292042,"data":"  gpu1   products B3 experts r0.025         running on GPU 1\n"}
+,{"stream_name":"stdout","time":11168.698282527,"data":"12:23 3.1 h\n"}
+,{"stream_name":"stdout","time":11168.896276422,"data":"  gpu0   arxiv B3 r0.05                     finished\n"}
+,{"stream_name":"stdout","time":11168.89631746,"data":"  gpu1   products B3 none-ens-oracle r0.025 FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_none-ens-oracle_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":11168.89632273,"data":"  gpu1   products B3 experts r0.025         running on GPU 1\n"}
+,{"stream_name":"stdout","time":12368.905096135,"data":"  gpu0   arxiv B3 r0.05                     finished\n"}
+,{"stream_name":"stdout","time":12368.905152891,"data":"  gpu1   products B3 none-ens-oracle r0.025 FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_none-ens-oracle_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":12368.905160421,"data":"  gpu1   products B3 experts r0.025         FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_experts_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":12368.975296734,"data":"saved results_small.zip\n"}
+,{"stream_name":"stdout","time":12369.216179666,"data":"ogbn-arxiv-real_bl1_raw_scarce_k1_r0.025_per_period_sel-valid_nofull_T  DONE evo                     54.98\n"}
+,{"stream_name":"stdout","time":12369.216256252,"data":"ogbn-arxiv-real_bl1_raw_scarce_k1_r0.025_per_period_sel-valid_nofull_T  DONE frozen_cond              7.84\n"}
+,{"stream_name":"stdout","time":12369.2162612,"data":"ogbn-arxiv-real_bl1_raw_scarce_k1_r0.025_per_period_sel-valid_nofull_T  DONE scratch                 54.98\n"}
+,{"stream_name":"stdout","time":12369.216263878,"data":"ogbn-arxiv-real_bl2_all_scarce_k1_r0.025_per_period_sel-valid_nofull_T  DONE deepwalk_cond           51.07\n"}
+,{"stream_name":"stdout","time":12369.216266458,"data":"ogbn-arxiv-real_bl2_all_scarce_k1_r0.025_per_period_sel-valid_nofull_T  DONE degree_cond             20.34\n"}
+,{"stream_name":"stdout","time":12369.216269057,"data":"ogbn-arxiv-real_bl2_all_scarce_k1_r0.025_per_period_sel-valid_nofull_T  DONE fastrp_cond             28.22\n"}
+,{"stream_name":"stdout","time":12369.21627162,"data":"ogbn-arxiv-real_bl2_all_scarce_k1_r0.025_per_period_sel-valid_nofull_T  DONE fuse_cond               35.11\n"}
+,{"stream_name":"stdout","time":12369.216274121,"data":"ogbn-arxiv-real_bl2_all_scarce_k1_r0.025_per_period_sel-valid_nofull_T  DONE lp                      46.12\n"}
+,{"stream_name":"stdout","time":12369.216276603,"data":"ogbn-arxiv-real_bl2_all_scarce_k1_r0.025_per_period_sel-valid_nofull_T  DONE raw_cond                54.98\n"}
+,{"stream_name":"stdout","time":12369.216279164,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid_nof  DONE cond_gcn_cond           57.89\n"}
+,{"stream_name":"stdout","time":12369.216281639,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid_nof  DONE cond_proto_cond         54.81\n"}
+,{"stream_name":"stdout","time":12369.216284107,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid_nof  DONE ensemble_cond           57.87\n"}
+,{"stream_name":"stdout","time":12369.216286602,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid_nof  DONE lp_cond                 54.84\n"}
+,{"stream_name":"stdout","time":12369.216289152,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid_nof  DONE ls_cond                 56.65\n"}
+,{"stream_name":"stdout","time":12369.216291642,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid_nof  DONE none_cond               54.98\n"}
+,{"stream_name":"stdout","time":12369.216294121,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid_nof  DONE oracle_cond             59.96\n"}
+,{"stream_name":"stdout","time":12369.21629661,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.05_per_period_sel-valid_nofu  DONE cond_gcn_cond           58.58\n"}
+,{"stream_name":"stdout","time":12369.216299146,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.05_per_period_sel-valid_nofu  DONE cond_proto_cond         55.67\n"}
+,{"stream_name":"stdout","time":12369.216301649,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.05_per_period_sel-valid_nofu  DONE ensemble_cond           58.86\n"}
+,{"stream_name":"stdout","time":12369.216305245,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.05_per_period_sel-valid_nofu  DONE lp_cond                 54.85\n"}
+,{"stream_name":"stdout","time":12369.216307798,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.05_per_period_sel-valid_nofu  DONE ls_cond                 56.74\n"}
+,{"stream_name":"stdout","time":12369.216310346,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.05_per_period_sel-valid_nofu  DONE none_cond               54.98\n"}
+,{"stream_name":"stdout","time":12369.216312964,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.05_per_period_sel-valid_nofu  DONE oracle_cond             61.01\n"}
+,{"stream_name":"stdout","time":12369.21631549,"data":"ogbn-products_bl1_raw_scarce_k1_r0.025_per_period_sel-valid10_nofull_T  DONE evo                     53.29\n"}
+,{"stream_name":"stdout","time":12369.216320832,"data":"ogbn-products_bl1_raw_scarce_k1_r0.025_per_period_sel-valid10_nofull_T  DONE frozen_cond             13.10\n"}
+,{"stream_name":"stdout","time":12369.216323403,"data":"ogbn-products_bl1_raw_scarce_k1_r0.025_per_period_sel-valid10_nofull_T  DONE scratch                 53.29\n"}
+,{"stream_name":"stdout","time":12369.216326272,"data":"tmall_bl1_fuse_scarce_k5_r0.025_per_period_sel-valid_nofull_T20_s1      DONE evo                     25.40\n"}
+,{"stream_name":"stdout","time":12369.216328941,"data":"tmall_bl1_fuse_scarce_k5_r0.025_per_period_sel-valid_nofull_T20_s1      DONE frozen_cond             27.99\n"}
+,{"stream_name":"stdout","time":12369.216331422,"data":"tmall_bl1_fuse_scarce_k5_r0.025_per_period_sel-valid_nofull_T20_s1      DONE scratch                 25.40\n"}
+,{"stream_name":"stdout","time":12369.21633387,"data":"ogbn-products_bl2_deepwalk_dw4x10_scarce_k1_r0.025_per_period_sel-vali  DONE deepwalk_cond           62.77\n"}
+,{"stream_name":"stdout","time":12369.216336333,"data":"ogbn-products_bl2_deepwalk_dw4x10_scarce_k1_r0.025_per_period_sel-vali  DONE lp                      56.74\n"}
+,{"stream_name":"stdout","time":12369.216338861,"data":"ogbn-products_bl2_fuse_scarce_k1_r0.025_per_period_sel-valid10_nofull_  DONE fuse_cond               38.30\n"}
+,{"stream_name":"stdout","time":12369.216341343,"data":"ogbn-products_bl2_fuse_scarce_k1_r0.025_per_period_sel-valid10_nofull_  DONE lp                      56.74\n"}
+,{"stream_name":"stdout","time":12369.216343785,"data":"ogbn-products_bl2_raw-fastrp-degree_scarce_k1_r0.025_per_period_sel-va  DONE degree_cond             11.57\n"}
+,{"stream_name":"stdout","time":12369.216346233,"data":"ogbn-products_bl2_raw-fastrp-degree_scarce_k1_r0.025_per_period_sel-va  DONE fastrp_cond             32.83\n"}
+,{"stream_name":"stdout","time":12369.216348774,"data":"ogbn-products_bl2_raw-fastrp-degree_scarce_k1_r0.025_per_period_sel-va  DONE lp                      56.74\n"}
+,{"stream_name":"stdout","time":12369.216351225,"data":"ogbn-products_bl2_raw-fastrp-degree_scarce_k1_r0.025_per_period_sel-va  DONE raw_cond                53.27\n"}
+,{"stream_name":"stdout","time":12369.21635367,"data":"ogbn-products_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid10_ch-    86 cond_gcn_cond           52.99\n"}
+,{"stream_name":"stdout","time":12369.216356397,"data":"ogbn-products_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid10_ch-    86 cond_proto_cond         33.99\n"}
+,{"stream_name":"stdout","time":12369.21635899,"data":"ogbn-products_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid10_ch-    86 lp_cond                 55.06\n"}
+,{"stream_name":"stdout","time":12369.216361461,"data":"ogbn-products_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid10_ch-    79 ensemble_cond           52.28\n"}
+,{"stream_name":"stdout","time":12369.216363916,"data":"ogbn-products_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid10_ch-    79 none_cond               51.22\n"}
+,{"stream_name":"stdout","time":12369.216366382,"data":"ogbn-products_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid10_ch-    79 oracle_cond             66.77\n"}
+,{"stream_name":"stderr","time":12372.512280472,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":12372.512311939,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":12372.684394009,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":12372.684422829,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":12373.473185553,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":12373.558025562,"data":"[NbConvertApp] Writing 24059 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":12376.10741195,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":12376.658402567,"data":"[NbConvertApp] Writing 331708 bytes to __results__.html\n"}
+]

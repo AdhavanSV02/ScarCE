@@ -1,0 +1,77 @@
+{
+ "args": {
+  "data": "/tmp/bl_data",
+  "results": "/kaggle/working/results/bl2",
+  "split": "per_period",
+  "T": 100,
+  "k_labels": 1,
+  "topup": true,
+  "reduction_rate": 0.001,
+  "warmup_frac": 0.2,
+  "tune": true,
+  "tune_runs": 1,
+  "tune_select_every": 10,
+  "select": "valid",
+  "select_every": 10,
+  "epochs": 300,
+  "hidden": 128,
+  "lr": 0.01,
+  "wd": 0.0005,
+  "eval_runs": 3,
+  "eval_every": 10,
+  "gpu": 0,
+  "full_device": "auto",
+  "threads": 0,
+  "list": false,
+  "features": [
+   "raw",
+   "fastrp",
+   "degree"
+  ],
+  "checkpoint_every": 5,
+  "no_full": true,
+  "dw_walks": 10,
+  "dw_walk_len": 20,
+  "device": "cuda:0",
+  "dataset": "ogbn-products",
+  "arrival": "random",
+  "t_warmup": 20,
+  "gecc_default": {
+   "alpha": 0.1,
+   "beta": 0.0,
+   "gamma": 0.9
+  },
+  "gecc_fixed": {
+   "fuzziness": 1.0,
+   "depth": 2
+  },
+  "gecc_default_source": "GECC preset",
+  "sources": [
+   "raw",
+   "fastrp",
+   "degree"
+  ]
+ },
+ "data": {
+  "dataset": "ogbn-products",
+  "nodes": 2449029,
+  "labelled": 2449029,
+  "context": 0,
+  "classes": 47,
+  "note": "OGB, no node time",
+  "self_loops_removed": 256,
+  "duplicates_removed": 61859012,
+  "undirected_edges": 61859012,
+  "arrival": "random",
+  "T": 100,
+  "split": "per_period",
+  "train": 1469417,
+  "valid": 244905,
+  "test": 734707,
+  "features": 100,
+  "first_step_with_valid": 1,
+  "first_step_with_test": 1
+ },
+ "common_version": "2026-11-15a",
+ "script_version": "2026-11-24a"
+}

@@ -1,0 +1,25 @@
+2026-11-27 18:17:02  [run] tmall_bl1_fuse_scarce_k5_r0.025_per_period_sel-valid_nofull_T20_s1  device=cuda:0  script 2026-11-27a  features fuse  warm-up 1..4  GECC default {'alpha': 0.3, 'beta': 0.9, 'gamma': 0.0} (stream_egc default)
+2026-11-27 18:17:02  [data] tmall: 577,314 nodes (495,934 context), 5 classes, 2,992,964 edges, features None, arrival snapshot, T=20, split per_period 48,830/8,148/24,402; valid from step 1, test from step 1
+2026-11-27 18:17:02  [no_full] the full-graph GCN and the frozen full-graph model are skipped: condensed graphs only
+2026-11-27 18:17:11  [t=001w] n=26,916 lab=25 G~=25/672 build 0.19s | unlab(3,894) acc G~evo  26.0 G~scr  26.0 frozG~  26.0 | fid G~evo   -   | time G~evo 1.66s
+2026-11-27 18:17:35  [t=002w] n=87,094 lab=50 G~=50/2177 build 0.15s | unlab(12,595) acc G~evo  23.9 G~scr  23.9 frozG~  25.1 | fid G~evo   -   | time G~evo 1.21s
+2026-11-27 18:18:10  [t=003w] n=126,651 lab=75 G~=75/3166 build 0.13s | unlab(17,986) acc G~evo  25.4 G~scr  25.4 frozG~  25.6 | fid G~evo   -   | time G~evo 1.38s
+2026-11-27 18:19:29  [tune] tmall|per_period|s1|fuse|k5|T20|r0.025|tw4: best {'alpha': 0.9, 'beta': 0.5, 'gamma': 0.3} (valid acc 0.2623; default coefficients not in the grid) in 34.4s
+2026-11-27 18:19:29  [t=004w] n=161,784 lab=100 G~=100/4044 build 0.16s | unlab(22,625) acc G~evo  24.8 G~scr  24.8 frozG~  25.7 | fid G~evo   -   | time G~evo 1.62s
+2026-11-27 18:20:26  [t=005 ] n=194,878 lab=125 G~=125/4871 build 0.21s | unlab(27,375) acc G~evo  25.0 G~scr  25.0 frozG~  26.4 | fid G~evo   -   | time G~evo 1.94s
+2026-11-27 18:21:29  [t=006 ] n=218,832 lab=150 G~=150/5470 build 0.21s | unlab(30,606) acc G~evo  24.7 G~scr  24.7 frozG~  26.8 | fid G~evo   -   | time G~evo 2.07s
+2026-11-27 18:22:41  [t=007 ] n=239,749 lab=175 G~=175/5993 build 0.24s | unlab(33,405) acc G~evo  25.0 G~scr  25.0 frozG~  27.2 | fid G~evo   -   | time G~evo 2.27s
+2026-11-27 18:23:59  [t=008 ] n=257,278 lab=200 G~=200/6431 build 0.27s | unlab(35,626) acc G~evo  24.8 G~scr  24.8 frozG~  27.4 | fid G~evo   -   | time G~evo 2.45s
+2026-11-27 18:25:23  [t=009 ] n=275,118 lab=225 G~=225/6877 build 0.30s | unlab(37,753) acc G~evo  25.2 G~scr  25.2 frozG~  27.6 | fid G~evo   -   | time G~evo 2.65s
+2026-11-27 18:26:52  [t=010 ] n=289,803 lab=250 G~=250/7245 build 0.31s | unlab(39,688) acc G~evo  25.9 G~scr  25.9 frozG~  27.7 | fid G~evo   -   | time G~evo 2.75s
+2026-11-27 18:28:29  [t=011 ] n=307,486 lab=275 G~=275/7687 build 0.36s | unlab(41,873) acc G~evo  25.4 G~scr  25.4 frozG~  27.8 | fid G~evo   -   | time G~evo 2.98s
+2026-11-27 18:30:11  [t=012 ] n=324,831 lab=300 G~=300/8120 build 0.36s | unlab(43,965) acc G~evo  25.1 G~scr  25.1 frozG~  27.8 | fid G~evo   -   | time G~evo 3.13s
+2026-11-27 18:32:00  [t=013 ] n=343,212 lab=325 G~=325/8580 build 0.40s | unlab(46,214) acc G~evo  25.3 G~scr  25.3 frozG~  28.0 | fid G~evo   -   | time G~evo 3.31s
+2026-11-27 18:33:58  [t=014 ] n=362,883 lab=350 G~=350/9072 build 0.43s | unlab(48,713) acc G~evo  25.5 G~scr  25.5 frozG~  28.2 | fid G~evo   -   | time G~evo 3.55s
+2026-11-27 18:36:03  [t=015 ] n=380,638 lab=375 G~=375/9515 build 0.45s | unlab(50,743) acc G~evo  25.3 G~scr  25.3 frozG~  28.2 | fid G~evo   -   | time G~evo 3.72s
+2026-11-27 18:38:14  [t=016 ] n=395,489 lab=400 G~=400/9887 build 0.50s | unlab(52,528) acc G~evo  25.0 G~scr  25.0 frozG~  28.4 | fid G~evo   -   | time G~evo 3.92s
+2026-11-27 18:40:35  [t=017 ] n=417,279 lab=425 G~=425/10431 build 0.56s | unlab(55,193) acc G~evo  25.4 G~scr  25.4 frozG~  28.6 | fid G~evo   -   | time G~evo 4.26s
+2026-11-27 18:43:07  [t=018 ] n=441,265 lab=450 G~=450/11031 build 0.54s | unlab(57,909) acc G~evo  26.0 G~scr  26.0 frozG~  28.8 | fid G~evo   -   | time G~evo 4.52s
+2026-11-27 18:45:52  [t=019 ] n=470,522 lab=475 G~=475/11763 build 0.59s | unlab(61,173) acc G~evo  26.0 G~scr  26.0 frozG~  29.0 | fid G~evo   -   | time G~evo 4.95s
+2026-11-27 18:49:33  [t=020 ] n=577,314 lab=500 G~=500/14432 build 0.71s | unlab(72,732) acc G~evo  26.8 G~scr  26.8 frozG~  29.8 | fid G~evo   -   | time G~evo 6.87s
+2026-11-27 18:49:33  [done] tmall_bl1_fuse_scarce_k5_r0.025_per_period_sel-valid_nofull_T20_s1

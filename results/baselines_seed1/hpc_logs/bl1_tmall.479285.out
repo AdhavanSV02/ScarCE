@@ -1,0 +1,20 @@
+job 479285 on gnode1, Mon Nov 16 15:18:58 IST 2026: baseline 1, dataset tmall, seeds 1, extra ''
+name, memory.total [MiB], driver_version
+Tesla P100-PCIE-16GB, 16384 MiB, 535.129.03
+Tesla P100-PCIE-16GB, 16384 MiB, 535.129.03
+torch 2.5.1+cu118 | GPU Tesla P100-PCIE-16GB | capability (6, 0)
+[data] loading tmall from /home/sbgroup2/AdhavanSV/DScMinorScripts/data ...
+  [feat] /home/sbgroup2/AdhavanSV/DScMinorScripts/data/data/tmall/tmall.npy not found -> no node features (feat_mode fuse will be used)
+[tmall] kept 577314 nodes (81380 labelled; 495934 unlabelled -> context), 4807545 edge rows, 5 classes, 186 raw time steps, features none
+2026-11-16 15:19:50  [run] tmall_bl1_fuse_scarce_k5_per_period_sel-valid_T20_s1  device=cuda:0  script 2026-11-15a  features fuse  warm-up 1..4  GECC default {'alpha': 0.3, 'beta': 0.9, 'gamma': 0.0} (stream_egc default)
+2026-11-16 15:19:50  [data] tmall: 577,314 nodes (495,934 context), 5 classes, 2,992,964 edges, features None, arrival snapshot, T=20, split per_period 48,830/8,148/24,402; valid from step 1, test from step 1
+2026-11-16 15:19:50  [resume] 13 steps done -> continuing at step 14
+2026-11-16 15:22:30  [t=014 ] n=362,883 lab=350 G~=350/3628 build 0.43s | unlab(48,713) acc G  27.3 G~evo  25.9 G~scr  25.9 frozG  26.7 frozG~  27.2 | fid G~evo  60.7 | time G 41.49s G~evo 4.39s (9.4x)
+2026-11-16 15:24:59  [t=015 ] n=380,638 lab=375 G~=375/3806 build 0.39s | unlab(50,743) acc G  26.3 G~evo  25.9 G~scr  25.9 frozG  27.1 frozG~  27.6 | fid G~evo  60.7 | time G 42.69s G~evo 2.91s (14.6x)
+2026-11-16 15:27:37  [t=016 ] n=395,489 lab=400 G~=400/3954 build 0.40s | unlab(52,528) acc G  25.8 G~evo  25.6 G~scr  25.6 frozG  27.0 frozG~  27.6 | fid G~evo  73.9 | time G 45.19s G~evo 3.05s (14.8x)
+2026-11-16 15:30:28  [t=017 ] n=417,279 lab=425 G~=425/4172 build 0.41s | unlab(55,193) acc G  26.0 G~evo  25.8 G~scr  25.8 frozG  27.3 frozG~  28.0 | fid G~evo  73.4 | time G 48.92s G~evo 3.32s (14.7x)
+2026-11-16 15:33:35  [t=018 ] n=441,265 lab=450 G~=450/4412 build 0.44s | unlab(57,909) acc G  26.3 G~evo  25.3 G~scr  25.3 frozG  27.5 frozG~  28.2 | fid G~evo  69.8 | time G 53.55s G~evo 3.61s (14.8x)
+2026-11-16 15:37:02  [t=019 ] n=470,522 lab=475 G~=475/4705 build 0.43s | unlab(61,173) acc G  26.1 G~evo  25.3 G~scr  25.3 frozG  27.7 frozG~  28.4 | fid G~evo  67.4 | time G 59.11s G~evo 3.98s (14.9x)
+2026-11-16 15:41:58  [t=020 ] n=577,314 lab=500 G~=500/5773 build 0.59s | unlab(72,732) acc G  26.9 G~evo  25.9 G~scr  25.9 frozG  28.6 frozG~  29.4 | fid G~evo  76.4 | time G 84.49s G~evo 5.84s (14.5x)
+2026-11-16 15:41:59  [done] tmall_bl1_fuse_scarce_k5_per_period_sel-valid_T20_s1
+finished Mon Nov 16 15:41:59 IST 2026

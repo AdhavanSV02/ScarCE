@@ -1,0 +1,8 @@
+2026-10-01 19:11:44,296 - gecc_pubmed_1+2 - INFO - ==== dataset=pubmed, method=gecc, si=1+2 ====
+alpha=0.3, beta=0.9, gamma=-0.2, ewd=0.0005, fuzziness=1.1, rep=50, depth=2, balance_alpha=1.0, reduction_rate=0.5, evolve=True, device=cpu
+2026-10-01 19:11:44,695 - gecc_pubmed_1+2 - INFO - === Finished trans PreAggregation in 0.30 sec ===
+2026-10-01 19:11:44,696 - gecc_pubmed_1+2 - INFO - === Finished ind PreAggregation in 0.30 sec ===
+2026-10-01 19:11:44,886 - gecc_pubmed_1+2 - INFO - Saved ./checkpoints/1+2/reduced_graph/gecc/adj_pubmed_0.5_1.pt
+2026-10-01 19:11:44,886 - gecc_pubmed_1+2 - INFO - === Finished ECA Reduction in 0.49 sec ===
+2026-10-01 19:15:52,659 - gecc_pubmed_1+2 - INFO - Val Mean Accuracy: 78.10 +/- 0.13
+Test Mean Accuracy: 75.62 +/- 0.26

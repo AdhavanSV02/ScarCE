@@ -1,0 +1,367 @@
+[{"stream_name":"stderr","time":8.774848554,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.774894176,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.774905819,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.77490886,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.469566197,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.469598477,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.469604254,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.469608617,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":11.371815714,"data":"scripts: ['bl1_condensation.py', 'bl2_features.py', 'bl3_pseudolabels.py', 'bl_common.py', 'queue_driver.py', 'run_settings.py', 'stream_egc.py']\n"}
+,{"stream_name":"stdout","time":23.336353837,"data":"GPU 0: Tesla T4 14.6 GB\n"}
+,{"stream_name":"stdout","time":23.336387672,"data":"GPU 1: Tesla T4 14.6 GB\n"}
+,{"stream_name":"stdout","time":23.336393822,"data":"torch 2.11.0+cu130 | RAM 31 GB\n"}
+,{"stream_name":"stdout","time":65.325483796,"data":"Downloading http://snap.stanford.edu/ogb/data/nodeproppred/arxiv.zip\n"}
+,{"stream_name":"stdout","time":65.325526018,"data":"Extracting /tmp/bl_data/arxiv.zip\n"}
+,{"stream_name":"stdout","time":65.32553437,"data":"Loading necessary files...\n"}
+,{"stream_name":"stdout","time":65.325541234,"data":"This might take a while.\n"}
+,{"stream_name":"stdout","time":65.32554785,"data":"Processing graphs...\n"}
+,{"stream_name":"stdout","time":65.32555444,"data":"Converting graphs into PyG objects...\n"}
+,{"stream_name":"stdout","time":65.325560741,"data":"Saving...\n"}
+,{"stream_name":"stdout","time":65.325567268,"data":"ogbn-arxiv-real 169343 nodes\n"}
+,{"stream_name":"stdout","time":65.325573767,"data":"  0.7 min\n"}
+,{"stream_name":"stdout","time":1078.474761987,"data":"This will download 1.38GB. Will you proceed? (y/N)\n"}
+,{"stream_name":"stdout","time":1078.47481399,"data":"Downloading http://snap.stanford.edu/ogb/data/nodeproppred/products.zip\n"}
+,{"stream_name":"stdout","time":1078.474819958,"data":"Extracting /tmp/bl_data/products.zip\n"}
+,{"stream_name":"stdout","time":1078.474824898,"data":"Loading necessary files...\n"}
+,{"stream_name":"stdout","time":1078.474829627,"data":"This might take a while.\n"}
+,{"stream_name":"stdout","time":1078.474834335,"data":"Processing graphs...\n"}
+,{"stream_name":"stdout","time":1078.47483905,"data":"Converting graphs into PyG objects...\n"}
+,{"stream_name":"stdout","time":1078.474843799,"data":"Saving...\n"}
+,{"stream_name":"stdout","time":1078.474848397,"data":"ogbn-products 2449029 nodes\n"}
+,{"stream_name":"stdout","time":1078.474865805,"data":"  16.9 min\n"}
+,{"stream_name":"stdout","time":1109.087308752,"data":"[data] downloading DBLP + Tmall (SpikeNet Dropbox, ~0.5 GB) to /tmp/bl_data ...\n"}
+,{"stream_name":"stdout","time":1109.087347001,"data":"  [feat] /tmp/bl_data/data/tmall/tmall.npy not found -\u003e no node features (feat_mode fuse will be used)\n"}
+,{"stream_name":"stdout","time":1109.087353878,"data":"[tmall] kept 577314 nodes (81380 labelled; 495934 unlabelled -\u003e context), 4807545 edge rows, 5 classes, 186 raw time steps, features none\n"}
+,{"stream_name":"stdout","time":1109.087373556,"data":"tmall 577314 nodes\n"}
+,{"stream_name":"stdout","time":1109.08737788,"data":"  0.5 min\n"}
+,{"stream_name":"stdout","time":1109.108196447,"data":"gpu0 on GPU 0: arxiv B1 r0.025, arxiv B2 r0.025, arxiv B3 r0.025, arxiv B3 r0.05\n"}
+,{"stream_name":"stdout","time":1109.108225093,"data":"gpu1 on GPU 1: tmall B1 r0.025, products B1 r0.025, products B2 fuse r0.025, products B2 raw-fastrp-degree r0.025, products B3 none-ens-oracle r0.025, products B3 experts r0.025, products B2 deepwalk r0.025\n"}
+,{"stream_name":"stdout","time":1169.138024222,"data":"18:17 0.3 h\n"}
+,{"stream_name":"stdout","time":1169.335806996,"data":"  gpu0   arxiv B1 r0.025                    running on GPU 0\n"}
+,{"stream_name":"stdout","time":1169.335847672,"data":"  gpu0   arxiv B2 r0.025                    waiting\n"}
+,{"stream_name":"stdout","time":1169.335854421,"data":"  gpu0   arxiv B3 r0.025                    waiting\n"}
+,{"stream_name":"stdout","time":1169.33585951,"data":"  gpu0   arxiv B3 r0.05                     waiting\n"}
+,{"stream_name":"stdout","time":1169.335864282,"data":"  gpu1   tmall B1 r0.025                    running on GPU 1\n"}
+,{"stream_name":"stdout","time":1169.335868967,"data":"  gpu1   products B1 r0.025                 waiting\n"}
+,{"stream_name":"stdout","time":1169.335873792,"data":"  gpu1   products B2 fuse r0.025            waiting\n"}
+,{"stream_name":"stdout","time":1169.335878244,"data":"  gpu1   products B2 raw-fastrp-degree r0.025 waiting\n"}
+,{"stream_name":"stdout","time":1169.335882627,"data":"  gpu1   products B3 none-ens-oracle r0.025 waiting\n"}
+,{"stream_name":"stdout","time":1169.335886945,"data":"  gpu1   products B3 experts r0.025         waiting\n"}
+,{"stream_name":"stdout","time":1169.335891654,"data":"  gpu1   products B2 deepwalk r0.025        waiting\n"}
+,{"stream_name":"stdout","time":2969.148351229,"data":"18:47 0.8 h\n"}
+,{"stream_name":"stdout","time":2969.344631846,"data":"  gpu0   arxiv B1 r0.025                    running on GPU 0\n"}
+,{"stream_name":"stdout","time":2969.344690412,"data":"  gpu0   arxiv B2 r0.025                    waiting\n"}
+,{"stream_name":"stdout","time":2969.344697654,"data":"  gpu0   arxiv B3 r0.025                    waiting\n"}
+,{"stream_name":"stdout","time":2969.344702325,"data":"  gpu0   arxiv B3 r0.05                     waiting\n"}
+,{"stream_name":"stdout","time":2969.34470696,"data":"  gpu1   tmall B1 r0.025                    running on GPU 1\n"}
+,{"stream_name":"stdout","time":2969.344726492,"data":"  gpu1   products B1 r0.025                 waiting\n"}
+,{"stream_name":"stdout","time":2969.344733036,"data":"  gpu1   products B2 fuse r0.025            waiting\n"}
+,{"stream_name":"stdout","time":2969.344737704,"data":"  gpu1   products B2 raw-fastrp-degree r0.025 waiting\n"}
+,{"stream_name":"stdout","time":2969.344742231,"data":"  gpu1   products B3 none-ens-oracle r0.025 waiting\n"}
+,{"stream_name":"stdout","time":2969.344746864,"data":"  gpu1   products B3 experts r0.025         waiting\n"}
+,{"stream_name":"stdout","time":2969.344751402,"data":"  gpu1   products B2 deepwalk r0.025        waiting\n"}
+,{"stream_name":"stdout","time":4769.158184554,"data":"19:17 1.3 h\n"}
+,{"stream_name":"stdout","time":4769.352375231,"data":"  gpu0   arxiv B1 r0.025                    running on GPU 0\n"}
+,{"stream_name":"stdout","time":4769.352456576,"data":"  gpu0   arxiv B2 r0.025                    waiting\n"}
+,{"stream_name":"stdout","time":4769.352464105,"data":"  gpu0   arxiv B3 r0.025                    waiting\n"}
+,{"stream_name":"stdout","time":4769.35246924,"data":"  gpu0   arxiv B3 r0.05                     waiting\n"}
+,{"stream_name":"stdout","time":4769.352474328,"data":"  gpu1   tmall B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":4769.352497103,"data":"  gpu1   products B1 r0.025                 running on GPU 1\n"}
+,{"stream_name":"stdout","time":4769.352501151,"data":"  gpu1   products B2 fuse r0.025            waiting\n"}
+,{"stream_name":"stdout","time":4769.352505015,"data":"  gpu1   products B2 raw-fastrp-degree r0.025 waiting\n"}
+,{"stream_name":"stdout","time":4769.35250883,"data":"  gpu1   products B3 none-ens-oracle r0.025 waiting\n"}
+,{"stream_name":"stdout","time":4769.352512617,"data":"  gpu1   products B3 experts r0.025         waiting\n"}
+,{"stream_name":"stdout","time":4769.35251646,"data":"  gpu1   products B2 deepwalk r0.025        waiting\n"}
+,{"stream_name":"stdout","time":6569.163343772,"data":"19:47 1.8 h\n"}
+,{"stream_name":"stdout","time":6569.359929647,"data":"  gpu0   arxiv B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":6569.359984345,"data":"  gpu0   arxiv B2 r0.025                    running on GPU 0\n"}
+,{"stream_name":"stdout","time":6569.359991381,"data":"  gpu0   arxiv B3 r0.025                    waiting\n"}
+,{"stream_name":"stdout","time":6569.359996266,"data":"  gpu0   arxiv B3 r0.05                     waiting\n"}
+,{"stream_name":"stdout","time":6569.36000078,"data":"  gpu1   tmall B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":6569.360005349,"data":"  gpu1   products B1 r0.025                 finished\n"}
+,{"stream_name":"stdout","time":6569.360010053,"data":"  gpu1   products B2 fuse r0.025            running on GPU 1\n"}
+,{"stream_name":"stdout","time":6569.360014729,"data":"  gpu1   products B2 raw-fastrp-degree r0.025 waiting\n"}
+,{"stream_name":"stdout","time":6569.360019336,"data":"  gpu1   products B3 none-ens-oracle r0.025 waiting\n"}
+,{"stream_name":"stdout","time":6569.360024057,"data":"  gpu1   products B3 experts r0.025         waiting\n"}
+,{"stream_name":"stdout","time":6569.360028526,"data":"  gpu1   products B2 deepwalk r0.025        waiting\n"}
+,{"stream_name":"stdout","time":8369.171102075,"data":"20:17 2.3 h\n"}
+,{"stream_name":"stdout","time":8369.367387757,"data":"  gpu0   arxiv B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":8369.367461903,"data":"  gpu0   arxiv B2 r0.025                    running on GPU 0\n"}
+,{"stream_name":"stdout","time":8369.367468382,"data":"  gpu0   arxiv B3 r0.025                    waiting\n"}
+,{"stream_name":"stdout","time":8369.367473377,"data":"  gpu0   arxiv B3 r0.05                     waiting\n"}
+,{"stream_name":"stdout","time":8369.367478364,"data":"  gpu1   tmall B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":8369.367483174,"data":"  gpu1   products B1 r0.025                 finished\n"}
+,{"stream_name":"stdout","time":8369.367487999,"data":"  gpu1   products B2 fuse r0.025            running on GPU 1\n"}
+,{"stream_name":"stdout","time":8369.367492789,"data":"  gpu1   products B2 raw-fastrp-degree r0.025 waiting\n"}
+,{"stream_name":"stdout","time":8369.367497579,"data":"  gpu1   products B3 none-ens-oracle r0.025 waiting\n"}
+,{"stream_name":"stdout","time":8369.367502398,"data":"  gpu1   products B3 experts r0.025         waiting\n"}
+,{"stream_name":"stdout","time":8369.36750725,"data":"  gpu1   products B2 deepwalk r0.025        waiting\n"}
+,{"stream_name":"stdout","time":10169.187424388,"data":"20:47 2.8 h\n"}
+,{"stream_name":"stdout","time":10169.382777343,"data":"  gpu0   arxiv B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":10169.382814072,"data":"  gpu0   arxiv B2 r0.025                    running on GPU 0\n"}
+,{"stream_name":"stdout","time":10169.382820925,"data":"  gpu0   arxiv B3 r0.025                    waiting\n"}
+,{"stream_name":"stdout","time":10169.382842959,"data":"  gpu0   arxiv B3 r0.05                     waiting\n"}
+,{"stream_name":"stdout","time":10169.382847282,"data":"  gpu1   tmall B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":10169.382851326,"data":"  gpu1   products B1 r0.025                 finished\n"}
+,{"stream_name":"stdout","time":10169.382855191,"data":"  gpu1   products B2 fuse r0.025            finished\n"}
+,{"stream_name":"stdout","time":10169.382859114,"data":"  gpu1   products B2 raw-fastrp-degree r0.025 running on GPU 1\n"}
+,{"stream_name":"stdout","time":10169.382862671,"data":"  gpu1   products B3 none-ens-oracle r0.025 waiting\n"}
+,{"stream_name":"stdout","time":10169.38286628,"data":"  gpu1   products B3 experts r0.025         waiting\n"}
+,{"stream_name":"stdout","time":10169.382870111,"data":"  gpu1   products B2 deepwalk r0.025        waiting\n"}
+,{"stream_name":"stdout","time":11969.196760966,"data":"21:17 3.3 h\n"}
+,{"stream_name":"stdout","time":11969.392581895,"data":"  gpu0   arxiv B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":11969.392656749,"data":"  gpu0   arxiv B2 r0.025                    running on GPU 0\n"}
+,{"stream_name":"stdout","time":11969.392664074,"data":"  gpu0   arxiv B3 r0.025                    waiting\n"}
+,{"stream_name":"stdout","time":11969.392668613,"data":"  gpu0   arxiv B3 r0.05                     waiting\n"}
+,{"stream_name":"stdout","time":11969.392673039,"data":"  gpu1   tmall B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":11969.392677416,"data":"  gpu1   products B1 r0.025                 finished\n"}
+,{"stream_name":"stdout","time":11969.392681945,"data":"  gpu1   products B2 fuse r0.025            finished\n"}
+,{"stream_name":"stdout","time":11969.392686416,"data":"  gpu1   products B2 raw-fastrp-degree r0.025 running on GPU 1\n"}
+,{"stream_name":"stdout","time":11969.39269128,"data":"  gpu1   products B3 none-ens-oracle r0.025 waiting\n"}
+,{"stream_name":"stdout","time":11969.392739165,"data":"  gpu1   products B3 experts r0.025         waiting\n"}
+,{"stream_name":"stdout","time":11969.392744255,"data":"  gpu1   products B2 deepwalk r0.025        waiting\n"}
+,{"stream_name":"stdout","time":13769.370077093,"data":"21:47 3.8 h\n"}
+,{"stream_name":"stdout","time":13769.399764621,"data":"  gpu0   arxiv B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":13769.399800935,"data":"  gpu0   arxiv B2 r0.025                    running on GPU 0\n"}
+,{"stream_name":"stdout","time":13769.399807059,"data":"  gpu0   arxiv B3 r0.025                    waiting\n"}
+,{"stream_name":"stdout","time":13769.399812229,"data":"  gpu0   arxiv B3 r0.05                     waiting\n"}
+,{"stream_name":"stdout","time":13769.399817356,"data":"  gpu1   tmall B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":13769.399822347,"data":"  gpu1   products B1 r0.025                 finished\n"}
+,{"stream_name":"stdout","time":13769.399827287,"data":"  gpu1   products B2 fuse r0.025            finished\n"}
+,{"stream_name":"stdout","time":13769.399832314,"data":"  gpu1   products B2 raw-fastrp-degree r0.025 running on GPU 1\n"}
+,{"stream_name":"stdout","time":13769.399837298,"data":"  gpu1   products B3 none-ens-oracle r0.025 waiting\n"}
+,{"stream_name":"stdout","time":13769.399842318,"data":"  gpu1   products B3 experts r0.025         waiting\n"}
+,{"stream_name":"stdout","time":13769.399847467,"data":"  gpu1   products B2 deepwalk r0.025        waiting\n"}
+,{"stream_name":"stdout","time":15569.210182598,"data":"22:17 4.3 h\n"}
+,{"stream_name":"stdout","time":15569.4065035,"data":"  gpu0   arxiv B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":15569.406562855,"data":"  gpu0   arxiv B2 r0.025                    running on GPU 0\n"}
+,{"stream_name":"stdout","time":15569.40656808,"data":"  gpu0   arxiv B3 r0.025                    waiting\n"}
+,{"stream_name":"stdout","time":15569.406572217,"data":"  gpu0   arxiv B3 r0.05                     waiting\n"}
+,{"stream_name":"stdout","time":15569.40657614,"data":"  gpu1   tmall B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":15569.406580115,"data":"  gpu1   products B1 r0.025                 finished\n"}
+,{"stream_name":"stdout","time":15569.406584074,"data":"  gpu1   products B2 fuse r0.025            finished\n"}
+,{"stream_name":"stdout","time":15569.406588065,"data":"  gpu1   products B2 raw-fastrp-degree r0.025 finished\n"}
+,{"stream_name":"stdout","time":15569.406592017,"data":"  gpu1   products B3 none-ens-oracle r0.025 running on GPU 1\n"}
+,{"stream_name":"stdout","time":15569.406595918,"data":"  gpu1   products B3 experts r0.025         waiting\n"}
+,{"stream_name":"stdout","time":15569.40659982,"data":"  gpu1   products B2 deepwalk r0.025        waiting\n"}
+,{"stream_name":"stdout","time":17369.220089029,"data":"22:47 4.8 h\n"}
+,{"stream_name":"stdout","time":17369.414809474,"data":"  gpu0   arxiv B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":17369.414845746,"data":"  gpu0   arxiv B2 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":17369.414851896,"data":"  gpu0   arxiv B3 r0.025                    running on GPU 0\n"}
+,{"stream_name":"stdout","time":17369.414857113,"data":"  gpu0   arxiv B3 r0.05                     waiting\n"}
+,{"stream_name":"stdout","time":17369.414862109,"data":"  gpu1   tmall B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":17369.414867098,"data":"  gpu1   products B1 r0.025                 finished\n"}
+,{"stream_name":"stdout","time":17369.414872081,"data":"  gpu1   products B2 fuse r0.025            finished\n"}
+,{"stream_name":"stdout","time":17369.414877147,"data":"  gpu1   products B2 raw-fastrp-degree r0.025 finished\n"}
+,{"stream_name":"stdout","time":17369.41488206,"data":"  gpu1   products B3 none-ens-oracle r0.025 running on GPU 1\n"}
+,{"stream_name":"stdout","time":17369.414887127,"data":"  gpu1   products B3 experts r0.025         waiting\n"}
+,{"stream_name":"stdout","time":17369.414892103,"data":"  gpu1   products B2 deepwalk r0.025        waiting\n"}
+,{"stream_name":"stdout","time":19169.226388866,"data":"23:17 5.3 h\n"}
+,{"stream_name":"stdout","time":19169.42243237,"data":"  gpu0   arxiv B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":19169.422497176,"data":"  gpu0   arxiv B2 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":19169.422505858,"data":"  gpu0   arxiv B3 r0.025                    running on GPU 0\n"}
+,{"stream_name":"stdout","time":19169.422511105,"data":"  gpu0   arxiv B3 r0.05                     waiting\n"}
+,{"stream_name":"stdout","time":19169.422516087,"data":"  gpu1   tmall B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":19169.422520743,"data":"  gpu1   products B1 r0.025                 finished\n"}
+,{"stream_name":"stdout","time":19169.422525523,"data":"  gpu1   products B2 fuse r0.025            finished\n"}
+,{"stream_name":"stdout","time":19169.422530479,"data":"  gpu1   products B2 raw-fastrp-degree r0.025 finished\n"}
+,{"stream_name":"stdout","time":19169.42253557,"data":"  gpu1   products B3 none-ens-oracle r0.025 FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_none-ens-oracle_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":19169.422541079,"data":"  gpu1   products B3 experts r0.025         running on GPU 1\n"}
+,{"stream_name":"stdout","time":19169.42261821,"data":"  gpu1   products B2 deepwalk r0.025        waiting\n"}
+,{"stream_name":"stdout","time":20969.234824879,"data":"23:47 5.8 h\n"}
+,{"stream_name":"stdout","time":20969.429743545,"data":"  gpu0   arxiv B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":20969.429779272,"data":"  gpu0   arxiv B2 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":20969.429785291,"data":"  gpu0   arxiv B3 r0.025                    running on GPU 0\n"}
+,{"stream_name":"stdout","time":20969.429790557,"data":"  gpu0   arxiv B3 r0.05                     waiting\n"}
+,{"stream_name":"stdout","time":20969.429795582,"data":"  gpu1   tmall B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":20969.429801074,"data":"  gpu1   products B1 r0.025                 finished\n"}
+,{"stream_name":"stdout","time":20969.429805989,"data":"  gpu1   products B2 fuse r0.025            finished\n"}
+,{"stream_name":"stdout","time":20969.429810881,"data":"  gpu1   products B2 raw-fastrp-degree r0.025 finished\n"}
+,{"stream_name":"stdout","time":20969.429815905,"data":"  gpu1   products B3 none-ens-oracle r0.025 FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_none-ens-oracle_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":20969.429821222,"data":"  gpu1   products B3 experts r0.025         running on GPU 1\n"}
+,{"stream_name":"stdout","time":20969.429826253,"data":"  gpu1   products B2 deepwalk r0.025        waiting\n"}
+,{"stream_name":"stdout","time":22769.24242505,"data":"00:17 6.3 h\n"}
+,{"stream_name":"stdout","time":22769.43909548,"data":"  gpu0   arxiv B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":22769.439142114,"data":"  gpu0   arxiv B2 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":22769.439149939,"data":"  gpu0   arxiv B3 r0.025                    running on GPU 0\n"}
+,{"stream_name":"stdout","time":22769.439156433,"data":"  gpu0   arxiv B3 r0.05                     waiting\n"}
+,{"stream_name":"stdout","time":22769.439162961,"data":"  gpu1   tmall B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":22769.439169415,"data":"  gpu1   products B1 r0.025                 finished\n"}
+,{"stream_name":"stdout","time":22769.439175735,"data":"  gpu1   products B2 fuse r0.025            finished\n"}
+,{"stream_name":"stdout","time":22769.439181969,"data":"  gpu1   products B2 raw-fastrp-degree r0.025 finished\n"}
+,{"stream_name":"stdout","time":22769.439188329,"data":"  gpu1   products B3 none-ens-oracle r0.025 FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_none-ens-oracle_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":22769.439195155,"data":"  gpu1   products B3 experts r0.025         running on GPU 1\n"}
+,{"stream_name":"stdout","time":22769.439201528,"data":"  gpu1   products B2 deepwalk r0.025        waiting\n"}
+,{"stream_name":"stdout","time":24569.250879213,"data":"00:47 6.8 h\n"}
+,{"stream_name":"stdout","time":24569.445585476,"data":"  gpu0   arxiv B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":24569.445622483,"data":"  gpu0   arxiv B2 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":24569.44562795,"data":"  gpu0   arxiv B3 r0.025                    running on GPU 0\n"}
+,{"stream_name":"stdout","time":24569.445632747,"data":"  gpu0   arxiv B3 r0.05                     waiting\n"}
+,{"stream_name":"stdout","time":24569.445637396,"data":"  gpu1   tmall B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":24569.445641945,"data":"  gpu1   products B1 r0.025                 finished\n"}
+,{"stream_name":"stdout","time":24569.445662453,"data":"  gpu1   products B2 fuse r0.025            finished\n"}
+,{"stream_name":"stdout","time":24569.445666265,"data":"  gpu1   products B2 raw-fastrp-degree r0.025 finished\n"}
+,{"stream_name":"stdout","time":24569.445670025,"data":"  gpu1   products B3 none-ens-oracle r0.025 FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_none-ens-oracle_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":24569.445674028,"data":"  gpu1   products B3 experts r0.025         FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_experts_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":24569.445677876,"data":"  gpu1   products B2 deepwalk r0.025        running on GPU 1\n"}
+,{"stream_name":"stdout","time":26369.260558555,"data":"01:17 7.3 h\n"}
+,{"stream_name":"stdout","time":26369.455826783,"data":"  gpu0   arxiv B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":26369.455864094,"data":"  gpu0   arxiv B2 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":26369.455869906,"data":"  gpu0   arxiv B3 r0.025                    running on GPU 0\n"}
+,{"stream_name":"stdout","time":26369.455874911,"data":"  gpu0   arxiv B3 r0.05                     waiting\n"}
+,{"stream_name":"stdout","time":26369.455880048,"data":"  gpu1   tmall B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":26369.455884873,"data":"  gpu1   products B1 r0.025                 finished\n"}
+,{"stream_name":"stdout","time":26369.455889651,"data":"  gpu1   products B2 fuse r0.025            finished\n"}
+,{"stream_name":"stdout","time":26369.455894541,"data":"  gpu1   products B2 raw-fastrp-degree r0.025 finished\n"}
+,{"stream_name":"stdout","time":26369.455899332,"data":"  gpu1   products B3 none-ens-oracle r0.025 FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_none-ens-oracle_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":26369.45590449,"data":"  gpu1   products B3 experts r0.025         FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_experts_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":26369.455909661,"data":"  gpu1   products B2 deepwalk r0.025        running on GPU 1\n"}
+,{"stream_name":"stdout","time":28169.268342014,"data":"01:47 7.8 h\n"}
+,{"stream_name":"stdout","time":28169.463054424,"data":"  gpu0   arxiv B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":28169.46309117,"data":"  gpu0   arxiv B2 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":28169.463096455,"data":"  gpu0   arxiv B3 r0.025                    running on GPU 0\n"}
+,{"stream_name":"stdout","time":28169.463101185,"data":"  gpu0   arxiv B3 r0.05                     waiting\n"}
+,{"stream_name":"stdout","time":28169.463105784,"data":"  gpu1   tmall B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":28169.463110616,"data":"  gpu1   products B1 r0.025                 finished\n"}
+,{"stream_name":"stdout","time":28169.463115023,"data":"  gpu1   products B2 fuse r0.025            finished\n"}
+,{"stream_name":"stdout","time":28169.463119513,"data":"  gpu1   products B2 raw-fastrp-degree r0.025 finished\n"}
+,{"stream_name":"stdout","time":28169.463124078,"data":"  gpu1   products B3 none-ens-oracle r0.025 FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_none-ens-oracle_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":28169.463128934,"data":"  gpu1   products B3 experts r0.025         FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_experts_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":28169.463133687,"data":"  gpu1   products B2 deepwalk r0.025        running on GPU 1\n"}
+,{"stream_name":"stdout","time":29969.27512825,"data":"02:17 8.3 h\n"}
+,{"stream_name":"stdout","time":29969.470537372,"data":"  gpu0   arxiv B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":29969.470575479,"data":"  gpu0   arxiv B2 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":29969.470580629,"data":"  gpu0   arxiv B3 r0.025                    running on GPU 0\n"}
+,{"stream_name":"stdout","time":29969.470585552,"data":"  gpu0   arxiv B3 r0.05                     waiting\n"}
+,{"stream_name":"stdout","time":29969.470590342,"data":"  gpu1   tmall B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":29969.470594162,"data":"  gpu1   products B1 r0.025                 finished\n"}
+,{"stream_name":"stdout","time":29969.470598488,"data":"  gpu1   products B2 fuse r0.025            finished\n"}
+,{"stream_name":"stdout","time":29969.470602811,"data":"  gpu1   products B2 raw-fastrp-degree r0.025 finished\n"}
+,{"stream_name":"stdout","time":29969.470606819,"data":"  gpu1   products B3 none-ens-oracle r0.025 FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_none-ens-oracle_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":29969.470611659,"data":"  gpu1   products B3 experts r0.025         FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_experts_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":29969.470616662,"data":"  gpu1   products B2 deepwalk r0.025        running on GPU 1\n"}
+,{"stream_name":"stdout","time":31769.282165827,"data":"02:47 8.8 h\n"}
+,{"stream_name":"stdout","time":31769.4767884,"data":"  gpu0   arxiv B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":31769.476820686,"data":"  gpu0   arxiv B2 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":31769.476826234,"data":"  gpu0   arxiv B3 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":31769.476830836,"data":"  gpu0   arxiv B3 r0.05                     running on GPU 0\n"}
+,{"stream_name":"stdout","time":31769.476835507,"data":"  gpu1   tmall B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":31769.476840054,"data":"  gpu1   products B1 r0.025                 finished\n"}
+,{"stream_name":"stdout","time":31769.476844471,"data":"  gpu1   products B2 fuse r0.025            finished\n"}
+,{"stream_name":"stdout","time":31769.476849021,"data":"  gpu1   products B2 raw-fastrp-degree r0.025 finished\n"}
+,{"stream_name":"stdout","time":31769.47685365,"data":"  gpu1   products B3 none-ens-oracle r0.025 FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_none-ens-oracle_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":31769.476858561,"data":"  gpu1   products B3 experts r0.025         FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_experts_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":31769.476863339,"data":"  gpu1   products B2 deepwalk r0.025        running on GPU 1\n"}
+,{"stream_name":"stdout","time":33569.288234579,"data":"03:17 9.3 h\n"}
+,{"stream_name":"stdout","time":33569.483874967,"data":"  gpu0   arxiv B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":33569.483908527,"data":"  gpu0   arxiv B2 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":33569.483913926,"data":"  gpu0   arxiv B3 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":33569.483918726,"data":"  gpu0   arxiv B3 r0.05                     running on GPU 0\n"}
+,{"stream_name":"stdout","time":33569.483923396,"data":"  gpu1   tmall B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":33569.483927878,"data":"  gpu1   products B1 r0.025                 finished\n"}
+,{"stream_name":"stdout","time":33569.483932352,"data":"  gpu1   products B2 fuse r0.025            finished\n"}
+,{"stream_name":"stdout","time":33569.483953238,"data":"  gpu1   products B2 raw-fastrp-degree r0.025 finished\n"}
+,{"stream_name":"stdout","time":33569.483958296,"data":"  gpu1   products B3 none-ens-oracle r0.025 FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_none-ens-oracle_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":33569.483962392,"data":"  gpu1   products B3 experts r0.025         FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_experts_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":33569.483966346,"data":"  gpu1   products B2 deepwalk r0.025        running on GPU 1\n"}
+,{"stream_name":"stdout","time":35369.293404305,"data":"03:47 9.8 h\n"}
+,{"stream_name":"stdout","time":35369.490373692,"data":"  gpu0   arxiv B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":35369.490441471,"data":"  gpu0   arxiv B2 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":35369.490449566,"data":"  gpu0   arxiv B3 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":35369.490454734,"data":"  gpu0   arxiv B3 r0.05                     running on GPU 0\n"}
+,{"stream_name":"stdout","time":35369.490459464,"data":"  gpu1   tmall B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":35369.490464218,"data":"  gpu1   products B1 r0.025                 finished\n"}
+,{"stream_name":"stdout","time":35369.490468814,"data":"  gpu1   products B2 fuse r0.025            finished\n"}
+,{"stream_name":"stdout","time":35369.490473516,"data":"  gpu1   products B2 raw-fastrp-degree r0.025 finished\n"}
+,{"stream_name":"stdout","time":35369.490484796,"data":"  gpu1   products B3 none-ens-oracle r0.025 FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_none-ens-oracle_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":35369.490490029,"data":"  gpu1   products B3 experts r0.025         FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_experts_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":35369.490495119,"data":"  gpu1   products B2 deepwalk r0.025        finished\n"}
+,{"stream_name":"stdout","time":37169.300582928,"data":"04:17 10.3 h\n"}
+,{"stream_name":"stdout","time":37169.496913257,"data":"  gpu0   arxiv B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":37169.496952539,"data":"  gpu0   arxiv B2 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":37169.496958752,"data":"  gpu0   arxiv B3 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":37169.496963757,"data":"  gpu0   arxiv B3 r0.05                     running on GPU 0\n"}
+,{"stream_name":"stdout","time":37169.496968712,"data":"  gpu1   tmall B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":37169.49697359,"data":"  gpu1   products B1 r0.025                 finished\n"}
+,{"stream_name":"stdout","time":37169.496978358,"data":"  gpu1   products B2 fuse r0.025            finished\n"}
+,{"stream_name":"stdout","time":37169.496983118,"data":"  gpu1   products B2 raw-fastrp-degree r0.025 finished\n"}
+,{"stream_name":"stdout","time":37169.496988022,"data":"  gpu1   products B3 none-ens-oracle r0.025 FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_none-ens-oracle_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":37169.496993233,"data":"  gpu1   products B3 experts r0.025         FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_experts_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":37169.496998283,"data":"  gpu1   products B2 deepwalk r0.025        finished\n"}
+,{"stream_name":"stdout","time":38969.308290373,"data":"04:47 10.8 h\n"}
+,{"stream_name":"stdout","time":38969.504861026,"data":"  gpu0   arxiv B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":38969.50490269,"data":"  gpu0   arxiv B2 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":38969.504928194,"data":"  gpu0   arxiv B3 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":38969.504933241,"data":"  gpu0   arxiv B3 r0.05                     running on GPU 0\n"}
+,{"stream_name":"stdout","time":38969.504937227,"data":"  gpu1   tmall B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":38969.504941238,"data":"  gpu1   products B1 r0.025                 finished\n"}
+,{"stream_name":"stdout","time":38969.504958006,"data":"  gpu1   products B2 fuse r0.025            finished\n"}
+,{"stream_name":"stdout","time":38969.504961653,"data":"  gpu1   products B2 raw-fastrp-degree r0.025 finished\n"}
+,{"stream_name":"stdout","time":38969.504965636,"data":"  gpu1   products B3 none-ens-oracle r0.025 FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_none-ens-oracle_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":38969.504969566,"data":"  gpu1   products B3 experts r0.025         FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_experts_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":38969.504973263,"data":"  gpu1   products B2 deepwalk r0.025        finished\n"}
+,{"stream_name":"stdout","time":40709.516337805,"data":"time budget of 11.3 h reached -\u003e stopping; unfinished runs resume from their checkpoint\n"}
+,{"stream_name":"stdout","time":40739.513581467,"data":"  gpu0   arxiv B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":40739.513621561,"data":"  gpu0   arxiv B2 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":40739.513627454,"data":"  gpu0   arxiv B3 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":40739.513632388,"data":"  gpu0   arxiv B3 r0.05                     running on GPU 0\n"}
+,{"stream_name":"stdout","time":40739.513637468,"data":"  gpu1   tmall B1 r0.025                    finished\n"}
+,{"stream_name":"stdout","time":40739.513642189,"data":"  gpu1   products B1 r0.025                 finished\n"}
+,{"stream_name":"stdout","time":40739.513648623,"data":"  gpu1   products B2 fuse r0.025            finished\n"}
+,{"stream_name":"stdout","time":40739.513658059,"data":"  gpu1   products B2 raw-fastrp-degree r0.025 finished\n"}
+,{"stream_name":"stdout","time":40739.513661571,"data":"  gpu1   products B3 none-ens-oracle r0.025 FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_none-ens-oracle_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":40739.513665159,"data":"  gpu1   products B3 experts r0.025         FAILED (exit code 1, see /kaggle/working/queue/gpu1/products_B3_experts_r0.025.txt)\n"}
+,{"stream_name":"stdout","time":40739.513668893,"data":"  gpu1   products B2 deepwalk r0.025        finished\n"}
+,{"stream_name":"stdout","time":40739.82988195,"data":"saved results_small.zip\n"}
+,{"stream_name":"stdout","time":40739.970003258,"data":"ogbn-arxiv-real_bl1_raw_scarce_k1_r0.025_per_period_sel-valid_nofull_T  DONE evo                     54.98\n"}
+,{"stream_name":"stdout","time":40739.97003581,"data":"ogbn-arxiv-real_bl1_raw_scarce_k1_r0.025_per_period_sel-valid_nofull_T  DONE frozen_cond              7.84\n"}
+,{"stream_name":"stdout","time":40739.970041597,"data":"ogbn-arxiv-real_bl1_raw_scarce_k1_r0.025_per_period_sel-valid_nofull_T  DONE scratch                 54.98\n"}
+,{"stream_name":"stdout","time":40739.970046663,"data":"ogbn-arxiv-real_bl2_all_scarce_k1_r0.025_per_period_sel-valid_nofull_T  DONE deepwalk_cond           51.07\n"}
+,{"stream_name":"stdout","time":40739.97005165,"data":"ogbn-arxiv-real_bl2_all_scarce_k1_r0.025_per_period_sel-valid_nofull_T  DONE degree_cond             20.34\n"}
+,{"stream_name":"stdout","time":40739.970056561,"data":"ogbn-arxiv-real_bl2_all_scarce_k1_r0.025_per_period_sel-valid_nofull_T  DONE fastrp_cond             28.22\n"}
+,{"stream_name":"stdout","time":40739.970080228,"data":"ogbn-arxiv-real_bl2_all_scarce_k1_r0.025_per_period_sel-valid_nofull_T  DONE fuse_cond               35.11\n"}
+,{"stream_name":"stdout","time":40739.970083452,"data":"ogbn-arxiv-real_bl2_all_scarce_k1_r0.025_per_period_sel-valid_nofull_T  DONE lp                      46.12\n"}
+,{"stream_name":"stdout","time":40739.970086183,"data":"ogbn-arxiv-real_bl2_all_scarce_k1_r0.025_per_period_sel-valid_nofull_T  DONE raw_cond                54.98\n"}
+,{"stream_name":"stdout","time":40739.970088808,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid_nof  DONE cond_gcn_cond           57.89\n"}
+,{"stream_name":"stdout","time":40739.970091441,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid_nof  DONE cond_proto_cond         54.81\n"}
+,{"stream_name":"stdout","time":40739.970094123,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid_nof  DONE ensemble_cond           57.87\n"}
+,{"stream_name":"stdout","time":40739.970096814,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid_nof  DONE lp_cond                 54.84\n"}
+,{"stream_name":"stdout","time":40739.970099427,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid_nof  DONE ls_cond                 56.65\n"}
+,{"stream_name":"stdout","time":40739.970102046,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid_nof  DONE none_cond               54.98\n"}
+,{"stream_name":"stdout","time":40739.970104673,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid_nof  DONE oracle_cond             59.96\n"}
+,{"stream_name":"stdout","time":40739.970107383,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.05_per_period_sel-valid_nofu    83 cond_gcn_cond           57.98\n"}
+,{"stream_name":"stdout","time":40739.970109993,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.05_per_period_sel-valid_nofu    83 cond_proto_cond         54.95\n"}
+,{"stream_name":"stdout","time":40739.970112633,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.05_per_period_sel-valid_nofu    83 ensemble_cond           58.14\n"}
+,{"stream_name":"stdout","time":40739.970116217,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.05_per_period_sel-valid_nofu    83 lp_cond                 54.10\n"}
+,{"stream_name":"stdout","time":40739.970118996,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.05_per_period_sel-valid_nofu    83 ls_cond                 56.09\n"}
+,{"stream_name":"stdout","time":40739.970121636,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.05_per_period_sel-valid_nofu    83 none_cond               54.10\n"}
+,{"stream_name":"stdout","time":40739.97014547,"data":"ogbn-arxiv-real_bl3_full_raw_scarce_k1_r0.05_per_period_sel-valid_nofu    83 oracle_cond             60.00\n"}
+,{"stream_name":"stdout","time":40739.97015026,"data":"ogbn-products_bl1_raw_scarce_k1_r0.025_per_period_sel-valid10_nofull_T  DONE evo                     53.29\n"}
+,{"stream_name":"stdout","time":40739.970154611,"data":"ogbn-products_bl1_raw_scarce_k1_r0.025_per_period_sel-valid10_nofull_T  DONE frozen_cond             13.10\n"}
+,{"stream_name":"stdout","time":40739.970158653,"data":"ogbn-products_bl1_raw_scarce_k1_r0.025_per_period_sel-valid10_nofull_T  DONE scratch                 53.29\n"}
+,{"stream_name":"stdout","time":40739.970163178,"data":"tmall_bl1_fuse_scarce_k5_r0.025_per_period_sel-valid_nofull_T20_s1      DONE evo                     25.40\n"}
+,{"stream_name":"stdout","time":40739.970167645,"data":"tmall_bl1_fuse_scarce_k5_r0.025_per_period_sel-valid_nofull_T20_s1      DONE frozen_cond             27.99\n"}
+,{"stream_name":"stdout","time":40739.970172156,"data":"tmall_bl1_fuse_scarce_k5_r0.025_per_period_sel-valid_nofull_T20_s1      DONE scratch                 25.40\n"}
+,{"stream_name":"stdout","time":40739.970182311,"data":"ogbn-products_bl2_deepwalk_dw4x10_scarce_k1_r0.025_per_period_sel-vali  DONE deepwalk_cond           62.77\n"}
+,{"stream_name":"stdout","time":40739.970186706,"data":"ogbn-products_bl2_deepwalk_dw4x10_scarce_k1_r0.025_per_period_sel-vali  DONE lp                      56.74\n"}
+,{"stream_name":"stdout","time":40739.970190652,"data":"ogbn-products_bl2_fuse_scarce_k1_r0.025_per_period_sel-valid10_nofull_  DONE fuse_cond               38.30\n"}
+,{"stream_name":"stdout","time":40739.970195386,"data":"ogbn-products_bl2_fuse_scarce_k1_r0.025_per_period_sel-valid10_nofull_  DONE lp                      56.74\n"}
+,{"stream_name":"stdout","time":40739.97020044,"data":"ogbn-products_bl2_raw-fastrp-degree_scarce_k1_r0.025_per_period_sel-va  DONE degree_cond             11.57\n"}
+,{"stream_name":"stdout","time":40739.970204994,"data":"ogbn-products_bl2_raw-fastrp-degree_scarce_k1_r0.025_per_period_sel-va  DONE fastrp_cond             32.83\n"}
+,{"stream_name":"stdout","time":40739.970208956,"data":"ogbn-products_bl2_raw-fastrp-degree_scarce_k1_r0.025_per_period_sel-va  DONE lp                      56.74\n"}
+,{"stream_name":"stdout","time":40739.970212886,"data":"ogbn-products_bl2_raw-fastrp-degree_scarce_k1_r0.025_per_period_sel-va  DONE raw_cond                53.27\n"}
+,{"stream_name":"stdout","time":40739.970216872,"data":"ogbn-products_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid10_ch-    66 cond_gcn_cond           50.68\n"}
+,{"stream_name":"stdout","time":40739.97022144,"data":"ogbn-products_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid10_ch-    66 cond_proto_cond         34.64\n"}
+,{"stream_name":"stdout","time":40739.970225853,"data":"ogbn-products_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid10_ch-    66 lp_cond                 53.91\n"}
+,{"stream_name":"stdout","time":40739.970230507,"data":"ogbn-products_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid10_ch-    63 ensemble_cond           51.25\n"}
+,{"stream_name":"stdout","time":40739.970234673,"data":"ogbn-products_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid10_ch-    63 none_cond               50.34\n"}
+,{"stream_name":"stdout","time":40739.970238533,"data":"ogbn-products_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid10_ch-    63 oracle_cond             67.84\n"}
+,{"stream_name":"stderr","time":40743.774024182,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":40743.774056284,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":40744.030093201,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":40744.030120898,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":40744.964273939,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":40745.059575171,"data":"[NbConvertApp] Writing 43357 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":40747.905105187,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":40748.786247093,"data":"[NbConvertApp] Writing 348464 bytes to __results__.html\n"}
+]

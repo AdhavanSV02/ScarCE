@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/home/sbgroup2/AdhavanSV/DScMinorScripts/Baselines/bl1_condensation.py", line 254, in <module>
+    main()
+  File "/home/sbgroup2/AdhavanSV/DScMinorScripts/Baselines/bl1_condensation.py", line 250, in main
+    run(a, ds, seed, raw)
+  File "/home/sbgroup2/AdhavanSV/DScMinorScripts/Baselines/bl1_condensation.py", line 149, in run
+    agg, rec["time_aggregate"] = C.aggregate(gv, X, coef, d, device)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sbgroup2/AdhavanSV/DScMinorScripts/Baselines/bl_common.py", line 614, in aggregate
+    agg = gecc_aggregate(gv.A_hat, X, coef["alpha"], coef["beta"], coef["gamma"], d.gecc_fixed["depth"])
+                         ^^^^^^^^
+  File "/home/sbgroup2/AdhavanSV/DScMinorScripts/egc/stream_egc.py", line 568, in A_hat
+    (self.n, self.n)).coalesce()
+                      ^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.63 GiB. GPU 0 has a total capacity of 15.89 GiB of which 1.47 GiB is free. Including non-PyTorch memory, this process has 14.42 GiB memory in use. Of the allocated memory 14.03 GiB is allocated by PyTorch, and 102.15 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

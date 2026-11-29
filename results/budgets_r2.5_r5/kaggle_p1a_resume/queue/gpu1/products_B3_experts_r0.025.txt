@@ -1,0 +1,98 @@
+
+===== 2026-11-28 11:02:21 start (GPU 1, attempt 1) =====
+[data] loading ogbn-products from /tmp/bl_data ...
+2026-11-28 11:02:55  [run] ogbn-products_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid10_ch-lp-cond_gcn-cond_proto_nofull_T100_s1  device=cuda:0  script 2026-11-27a  methods ['lp', 'cond_gcn', 'cond_proto']  features raw  warm-up 1..20
+2026-11-28 11:02:55  [data] ogbn-products: 2,449,029 nodes (0 context), 47 classes, 61,859,012 edges, features 100, arrival random, T=100, split per_period 1,469,417/244,905/734,707; valid from step 1, test from step 1
+2026-11-28 11:02:56  [resume] 66 steps done -> continuing at step 67
+2026-11-28 11:05:51  [t=067 ] n=1,640,850 lab=2,704 | pseudo n/prec: lp 291117/ 69.0 cond_gcn 90476/ 77.9 cond_proto 105310/ 30.3
+2026-11-28 11:08:51  [t=068 ] n=1,665,340 lab=2,746 | pseudo n/prec: lp 283177/ 69.1 cond_gcn 92719/ 78.0 cond_proto 103010/ 30.2
+2026-11-28 11:11:54  [t=069 ] n=1,689,831 lab=2,787 | pseudo n/prec: lp 283880/ 69.2 cond_gcn 93051/ 77.9 cond_proto 101857/ 30.1
+2026-11-28 11:16:30  [t=070 ] n=1,714,321 lab=2,827 | pseudo n/prec: lp 291220/ 69.3 cond_gcn 95346/ 77.4 cond_proto 99019/ 29.9 | G~ acc unlab(1,539,915)/shared(1,168,188): lp  57.5/ 54.2 cond_gcn  55.4/ 52.6 cond_proto  32.9/ 29.1
+2026-11-28 11:19:42  [t=071 ] n=1,738,811 lab=2,869 | pseudo n/prec: lp 303033/ 69.2 cond_gcn 97287/ 77.5 cond_proto 105434/ 30.3
+2026-11-28 11:23:00  [t=072 ] n=1,763,301 lab=2,910 | pseudo n/prec: lp 305080/ 69.1 cond_gcn 98671/ 77.7 cond_proto 114151/ 30.4
+2026-11-28 11:26:23  [t=073 ] n=1,787,792 lab=2,951 | pseudo n/prec: lp 308329/ 69.2 cond_gcn 100085/ 77.8 cond_proto 120993/ 30.5
+2026-11-28 11:30:02  [t=074 ] n=1,812,282 lab=2,992 | pseudo n/prec: lp 313655/ 69.3 cond_gcn 150931/ 79.1 cond_proto 118726/ 30.3
+2026-11-28 11:33:51  [t=075 ] n=1,836,772 lab=3,031 | pseudo n/prec: lp 311169/ 69.2 cond_gcn 164790/ 80.0 cond_proto 121100/ 30.3
+2026-11-28 11:37:54  [t=076 ] n=1,861,263 lab=3,072 | pseudo n/prec: lp 315073/ 69.4 cond_gcn 221353/ 80.9 cond_proto 125711/ 30.4
+2026-11-28 11:42:12  [t=077 ] n=1,885,753 lab=3,113 | pseudo n/prec: lp 318690/ 69.5 cond_gcn 254163/ 81.9 cond_proto 120451/ 30.1
+2026-11-28 11:46:49  [t=078 ] n=1,910,243 lab=3,156 | pseudo n/prec: lp 316762/ 69.3 cond_gcn 288631/ 83.1 cond_proto 120407/ 30.1
+2026-11-28 11:51:40  [t=079 ] n=1,934,733 lab=3,199 | pseudo n/prec: lp 327428/ 69.4 cond_gcn 314089/ 83.9 cond_proto 122444/ 30.2
+2026-11-28 11:58:38  [t=080 ] n=1,959,224 lab=3,239 | pseudo n/prec: lp 331077/ 69.4 cond_gcn 336949/ 84.6 cond_proto 130338/ 30.4 | G~ acc unlab(1,759,972)/shared(1,168,272): lp  57.2/ 50.2 cond_gcn  59.8/ 54.2 cond_proto  32.4/ 28.0
+2026-11-28 12:04:00  [t=081 ] n=1,983,714 lab=3,280 | pseudo n/prec: lp 335746/ 69.4 cond_gcn 355536/ 85.0 cond_proto 131877/ 30.4
+2026-11-28 12:09:39  [t=082 ] n=2,008,204 lab=3,321 | pseudo n/prec: lp 340866/ 69.4 cond_gcn 386612/ 85.2 cond_proto 126919/ 30.3
+2026-11-28 12:15:44  [t=083 ] n=2,032,695 lab=3,360 | pseudo n/prec: lp 354333/ 69.4 cond_gcn 431781/ 85.3 cond_proto 124406/ 30.2
+2026-11-28 12:22:16  [t=084 ] n=2,057,185 lab=3,401 | pseudo n/prec: lp 357559/ 69.5 cond_gcn 462872/ 85.5 cond_proto 127488/ 30.3
+2026-11-28 12:29:04  [t=085 ] n=2,081,675 lab=3,440 | pseudo n/prec: lp 367034/ 69.3 cond_gcn 462411/ 86.1 cond_proto 129220/ 30.3
+2026-11-28 12:36:08  [t=086 ] n=2,106,165 lab=3,480 | pseudo n/prec: lp 404428/ 69.5 cond_gcn 458783/ 86.8 cond_proto 131797/ 30.3
+Traceback (most recent call last):
+  File "/tmp/bl_code/bl3_pseudolabels.py", line 496, in <module>
+    main()
+    ~~~~^^
+  File "/tmp/bl_code/bl3_pseudolabels.py", line 492, in main
+    run(a, ds, seed, raw)
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/tmp/bl_code/bl3_pseudolabels.py", line 396, in run
+    ch.cg, budget, tcl = C.condense(st, t, gv, agg, labeled, d, device, prev=None if rebuild else ch.cg,
+                         ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                    P=ch.P, tau=ch.tau, elig=ch.elig, H=H)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/bl_code/bl_common.py", line 724, in condense
+    cg = GECCCondenser(gargs, device).condense(ctx)
+  File "/tmp/bl_code/stream_egc.py", line 1180, in condense
+    Cx, ms = weighted_balanced_clustering(X, w, k, init, im, a.kmeans_iters, restarts, a.balance_alpha,
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                          a.fuzziness)
+                                          ^^^^^^^^^^^^
+  File "/tmp/bl_code/stream_egc.py", line 1081, in weighted_balanced_clustering
+    Cx, mass, sse = _fcm(X, w, C0, iters, fuzz) if fuzz > 1.0 else _lloyd(X, w, C0, iters)
+                                                                   ~~~~~~^^^^^^^^^^^^^^^^^
+  File "/tmp/bl_code/stream_egc.py", line 1030, in _lloyd
+    a, md = _assign(X, Cx)
+            ~~~~~~~^^^^^^^
+  File "/tmp/bl_code/stream_egc.py", line 1005, in _assign
+    v, i = _sqd(X[s:s + chunk], Cx).min(1)
+           ~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/bl_code/stream_egc.py", line 998, in _sqd
+    return (X.pow(2).sum(1, keepdim=True) - 2 * X @ Cx.T + Cx.pow(2).sum(1)[None]).clamp_min(0)
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 4.28 GiB. GPU 0 has a total capacity of 14.56 GiB of which 4.04 GiB is free. Including non-PyTorch memory, this process has 10.52 GiB memory in use. Of the allocated memory 10.25 GiB is allocated by PyTorch, and 138.88 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+===== 2026-11-28 12:39:17 exit code 1 =====
+
+===== 2026-11-28 12:39:17 start (GPU 1, attempt 2) =====
+[data] loading ogbn-products from /tmp/bl_data ...
+2026-11-28 12:39:51  [run] ogbn-products_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid10_ch-lp-cond_gcn-cond_proto_nofull_T100_s1  device=cuda:0  script 2026-11-27a  methods ['lp', 'cond_gcn', 'cond_proto']  features raw  warm-up 1..20
+2026-11-28 12:39:51  [data] ogbn-products: 2,449,029 nodes (0 context), 47 classes, 61,859,012 edges, features 100, arrival random, T=100, split per_period 1,469,417/244,905/734,707; valid from step 1, test from step 1
+2026-11-28 12:39:52  [resume] 86 steps done -> continuing at step 87
+Traceback (most recent call last):
+  File "/tmp/bl_code/bl3_pseudolabels.py", line 496, in <module>
+    main()
+    ~~~~^^
+  File "/tmp/bl_code/bl3_pseudolabels.py", line 492, in main
+    run(a, ds, seed, raw)
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/tmp/bl_code/bl3_pseudolabels.py", line 396, in run
+    ch.cg, budget, tcl = C.condense(st, t, gv, agg, labeled, d, device, prev=None if rebuild else ch.cg,
+                         ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                    P=ch.P, tau=ch.tau, elig=ch.elig, H=H)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/bl_code/bl_common.py", line 724, in condense
+    cg = GECCCondenser(gargs, device).condense(ctx)
+  File "/tmp/bl_code/stream_egc.py", line 1180, in condense
+    Cx, ms = weighted_balanced_clustering(X, w, k, init, im, a.kmeans_iters, restarts, a.balance_alpha,
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                          a.fuzziness)
+                                          ^^^^^^^^^^^^
+  File "/tmp/bl_code/stream_egc.py", line 1081, in weighted_balanced_clustering
+    Cx, mass, sse = _fcm(X, w, C0, iters, fuzz) if fuzz > 1.0 else _lloyd(X, w, C0, iters)
+                                                                   ~~~~~~^^^^^^^^^^^^^^^^^
+  File "/tmp/bl_code/stream_egc.py", line 1030, in _lloyd
+    a, md = _assign(X, Cx)
+            ~~~~~~~^^^^^^^
+  File "/tmp/bl_code/stream_egc.py", line 1005, in _assign
+    v, i = _sqd(X[s:s + chunk], Cx).min(1)
+           ~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/bl_code/stream_egc.py", line 998, in _sqd
+    return (X.pow(2).sum(1, keepdim=True) - 2 * X @ Cx.T + Cx.pow(2).sum(1)[None]).clamp_min(0)
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 4.28 GiB. GPU 0 has a total capacity of 14.56 GiB of which 4.13 GiB is free. Including non-PyTorch memory, this process has 10.43 GiB memory in use. Of the allocated memory 10.18 GiB is allocated by PyTorch, and 134.32 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+===== 2026-11-28 12:42:59 exit code 1 =====

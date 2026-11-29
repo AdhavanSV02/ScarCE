@@ -1,0 +1,8 @@
+Short folder names (Windows path limit) = full run names used by the scripts.
+To resume or re-run, rename a folder back to its full name.
+
+bl2/deepwalk = ogbn-products_bl2_deepwalk_dw4x10_scarce_k1_per_period_sel-valid10_nofull_T100_s1
+bl2/fuse = ogbn-products_bl2_fuse_scarce_k1_per_period_sel-valid10_nofull_T100_s1
+bl2/raw_fastrp_degree = ogbn-products_bl2_raw-fastrp-degree_scarce_k1_per_period_sel-valid10_nofull_T100_s1
+bl3/lp_condgcn_condproto = ogbn-products_bl3_full_raw_scarce_k1_per_period_sel-valid10_ch-lp-cond_gcn-cond_proto_nofull_T100_s1
+bl3/none_ensemble_oracle = ogbn-products_bl3_full_raw_scarce_k1_per_period_sel-valid10_ch-none-ensemble-oracle_nofull_T100_s1

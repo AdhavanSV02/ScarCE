@@ -1,0 +1,32 @@
+{
+  "hyperparameters": {
+    "dataset": "pubmed",
+    "reduction_rate": 0.5,
+    "agg_alpha": 0.3,
+    "agg_beta": 0.9,
+    "agg_gamma": -0.2,
+    "eval_wd": 0.0005,
+    "fuzziness": 1.1,
+    "rep_fuzz": 50,
+    "depth": 2,
+    "balance_alpha": 1.0,
+    "run_eval": 10,
+    "eval_epochs": 300,
+    "seed": 1,
+    "evolve": false,
+    "realworld": false
+  },
+  "results": [
+    {
+      "si": "1+2+3+4+5",
+      "n_train": 60,
+      "n_syn": 30,
+      "val_mean": 80.67999999999999,
+      "val_std": 0.25612496949731417,
+      "test_mean": 80.51,
+      "test_std": 0.29816103031751173,
+      "t_reduce": 1.0491788387298584,
+      "t_eval": 269.1881811618805
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# Colab / Kaggle already have torch (CUDA), numpy, scipy, pandas, scikit-learn, tqdm, psutil
+# local PC: install torch first (pytorch.org), then:  pip install -r requirements.txt
+numpy
+scipy
+pandas
+scikit-learn
+tqdm
+psutil
+ogb>=1.3.6
+torch_geometric>=2.3

@@ -1,0 +1,2 @@
+setup job 478981 on node1, Sun Nov 15 16:27:26 IST 2026
+NO INTERNET on this compute node -> run setup_env.sh and prefetch.py on the login node instead

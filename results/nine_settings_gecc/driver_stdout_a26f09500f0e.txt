@@ -1,0 +1,27 @@
+36 runs = seeds [1] x datasets ['flickr', 'ogbn-arxiv', 'ogbn-arxiv-real', 'tmall'] x condensers ['gecc'] x settings [1, 2, 3, 4, 5, 6, 7, 8, 9]
+queue start: 36 runs
+start flickr_gecc_raw_all_s1  (setting 1)
+end   flickr_gecc_raw_all_s1  ok  3.6 min
+start flickr_gecc_fuse_all_s1  (setting 2)
+end   flickr_gecc_fuse_all_s1  ok  3.2 min
+start flickr_gecc_both_all_s1  (setting 3)
+end   flickr_gecc_both_all_s1  ok  4.5 min
+start flickr_gecc_raw_scarce_s1  (setting 4)
+end   flickr_gecc_raw_scarce_s1  ok  2.3 min
+start flickr_gecc_fuse_scarce_s1  (setting 5)
+end   flickr_gecc_fuse_scarce_s1  ok  2.5 min
+start flickr_gecc_both_scarce_s1  (setting 6)
+end   flickr_gecc_both_scarce_s1  ok  3.0 min
+start flickr_gecc_raw_pseudo_s1  (setting 7)
+end   flickr_gecc_raw_pseudo_s1  ok  5.6 min
+start flickr_gecc_fuse_pseudo_s1  (setting 8)
+end   flickr_gecc_fuse_pseudo_s1  ok  5.8 min
+start flickr_gecc_both_pseudo_s1  (setting 9)
+end   flickr_gecc_both_pseudo_s1  ok  9.3 min
+start ogbn-arxiv_gecc_raw_all_s1  (setting 1)
+end   ogbn-arxiv_gecc_raw_all_s1  ok  6.6 min
+start ogbn-arxiv_gecc_fuse_all_s1  (setting 2)
+end   ogbn-arxiv_gecc_fuse_all_s1  ok  7.4 min
+start ogbn-arxiv_gecc_both_all_s1  (setting 3)
+end   ogbn-arxiv_gecc_both_all_s1  ok  7.8 min
+start ogbn-arxiv_gecc_raw_scarce_s1  (setting 4)

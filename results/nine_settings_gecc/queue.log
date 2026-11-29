@@ -1,0 +1,118 @@
+2026-11-05 06:44:15  queue start: 45 runs
+2026-11-05 06:44:15  start cora_gecc_raw_all_s1  (setting 1)
+2026-11-05 06:45:31  end   cora_gecc_raw_all_s1  ok  1.3 min
+2026-11-05 06:45:31  start cora_gecc_fuse_all_s1  (setting 2)
+2026-11-05 06:46:42  end   cora_gecc_fuse_all_s1  ok  1.2 min
+2026-11-05 06:46:42  start cora_gecc_both_all_s1  (setting 3)
+2026-11-05 06:47:55  end   cora_gecc_both_all_s1  ok  1.2 min
+2026-11-05 06:47:55  start cora_gecc_raw_scarce_s1  (setting 4)
+2026-11-05 06:49:04  end   cora_gecc_raw_scarce_s1  ok  1.1 min
+2026-11-05 06:49:04  start cora_gecc_fuse_scarce_s1  (setting 5)
+2026-11-05 06:50:19  end   cora_gecc_fuse_scarce_s1  ok  1.2 min
+2026-11-05 06:50:19  start cora_gecc_both_scarce_s1  (setting 6)
+2026-11-05 06:51:31  end   cora_gecc_both_scarce_s1  ok  1.2 min
+2026-11-05 06:51:31  start cora_gecc_raw_pseudo_s1  (setting 7)
+2026-11-05 06:53:08  end   cora_gecc_raw_pseudo_s1  ok  1.6 min
+2026-11-05 06:53:08  start cora_gecc_fuse_pseudo_s1  (setting 8)
+2026-11-05 06:54:52  end   cora_gecc_fuse_pseudo_s1  ok  1.7 min
+2026-11-05 06:54:53  start cora_gecc_both_pseudo_s1  (setting 9)
+2026-11-05 06:56:32  end   cora_gecc_both_pseudo_s1  ok  1.7 min
+2026-11-05 06:56:32  start citeseer_gecc_raw_all_s1  (setting 1)
+2026-11-05 06:57:45  end   citeseer_gecc_raw_all_s1  ok  1.2 min
+2026-11-05 06:57:45  start citeseer_gecc_fuse_all_s1  (setting 2)
+2026-11-05 06:58:56  end   citeseer_gecc_fuse_all_s1  ok  1.2 min
+2026-11-05 06:58:56  start citeseer_gecc_both_all_s1  (setting 3)
+2026-11-05 07:00:06  end   citeseer_gecc_both_all_s1  ok  1.2 min
+2026-11-05 07:00:06  start citeseer_gecc_raw_scarce_s1  (setting 4)
+2026-11-05 07:01:16  end   citeseer_gecc_raw_scarce_s1  ok  1.2 min
+2026-11-05 07:01:16  start citeseer_gecc_fuse_scarce_s1  (setting 5)
+2026-11-05 07:02:28  end   citeseer_gecc_fuse_scarce_s1  ok  1.2 min
+2026-11-05 07:02:28  start citeseer_gecc_both_scarce_s1  (setting 6)
+2026-11-05 07:03:42  end   citeseer_gecc_both_scarce_s1  ok  1.2 min
+2026-11-05 07:03:42  start citeseer_gecc_raw_pseudo_s1  (setting 7)
+2026-11-05 07:05:20  end   citeseer_gecc_raw_pseudo_s1  ok  1.6 min
+2026-11-05 07:05:20  start citeseer_gecc_fuse_pseudo_s1  (setting 8)
+2026-11-05 07:07:00  end   citeseer_gecc_fuse_pseudo_s1  ok  1.7 min
+2026-11-05 07:07:00  start citeseer_gecc_both_pseudo_s1  (setting 9)
+2026-11-05 07:08:46  end   citeseer_gecc_both_pseudo_s1  ok  1.8 min
+2026-11-05 07:08:46  start pubmed_gecc_raw_all_s1  (setting 1)
+2026-11-05 07:11:11  end   pubmed_gecc_raw_all_s1  ok  2.4 min
+2026-11-05 07:11:11  start pubmed_gecc_fuse_all_s1  (setting 2)
+2026-11-05 07:13:20  end   pubmed_gecc_fuse_all_s1  ok  2.1 min
+2026-11-05 07:13:20  start pubmed_gecc_both_all_s1  (setting 3)
+2026-11-05 07:16:00  end   pubmed_gecc_both_all_s1  ok  2.7 min
+2026-11-05 07:16:00  start pubmed_gecc_raw_scarce_s1  (setting 4)
+2026-11-05 07:17:08  end   pubmed_gecc_raw_scarce_s1  ok  1.1 min
+2026-11-05 07:17:09  start pubmed_gecc_fuse_scarce_s1  (setting 5)
+2026-11-05 07:18:17  end   pubmed_gecc_fuse_scarce_s1  ok  1.1 min
+2026-11-05 07:18:18  start pubmed_gecc_both_scarce_s1  (setting 6)
+2026-11-05 07:19:34  end   pubmed_gecc_both_scarce_s1  ok  1.3 min
+2026-11-05 07:19:34  start pubmed_gecc_raw_pseudo_s1  (setting 7)
+2026-11-05 07:21:24  end   pubmed_gecc_raw_pseudo_s1  ok  1.8 min
+2026-11-05 07:21:24  start pubmed_gecc_fuse_pseudo_s1  (setting 8)
+2026-11-05 07:23:13  end   pubmed_gecc_fuse_pseudo_s1  ok  1.8 min
+2026-11-05 07:23:13  start pubmed_gecc_both_pseudo_s1  (setting 9)
+2026-11-05 07:25:17  end   pubmed_gecc_both_pseudo_s1  ok  2.1 min
+2026-11-05 07:26:59  start dblp_gecc_raw_all_s1  (setting 1)
+2026-11-05 07:27:31  end   dblp_gecc_raw_all_s1  ok  0.5 min
+2026-11-05 07:27:31  start dblp_gecc_fuse_all_s1  (setting 2)
+2026-11-05 07:28:06  end   dblp_gecc_fuse_all_s1  ok  0.6 min
+2026-11-05 07:28:06  start dblp_gecc_both_all_s1  (setting 3)
+2026-11-05 07:28:41  end   dblp_gecc_both_all_s1  ok  0.6 min
+2026-11-05 07:28:42  start dblp_gecc_raw_scarce_s1  (setting 4)
+2026-11-05 07:29:12  end   dblp_gecc_raw_scarce_s1  ok  0.5 min
+2026-11-05 07:29:12  start dblp_gecc_fuse_scarce_s1  (setting 5)
+2026-11-05 07:29:44  end   dblp_gecc_fuse_scarce_s1  ok  0.5 min
+2026-11-05 07:29:45  start dblp_gecc_both_scarce_s1  (setting 6)
+2026-11-05 07:30:18  end   dblp_gecc_both_scarce_s1  ok  0.6 min
+2026-11-05 07:30:18  start dblp_gecc_raw_pseudo_s1  (setting 7)
+2026-11-05 07:31:06  end   dblp_gecc_raw_pseudo_s1  ok  0.8 min
+2026-11-05 07:31:06  start dblp_gecc_fuse_pseudo_s1  (setting 8)
+2026-11-05 07:31:56  end   dblp_gecc_fuse_pseudo_s1  ok  0.8 min
+2026-11-05 07:31:56  start dblp_gecc_both_pseudo_s1  (setting 9)
+2026-11-05 07:32:48  end   dblp_gecc_both_pseudo_s1  ok  0.9 min
+2026-11-05 07:32:48  start elliptic_gecc_raw_all_s1  (setting 1)
+2026-11-05 07:45:43  end   elliptic_gecc_raw_all_s1  ok  12.9 min
+2026-11-05 07:45:43  start elliptic_gecc_fuse_all_s1  (setting 2)
+2026-11-05 07:58:34  end   elliptic_gecc_fuse_all_s1  ok  12.8 min
+2026-11-05 07:58:34  start elliptic_gecc_both_all_s1  (setting 3)
+2026-11-05 08:15:40  end   elliptic_gecc_both_all_s1  ok  17.1 min
+2026-11-05 08:15:41  start elliptic_gecc_raw_scarce_s1  (setting 4)
+2026-11-05 08:19:30  end   elliptic_gecc_raw_scarce_s1  ok  3.8 min
+2026-11-05 08:19:30  start elliptic_gecc_fuse_scarce_s1  (setting 5)
+2026-11-05 08:23:43  end   elliptic_gecc_fuse_scarce_s1  ok  4.2 min
+2026-11-05 08:23:43  start elliptic_gecc_both_scarce_s1  (setting 6)
+2026-11-05 08:28:14  end   elliptic_gecc_both_scarce_s1  ok  4.5 min
+2026-11-05 08:28:14  start elliptic_gecc_raw_pseudo_s1  (setting 7)
+2026-11-05 08:42:15  end   elliptic_gecc_raw_pseudo_s1  ok  14.0 min
+2026-11-05 08:42:15  start elliptic_gecc_fuse_pseudo_s1  (setting 8)
+2026-11-05 08:54:46  end   elliptic_gecc_fuse_pseudo_s1  ok  12.5 min
+2026-11-05 08:54:46  start elliptic_gecc_both_pseudo_s1  (setting 9)
+2026-11-05 09:15:17  end   elliptic_gecc_both_pseudo_s1  ok  20.5 min
+2026-11-05 09:15:17  queue finished
+2026-11-05 09:46:45  queue start: 36 runs
+2026-11-05 09:46:47  start flickr_gecc_raw_all_s1  (setting 1)
+2026-11-05 09:50:21  end   flickr_gecc_raw_all_s1  ok  3.6 min
+2026-11-05 09:50:24  start flickr_gecc_fuse_all_s1  (setting 2)
+2026-11-05 09:53:34  end   flickr_gecc_fuse_all_s1  ok  3.2 min
+2026-11-05 09:53:36  start flickr_gecc_both_all_s1  (setting 3)
+2026-11-05 09:58:03  end   flickr_gecc_both_all_s1  ok  4.5 min
+2026-11-05 09:58:06  start flickr_gecc_raw_scarce_s1  (setting 4)
+2026-11-05 10:00:22  end   flickr_gecc_raw_scarce_s1  ok  2.3 min
+2026-11-05 10:00:24  start flickr_gecc_fuse_scarce_s1  (setting 5)
+2026-11-05 10:02:55  end   flickr_gecc_fuse_scarce_s1  ok  2.5 min
+2026-11-05 10:02:57  start flickr_gecc_both_scarce_s1  (setting 6)
+2026-11-05 10:05:57  end   flickr_gecc_both_scarce_s1  ok  3.0 min
+2026-11-05 10:05:59  start flickr_gecc_raw_pseudo_s1  (setting 7)
+2026-11-05 10:11:32  end   flickr_gecc_raw_pseudo_s1  ok  5.6 min
+2026-11-05 10:11:34  start flickr_gecc_fuse_pseudo_s1  (setting 8)
+2026-11-05 10:17:24  end   flickr_gecc_fuse_pseudo_s1  ok  5.8 min
+2026-11-05 10:17:26  start flickr_gecc_both_pseudo_s1  (setting 9)
+2026-11-05 10:26:47  end   flickr_gecc_both_pseudo_s1  ok  9.3 min
+2026-11-05 10:26:49  start ogbn-arxiv_gecc_raw_all_s1  (setting 1)
+2026-11-05 10:33:27  end   ogbn-arxiv_gecc_raw_all_s1  ok  6.6 min
+2026-11-05 10:33:29  start ogbn-arxiv_gecc_fuse_all_s1  (setting 2)
+2026-11-05 10:40:53  end   ogbn-arxiv_gecc_fuse_all_s1  ok  7.4 min
+2026-11-05 10:40:55  start ogbn-arxiv_gecc_both_all_s1  (setting 3)
+2026-11-05 10:48:44  end   ogbn-arxiv_gecc_both_all_s1  ok  7.8 min
+2026-11-05 10:48:46  start ogbn-arxiv_gecc_raw_scarce_s1  (setting 4)

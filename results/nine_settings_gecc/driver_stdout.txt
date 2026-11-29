@@ -1,0 +1,94 @@
+45 runs = seeds [1] x datasets ['cora', 'citeseer', 'pubmed', 'dblp', 'elliptic'] x condensers ['gecc'] x settings [1, 2, 3, 4, 5, 6, 7, 8, 9]
+queue start: 45 runs
+start cora_gecc_raw_all_s1  (setting 1)
+end   cora_gecc_raw_all_s1  ok  1.3 min
+start cora_gecc_fuse_all_s1  (setting 2)
+end   cora_gecc_fuse_all_s1  ok  1.2 min
+start cora_gecc_both_all_s1  (setting 3)
+end   cora_gecc_both_all_s1  ok  1.2 min
+start cora_gecc_raw_scarce_s1  (setting 4)
+end   cora_gecc_raw_scarce_s1  ok  1.1 min
+start cora_gecc_fuse_scarce_s1  (setting 5)
+end   cora_gecc_fuse_scarce_s1  ok  1.2 min
+start cora_gecc_both_scarce_s1  (setting 6)
+end   cora_gecc_both_scarce_s1  ok  1.2 min
+start cora_gecc_raw_pseudo_s1  (setting 7)
+end   cora_gecc_raw_pseudo_s1  ok  1.6 min
+start cora_gecc_fuse_pseudo_s1  (setting 8)
+end   cora_gecc_fuse_pseudo_s1  ok  1.7 min
+start cora_gecc_both_pseudo_s1  (setting 9)
+end   cora_gecc_both_pseudo_s1  ok  1.7 min
+start citeseer_gecc_raw_all_s1  (setting 1)
+end   citeseer_gecc_raw_all_s1  ok  1.2 min
+start citeseer_gecc_fuse_all_s1  (setting 2)
+end   citeseer_gecc_fuse_all_s1  ok  1.2 min
+start citeseer_gecc_both_all_s1  (setting 3)
+end   citeseer_gecc_both_all_s1  ok  1.2 min
+start citeseer_gecc_raw_scarce_s1  (setting 4)
+end   citeseer_gecc_raw_scarce_s1  ok  1.2 min
+start citeseer_gecc_fuse_scarce_s1  (setting 5)
+end   citeseer_gecc_fuse_scarce_s1  ok  1.2 min
+start citeseer_gecc_both_scarce_s1  (setting 6)
+end   citeseer_gecc_both_scarce_s1  ok  1.2 min
+start citeseer_gecc_raw_pseudo_s1  (setting 7)
+end   citeseer_gecc_raw_pseudo_s1  ok  1.6 min
+start citeseer_gecc_fuse_pseudo_s1  (setting 8)
+end   citeseer_gecc_fuse_pseudo_s1  ok  1.7 min
+start citeseer_gecc_both_pseudo_s1  (setting 9)
+end   citeseer_gecc_both_pseudo_s1  ok  1.8 min
+start pubmed_gecc_raw_all_s1  (setting 1)
+end   pubmed_gecc_raw_all_s1  ok  2.4 min
+start pubmed_gecc_fuse_all_s1  (setting 2)
+end   pubmed_gecc_fuse_all_s1  ok  2.1 min
+start pubmed_gecc_both_all_s1  (setting 3)
+end   pubmed_gecc_both_all_s1  ok  2.7 min
+start pubmed_gecc_raw_scarce_s1  (setting 4)
+end   pubmed_gecc_raw_scarce_s1  ok  1.1 min
+start pubmed_gecc_fuse_scarce_s1  (setting 5)
+end   pubmed_gecc_fuse_scarce_s1  ok  1.1 min
+start pubmed_gecc_both_scarce_s1  (setting 6)
+end   pubmed_gecc_both_scarce_s1  ok  1.3 min
+start pubmed_gecc_raw_pseudo_s1  (setting 7)
+end   pubmed_gecc_raw_pseudo_s1  ok  1.8 min
+start pubmed_gecc_fuse_pseudo_s1  (setting 8)
+end   pubmed_gecc_fuse_pseudo_s1  ok  1.8 min
+start pubmed_gecc_both_pseudo_s1  (setting 9)
+end   pubmed_gecc_both_pseudo_s1  ok  2.1 min
+[data] downloading DBLP + Tmall (SpikeNet Dropbox, ~0.5 GB) to /content/data ...
+start dblp_gecc_raw_all_s1  (setting 1)
+end   dblp_gecc_raw_all_s1  ok  0.5 min
+start dblp_gecc_fuse_all_s1  (setting 2)
+end   dblp_gecc_fuse_all_s1  ok  0.6 min
+start dblp_gecc_both_all_s1  (setting 3)
+end   dblp_gecc_both_all_s1  ok  0.6 min
+start dblp_gecc_raw_scarce_s1  (setting 4)
+end   dblp_gecc_raw_scarce_s1  ok  0.5 min
+start dblp_gecc_fuse_scarce_s1  (setting 5)
+end   dblp_gecc_fuse_scarce_s1  ok  0.5 min
+start dblp_gecc_both_scarce_s1  (setting 6)
+end   dblp_gecc_both_scarce_s1  ok  0.6 min
+start dblp_gecc_raw_pseudo_s1  (setting 7)
+end   dblp_gecc_raw_pseudo_s1  ok  0.8 min
+start dblp_gecc_fuse_pseudo_s1  (setting 8)
+end   dblp_gecc_fuse_pseudo_s1  ok  0.8 min
+start dblp_gecc_both_pseudo_s1  (setting 9)
+end   dblp_gecc_both_pseudo_s1  ok  0.9 min
+start elliptic_gecc_raw_all_s1  (setting 1)
+end   elliptic_gecc_raw_all_s1  ok  12.9 min
+start elliptic_gecc_fuse_all_s1  (setting 2)
+end   elliptic_gecc_fuse_all_s1  ok  12.8 min
+start elliptic_gecc_both_all_s1  (setting 3)
+end   elliptic_gecc_both_all_s1  ok  17.1 min
+start elliptic_gecc_raw_scarce_s1  (setting 4)
+end   elliptic_gecc_raw_scarce_s1  ok  3.8 min
+start elliptic_gecc_fuse_scarce_s1  (setting 5)
+end   elliptic_gecc_fuse_scarce_s1  ok  4.2 min
+start elliptic_gecc_both_scarce_s1  (setting 6)
+end   elliptic_gecc_both_scarce_s1  ok  4.5 min
+start elliptic_gecc_raw_pseudo_s1  (setting 7)
+end   elliptic_gecc_raw_pseudo_s1  ok  14.0 min
+start elliptic_gecc_fuse_pseudo_s1  (setting 8)
+end   elliptic_gecc_fuse_pseudo_s1  ok  12.5 min
+start elliptic_gecc_both_pseudo_s1  (setting 9)
+end   elliptic_gecc_both_pseudo_s1  ok  20.5 min
+queue finished

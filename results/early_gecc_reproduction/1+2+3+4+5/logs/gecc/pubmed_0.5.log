@@ -1,0 +1,16 @@
+2026-10-01 18:58:12,185 - gecc_pubmed_1+2+3+4+5 - INFO - ==== dataset=pubmed, method=gecc, si=1+2+3+4+5 ====
+alpha=0.3, beta=0.9, gamma=-0.2, ewd=0.0005, fuzziness=1.1, rep=50, depth=2, balance_alpha=1.0, reduction_rate=0.5, evolve=False, device=cpu
+2026-10-01 18:58:12,853 - gecc_pubmed_1+2+3+4+5 - INFO - === Finished trans PreAggregation in 0.50 sec ===
+2026-10-01 18:58:12,854 - gecc_pubmed_1+2+3+4+5 - INFO - === Finished ind PreAggregation in 0.50 sec ===
+2026-10-01 18:58:13,395 - gecc_pubmed_1+2+3+4+5 - INFO - Saved ./checkpoints/1+2+3+4+5/reduced_graph/gecc/adj_pubmed_0.5_1.pt
+2026-10-01 18:58:13,396 - gecc_pubmed_1+2+3+4+5 - INFO - === Finished ECA Reduction in 1.04 sec ===
+2026-10-01 19:02:42,589 - gecc_pubmed_1+2+3+4+5 - INFO - Val Mean Accuracy: 80.68 +/- 0.26
+Test Mean Accuracy: 80.51 +/- 0.30
+2026-10-01 19:24:01,000 - gecc_pubmed_1+2+3+4+5 - INFO - ==== dataset=pubmed, method=gecc, si=1+2+3+4+5 ====
+alpha=0.3, beta=0.9, gamma=-0.2, ewd=0.0005, fuzziness=1.1, rep=50, depth=2, balance_alpha=1.0, reduction_rate=0.5, evolve=True, device=cpu
+2026-10-01 19:24:01,528 - gecc_pubmed_1+2+3+4+5 - INFO - === Finished trans PreAggregation in 0.39 sec ===
+2026-10-01 19:24:01,528 - gecc_pubmed_1+2+3+4+5 - INFO - === Finished ind PreAggregation in 0.40 sec ===
+2026-10-01 19:24:02,057 - gecc_pubmed_1+2+3+4+5 - INFO - Saved ./checkpoints/1+2+3+4+5/reduced_graph/gecc/adj_pubmed_0.5_1.pt
+2026-10-01 19:24:02,058 - gecc_pubmed_1+2+3+4+5 - INFO - === Finished ECA Reduction in 0.92 sec ===
+2026-10-01 19:28:50,562 - gecc_pubmed_1+2+3+4+5 - INFO - Val Mean Accuracy: 80.68 +/- 0.26
+Test Mean Accuracy: 80.51 +/- 0.30

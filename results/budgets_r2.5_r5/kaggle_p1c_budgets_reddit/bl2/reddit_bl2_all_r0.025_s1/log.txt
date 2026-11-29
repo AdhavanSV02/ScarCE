@@ -1,0 +1,109 @@
+2026-11-28 09:47:57  [run] reddit_bl2_all_scarce_k1_r0.025_per_period_sel-valid5_nofull_T100_s1  device=cuda:0  script 2026-11-27a  sources ['raw', 'fuse', 'deepwalk', 'fastrp', 'degree']  warm-up 1..20
+2026-11-28 09:47:57  [data] reddit: 232,965 nodes (0 context), 41 classes, 11,606,919 edges, features 602, arrival random, T=100, split per_period 139,779/23,298/69,888; valid from step 1, test from step 1
+2026-11-28 09:47:59  [no_full] the full-graph GCN is skipped: condensed graphs and label propagation only
+2026-11-28 09:48:03  [t=001w] n=2,330 lab=41 | feature s: fuse 0.58 deepwalk 1.54 fastrp 0.01 degree 0.02
+2026-11-28 09:48:05  [t=002w] n=4,660 lab=82 | feature s: fuse 0.05 deepwalk 0.71 fastrp 0.00 degree 0.01
+2026-11-28 09:48:08  [t=003w] n=6,989 lab=123 | feature s: fuse 0.04 deepwalk 1.18 fastrp 0.00 degree 0.01
+2026-11-28 09:48:11  [t=004w] n=9,319 lab=164 | feature s: fuse 0.05 deepwalk 1.61 fastrp 0.00 degree 0.01
+2026-11-28 09:48:24  [t=005w] n=11,649 lab=205 | unlab(10,258) acc G~/G: raw  58.0/  -   fuse  39.3/  -   deepwalk  67.2/  -   fastrp  52.9/  -   degree   6.3/  -   lp  58.9 | feature s: fuse 0.07 deepwalk 2.10 fastrp 0.00 degree 0.01
+2026-11-28 09:48:29  [t=006w] n=13,978 lab=246 | feature s: fuse 0.10 deepwalk 2.70 fastrp 0.01 degree 0.01
+2026-11-28 09:48:35  [t=007w] n=16,308 lab=287 | feature s: fuse 0.11 deepwalk 3.12 fastrp 0.01 degree 0.01
+2026-11-28 09:48:41  [t=008w] n=18,638 lab=328 | feature s: fuse 0.12 deepwalk 3.71 fastrp 0.01 degree 0.01
+2026-11-28 09:48:48  [t=009w] n=20,967 lab=369 | feature s: fuse 0.14 deepwalk 4.22 fastrp 0.01 degree 0.01
+2026-11-28 09:49:05  [t=010w] n=23,297 lab=410 | unlab(20,556) acc G~/G: raw  80.0/  -   fuse  64.2/  -   deepwalk  82.1/  -   fastrp  75.8/  -   degree  10.0/  -   lp  75.3 | feature s: fuse 0.16 deepwalk 4.79 fastrp 0.01 degree 0.01
+2026-11-28 09:49:14  [t=011w] n=25,627 lab=451 | feature s: fuse 0.16 deepwalk 5.22 fastrp 0.01 degree 0.01
+2026-11-28 09:49:23  [t=012w] n=27,956 lab=492 | feature s: fuse 0.19 deepwalk 5.96 fastrp 0.01 degree 0.01
+2026-11-28 09:49:33  [t=013w] n=30,286 lab=533 | feature s: fuse 0.21 deepwalk 6.61 fastrp 0.02 degree 0.01
+2026-11-28 09:49:44  [t=014w] n=32,616 lab=574 | feature s: fuse 0.23 deepwalk 7.10 fastrp 0.02 degree 0.01
+2026-11-28 09:50:08  [t=015w] n=34,945 lab=615 | unlab(30,861) acc G~/G: raw  85.2/  -   fuse  77.3/  -   deepwalk  85.8/  -   fastrp  81.5/  -   degree  14.2/  -   lp  79.9 | feature s: fuse 0.26 deepwalk 7.94 fastrp 0.02 degree 0.01
+2026-11-28 09:50:20  [t=016w] n=37,275 lab=656 | feature s: fuse 0.27 deepwalk 8.45 fastrp 0.02 degree 0.01
+2026-11-28 09:50:33  [t=017w] n=39,605 lab=697 | feature s: fuse 0.32 deepwalk 9.02 fastrp 0.03 degree 0.01
+2026-11-28 09:50:47  [t=018w] n=41,934 lab=738 | feature s: fuse 0.34 deepwalk 9.81 fastrp 0.03 degree 0.01
+2026-11-28 09:51:02  [t=019w] n=44,264 lab=779 | feature s: fuse 0.38 deepwalk 10.44 fastrp 0.03 degree 0.01
+2026-11-28 09:51:35  [tune] reddit|per_period|s1|raw|k1|T100|r0.025|tw20: cached -> {'alpha': 0.9, 'beta': 0.9, 'gamma': 0.3}
+2026-11-28 09:52:17  [tune] reddit|per_period|s1|fuse|k1|T100|r0.025|tw20: best {'alpha': 0.1, 'beta': 0.5, 'gamma': 0.3} (valid acc 0.8002; default coefficients not in the grid) in 42.3s
+2026-11-28 09:52:59  [tune] reddit|per_period|s1|deepwalk|k1|T100|r0.025|tw20: best {'alpha': 0.1, 'beta': 0.0, 'gamma': 0.3} (valid acc 0.8682; default coefficients not in the grid) in 42.0s
+2026-11-28 09:53:44  [tune] reddit|per_period|s1|fastrp|k1|T100|r0.025|tw20: best {'alpha': 0.1, 'beta': 0.9, 'gamma': 0.3} (valid acc 0.8284; default coefficients not in the grid) in 44.8s
+2026-11-28 09:54:29  [tune] reddit|per_period|s1|degree|k1|T100|r0.025|tw20: best {'alpha': 0.1, 'beta': 0.5, 'gamma': 0.3} (valid acc 0.3277; default coefficients not in the grid) in 44.9s
+2026-11-28 09:54:30  [t=020w] n=46,593 lab=820 | unlab(41,174) acc G~/G: raw  88.3/  -   fuse  81.2/  -   deepwalk  87.9/  -   fastrp  84.3/  -   degree  15.2/  -   lp  82.5 | feature s: fuse 0.42 deepwalk 11.29 fastrp 0.04 degree 0.01
+2026-11-28 09:54:47  [t=021 ] n=48,923 lab=861 | feature s: fuse 0.43 deepwalk 12.02 fastrp 0.04 degree 0.01
+2026-11-28 09:55:05  [t=022 ] n=51,253 lab=902 | feature s: fuse 0.48 deepwalk 13.13 fastrp 0.04 degree 0.01
+2026-11-28 09:55:23  [t=023 ] n=53,582 lab=943 | feature s: fuse 0.51 deepwalk 13.23 fastrp 0.05 degree 0.01
+2026-11-28 09:55:43  [t=024 ] n=55,912 lab=984 | feature s: fuse 0.54 deepwalk 14.09 fastrp 0.05 degree 0.01
+2026-11-28 09:56:26  [t=025 ] n=58,242 lab=1,025 | unlab(51,374) acc G~/G: raw  90.0/  -   fuse  83.9/  -   deepwalk  89.2/  -   fastrp  85.6/  -   degree  34.5/  -   lp  84.1 | feature s: fuse 0.59 deepwalk 15.12 fastrp 0.05 degree 0.01
+2026-11-28 09:56:47  [t=026 ] n=60,571 lab=1,066 | feature s: fuse 0.63 deepwalk 15.74 fastrp 0.06 degree 0.01
+2026-11-28 09:57:10  [t=027 ] n=62,901 lab=1,107 | feature s: fuse 0.70 deepwalk 16.95 fastrp 0.06 degree 0.01
+2026-11-28 09:57:33  [t=028 ] n=65,231 lab=1,148 | feature s: fuse 0.75 deepwalk 17.26 fastrp 0.07 degree 0.01
+2026-11-28 09:57:57  [t=029 ] n=67,560 lab=1,189 | feature s: fuse 0.81 deepwalk 18.13 fastrp 0.08 degree 0.01
+2026-11-28 09:58:53  [t=030 ] n=69,890 lab=1,230 | unlab(61,676) acc G~/G: raw  90.8/  -   fuse  85.0/  -   deepwalk  89.8/  -   fastrp  86.8/  -   degree  36.1/  -   lp  85.0 | feature s: fuse 0.86 deepwalk 19.62 fastrp 0.08 degree 0.01
+2026-11-28 09:59:20  [t=031 ] n=72,220 lab=1,271 | feature s: fuse 0.90 deepwalk 19.60 fastrp 0.09 degree 0.01
+2026-11-28 09:59:47  [t=032 ] n=74,549 lab=1,312 | feature s: fuse 0.96 deepwalk 20.48 fastrp 0.09 degree 0.01
+2026-11-28 10:00:16  [t=033 ] n=76,879 lab=1,353 | feature s: fuse 1.03 deepwalk 21.58 fastrp 0.09 degree 0.01
+2026-11-28 10:00:45  [t=034 ] n=79,209 lab=1,394 | feature s: fuse 1.08 deepwalk 22.53 fastrp 0.10 degree 0.02
+2026-11-28 10:01:55  [t=035 ] n=81,538 lab=1,435 | unlab(71,948) acc G~/G: raw  91.2/  -   fuse  86.0/  -   deepwalk  90.2/  -   fastrp  87.8/  -   degree  38.4/  -   lp  85.7 | feature s: fuse 1.15 deepwalk 23.76 fastrp 0.11 degree 0.02
+2026-11-28 10:02:26  [t=036 ] n=83,868 lab=1,476 | feature s: fuse 1.22 deepwalk 24.12 fastrp 0.11 degree 0.02
+2026-11-28 10:03:00  [t=037 ] n=86,198 lab=1,517 | feature s: fuse 1.30 deepwalk 25.67 fastrp 0.12 degree 0.02
+2026-11-28 10:03:35  [t=038 ] n=88,527 lab=1,558 | feature s: fuse 1.38 deepwalk 26.27 fastrp 0.12 degree 0.02
+2026-11-28 10:04:10  [t=039 ] n=90,857 lab=1,599 | feature s: fuse 1.45 deepwalk 27.22 fastrp 0.13 degree 0.02
+2026-11-28 10:05:35  [t=040 ] n=93,186 lab=1,640 | unlab(82,224) acc G~/G: raw  91.7/  -   fuse  86.7/  -   deepwalk  90.6/  -   fastrp  88.1/  -   degree  36.8/  -   lp  86.3 | feature s: fuse 1.51 deepwalk 28.28 fastrp 0.14 degree 0.02
+2026-11-28 10:06:13  [t=041 ] n=95,516 lab=1,681 | feature s: fuse 1.59 deepwalk 29.30 fastrp 0.14 degree 0.02
+2026-11-28 10:06:52  [t=042 ] n=97,846 lab=1,722 | feature s: fuse 1.66 deepwalk 29.78 fastrp 0.15 degree 0.02
+2026-11-28 10:07:32  [t=043 ] n=100,175 lab=1,763 | feature s: fuse 1.73 deepwalk 30.61 fastrp 0.15 degree 0.02
+2026-11-28 10:08:14  [t=044 ] n=102,505 lab=1,804 | feature s: fuse 1.82 deepwalk 32.39 fastrp 0.16 degree 0.02
+2026-11-28 10:09:54  [t=045 ] n=104,835 lab=1,845 | unlab(92,516) acc G~/G: raw  91.9/  -   fuse  87.2/  -   deepwalk  91.1/  -   fastrp  88.3/  -   degree  37.6/  -   lp  86.9 | feature s: fuse 1.91 deepwalk 32.71 fastrp 0.17 degree 0.02
+2026-11-28 10:10:38  [t=046 ] n=107,164 lab=1,886 | feature s: fuse 2.05 deepwalk 33.90 fastrp 0.18 degree 0.02
+2026-11-28 10:11:22  [t=047 ] n=109,494 lab=1,927 | feature s: fuse 2.09 deepwalk 34.47 fastrp 0.19 degree 0.02
+2026-11-28 10:12:09  [t=048 ] n=111,824 lab=1,968 | feature s: fuse 2.20 deepwalk 36.15 fastrp 0.19 degree 0.03
+2026-11-28 10:12:56  [t=049 ] n=114,153 lab=2,009 | feature s: fuse 2.29 deepwalk 36.49 fastrp 0.20 degree 0.03
+2026-11-28 10:14:57  [t=050 ] n=116,483 lab=2,050 | unlab(102,807) acc G~/G: raw  92.1/  -   fuse  87.5/  -   deepwalk  91.4/  -   fastrp  88.9/  -   degree  41.7/  -   lp  87.3 | feature s: fuse 2.36 deepwalk 37.98 fastrp 0.20 degree 0.03
+2026-11-28 10:15:47  [t=051 ] n=118,813 lab=2,091 | feature s: fuse 2.48 deepwalk 39.08 fastrp 0.21 degree 0.03
+2026-11-28 10:16:38  [t=052 ] n=121,142 lab=2,132 | feature s: fuse 2.56 deepwalk 39.22 fastrp 0.22 degree 0.03
+2026-11-28 10:17:31  [t=053 ] n=123,472 lab=2,173 | feature s: fuse 2.65 deepwalk 41.80 fastrp 0.23 degree 0.03
+2026-11-28 10:18:25  [t=054 ] n=125,802 lab=2,214 | feature s: fuse 2.76 deepwalk 41.81 fastrp 0.24 degree 0.03
+2026-11-28 10:20:45  [t=055 ] n=128,131 lab=2,255 | unlab(113,180) acc G~/G: raw  92.3/  -   fuse  88.0/  -   deepwalk  91.6/  -   fastrp  89.3/  -   degree  42.1/  -   lp  87.7 | feature s: fuse 2.88 deepwalk 42.84 fastrp 0.25 degree 0.03
+2026-11-28 10:21:42  [t=056 ] n=130,461 lab=2,296 | feature s: fuse 3.05 deepwalk 43.61 fastrp 0.25 degree 0.03
+2026-11-28 10:22:40  [t=057 ] n=132,791 lab=2,337 | feature s: fuse 3.09 deepwalk 45.55 fastrp 0.26 degree 0.03
+2026-11-28 10:23:39  [t=058 ] n=135,120 lab=2,378 | feature s: fuse 3.19 deepwalk 46.09 fastrp 0.27 degree 0.03
+2026-11-28 10:24:40  [t=059 ] n=137,450 lab=2,419 | feature s: fuse 3.31 deepwalk 47.83 fastrp 0.28 degree 0.04
+2026-11-28 10:27:20  [t=060 ] n=139,779 lab=2,460 | unlab(123,445) acc G~/G: raw  92.6/  -   fuse  88.5/  -   deepwalk  91.8/  -   fastrp  89.6/  -   degree  42.3/  -   lp  88.0 | feature s: fuse 3.42 deepwalk 47.81 fastrp 0.29 degree 0.04
+2026-11-28 10:28:24  [t=061 ] n=142,109 lab=2,501 | feature s: fuse 3.62 deepwalk 49.32 fastrp 0.30 degree 0.04
+2026-11-28 10:29:30  [t=062 ] n=144,439 lab=2,542 | feature s: fuse 3.70 deepwalk 51.73 fastrp 0.31 degree 0.04
+2026-11-28 10:30:36  [t=063 ] n=146,768 lab=2,583 | feature s: fuse 3.78 deepwalk 51.79 fastrp 0.32 degree 0.04
+2026-11-28 10:31:44  [t=064 ] n=149,098 lab=2,624 | feature s: fuse 3.93 deepwalk 53.17 fastrp 0.33 degree 0.04
+2026-11-28 10:34:46  [t=065 ] n=151,428 lab=2,665 | unlab(133,685) acc G~/G: raw  92.7/  -   fuse  88.8/  -   deepwalk  91.9/  -   fastrp  90.0/  -   degree  40.5/  -   lp  88.1 | feature s: fuse 4.03 deepwalk 52.81 fastrp 0.34 degree 0.04
+2026-11-28 10:35:56  [t=066 ] n=153,757 lab=2,706 | feature s: fuse 4.27 deepwalk 54.56 fastrp 0.35 degree 0.04
+2026-11-28 10:37:08  [t=067 ] n=156,087 lab=2,747 | feature s: fuse 4.31 deepwalk 55.92 fastrp 0.36 degree 0.04
+2026-11-28 10:38:22  [t=068 ] n=158,417 lab=2,788 | feature s: fuse 4.48 deepwalk 58.08 fastrp 0.37 degree 0.05
+2026-11-28 10:39:36  [t=069 ] n=160,746 lab=2,829 | feature s: fuse 4.57 deepwalk 57.32 fastrp 0.38 degree 0.05
+2026-11-28 10:43:05  [t=070 ] n=163,076 lab=2,870 | unlab(143,986) acc G~/G: raw  92.9/  -   fuse  89.2/  -   deepwalk  92.1/  -   fastrp  90.2/  -   degree  43.5/  -   lp  88.4 | feature s: fuse 4.68 deepwalk 59.21 fastrp 0.39 degree 0.05
+2026-11-28 10:44:22  [t=071 ] n=165,406 lab=2,911 | feature s: fuse 4.95 deepwalk 60.36 fastrp 0.40 degree 0.05
+2026-11-28 10:45:41  [t=072 ] n=167,735 lab=2,952 | feature s: fuse 4.99 deepwalk 61.79 fastrp 0.41 degree 0.05
+2026-11-28 10:47:02  [t=073 ] n=170,065 lab=2,993 | feature s: fuse 5.11 deepwalk 63.74 fastrp 0.42 degree 0.05
+2026-11-28 10:48:24  [t=074 ] n=172,395 lab=3,034 | feature s: fuse 5.25 deepwalk 63.72 fastrp 0.43 degree 0.05
+2026-11-28 10:52:19  [t=075 ] n=174,724 lab=3,075 | unlab(154,278) acc G~/G: raw  93.0/  -   fuse  89.4/  -   deepwalk  92.3/  -   fastrp  90.3/  -   degree  45.7/  -   lp  88.6 | feature s: fuse 5.36 deepwalk 64.95 fastrp 0.44 degree 0.05
+2026-11-28 10:53:45  [t=076 ] n=177,054 lab=3,116 | feature s: fuse 5.79 deepwalk 66.08 fastrp 0.46 degree 0.06
+2026-11-28 10:55:10  [t=077 ] n=179,384 lab=3,157 | feature s: fuse 5.73 deepwalk 66.93 fastrp 0.46 degree 0.06
+2026-11-28 10:56:38  [t=078 ] n=181,713 lab=3,198 | feature s: fuse 5.82 deepwalk 68.43 fastrp 0.48 degree 0.06
+2026-11-28 10:58:07  [t=079 ] n=184,043 lab=3,239 | feature s: fuse 6.00 deepwalk 69.71 fastrp 0.49 degree 0.06
+2026-11-28 11:02:30  [t=080 ] n=186,372 lab=3,280 | unlab(164,480) acc G~/G: raw  93.2/  -   fuse  89.6/  -   deepwalk  92.5/  -   fastrp  90.6/  -   degree  47.3/  -   lp  88.8 | feature s: fuse 6.17 deepwalk 72.16 fastrp 0.50 degree 0.06
+2026-11-28 11:04:04  [t=081 ] n=188,702 lab=3,321 | feature s: fuse 6.55 deepwalk 73.81 fastrp 0.52 degree 0.06
+2026-11-28 11:05:38  [t=082 ] n=191,032 lab=3,362 | feature s: fuse 6.55 deepwalk 73.36 fastrp 0.53 degree 0.06
+2026-11-28 11:07:15  [t=083 ] n=193,361 lab=3,403 | feature s: fuse 6.69 deepwalk 75.47 fastrp 0.54 degree 0.07
+2026-11-28 11:08:52  [t=084 ] n=195,691 lab=3,444 | feature s: fuse 6.82 deepwalk 76.06 fastrp 0.55 degree 0.07
+2026-11-28 11:13:46  [t=085 ] n=198,021 lab=3,485 | unlab(174,715) acc G~/G: raw  93.3/  -   fuse  89.8/  -   deepwalk  92.6/  -   fastrp  90.6/  -   degree  47.5/  -   lp  88.9 | feature s: fuse 6.98 deepwalk 78.66 fastrp 0.56 degree 0.07
+2026-11-28 11:15:25  [t=086 ] n=200,350 lab=3,526 | feature s: fuse 7.35 deepwalk 76.79 fastrp 0.58 degree 0.07
+2026-11-28 11:17:09  [t=087 ] n=202,680 lab=3,567 | feature s: fuse 7.35 deepwalk 80.96 fastrp 0.59 degree 0.07
+2026-11-28 11:18:51  [t=088 ] n=205,010 lab=3,608 | feature s: fuse 7.52 deepwalk 78.90 fastrp 0.61 degree 0.07
+2026-11-28 11:20:38  [t=089 ] n=207,339 lab=3,649 | feature s: fuse 7.71 deepwalk 83.20 fastrp 0.62 degree 0.07
+2026-11-28 11:26:01  [t=090 ] n=209,669 lab=3,690 | unlab(184,986) acc G~/G: raw  93.3/  -   fuse  90.0/  -   deepwalk  92.8/  -   fastrp  90.7/  -   degree  46.7/  -   lp  89.0 | feature s: fuse 7.89 deepwalk 81.89 fastrp 0.64 degree 0.08
+2026-11-28 11:27:49  [t=091 ] n=211,999 lab=3,731 | feature s: fuse 8.25 deepwalk 84.11 fastrp 0.65 degree 0.08
+2026-11-28 11:29:40  [t=092 ] n=214,328 lab=3,772 | feature s: fuse 8.26 deepwalk 86.70 fastrp 0.66 degree 0.08
+2026-11-28 11:31:33  [t=093 ] n=216,658 lab=3,813 | feature s: fuse 8.45 deepwalk 87.93 fastrp 0.68 degree 0.08
+2026-11-28 11:33:26  [t=094 ] n=218,988 lab=3,854 | feature s: fuse 8.61 deepwalk 88.68 fastrp 0.69 degree 0.08
+2026-11-28 11:39:24  [t=095 ] n=221,317 lab=3,895 | unlab(195,265) acc G~/G: raw  93.4/  -   fuse  90.2/  -   deepwalk  92.8/  -   fastrp  91.1/  -   degree  46.9/  -   lp  89.2 | feature s: fuse 8.78 deepwalk 87.83 fastrp 0.71 degree 0.08
+2026-11-28 11:41:22  [t=096 ] n=223,647 lab=3,936 | feature s: fuse 9.37 deepwalk 90.48 fastrp 0.72 degree 0.09
+2026-11-28 11:43:21  [t=097 ] n=225,977 lab=3,977 | feature s: fuse 9.29 deepwalk 92.81 fastrp 0.73 degree 0.09
+2026-11-28 11:45:22  [t=098 ] n=228,306 lab=4,018 | feature s: fuse 9.71 deepwalk 93.29 fastrp 0.76 degree 0.09
+2026-11-28 11:47:25  [t=099 ] n=230,636 lab=4,059 | feature s: fuse 9.91 deepwalk 95.06 fastrp 0.77 degree 0.09
+2026-11-28 11:53:56  [t=100 ] n=232,965 lab=4,100 | unlab(205,567) acc G~/G: raw  93.5/  -   fuse  90.4/  -   deepwalk  92.9/  -   fastrp  91.3/  -   degree  46.9/  -   lp  89.2 | feature s: fuse 10.10 deepwalk 94.55 fastrp 0.79 degree 0.09
+2026-11-28 11:53:56  [done] reddit_bl2_all_scarce_k1_r0.025_per_period_sel-valid5_nofull_T100_s1

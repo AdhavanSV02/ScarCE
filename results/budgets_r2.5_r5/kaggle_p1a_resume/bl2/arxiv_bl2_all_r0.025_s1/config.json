@@ -1,0 +1,82 @@
+{
+ "args": {
+  "data": "/tmp/bl_data",
+  "results": "/kaggle/working/results/gpu0/bl2",
+  "split": "per_period",
+  "T": 100,
+  "k_labels": 1,
+  "topup": true,
+  "reduction_rate": 0.025,
+  "warmup_frac": 0.2,
+  "tune": true,
+  "tune_runs": 1,
+  "tune_select_every": 10,
+  "select": "valid",
+  "select_every": 1,
+  "epochs": 300,
+  "hidden": 128,
+  "lr": 0.01,
+  "wd": 0.0005,
+  "eval_runs": 3,
+  "eval_every": 1,
+  "gpu": 0,
+  "full_device": "auto",
+  "threads": 0,
+  "list": false,
+  "features": [
+   "raw",
+   "fuse",
+   "deepwalk",
+   "fastrp",
+   "degree"
+  ],
+  "checkpoint_every": 5,
+  "no_full": true,
+  "dw_walks": 10,
+  "dw_walk_len": 20,
+  "device": "cuda:0",
+  "dataset": "ogbn-arxiv-real",
+  "arrival": "time",
+  "default_reduction_rate": 0.01,
+  "t_warmup": 20,
+  "gecc_default": {
+   "alpha": 0.5,
+   "beta": 0.0,
+   "gamma": 0.6
+  },
+  "gecc_fixed": {
+   "fuzziness": 1.0,
+   "depth": 2
+  },
+  "gecc_default_source": "GECC preset",
+  "sources": [
+   "raw",
+   "fuse",
+   "deepwalk",
+   "fastrp",
+   "degree"
+  ]
+ },
+ "data": {
+  "dataset": "ogbn-arxiv-real",
+  "nodes": 169343,
+  "labelled": 169343,
+  "context": 0,
+  "classes": 40,
+  "note": "OGB, time = publication year",
+  "self_loops_removed": 0,
+  "duplicates_removed": 8444,
+  "undirected_edges": 1157799,
+  "arrival": "time",
+  "T": 100,
+  "split": "per_period",
+  "train": 101628,
+  "valid": 16949,
+  "test": 50766,
+  "features": 128,
+  "first_step_with_valid": 1,
+  "first_step_with_test": 1
+ },
+ "common_version": "2026-11-27a",
+ "script_version": "2026-11-27a"
+}

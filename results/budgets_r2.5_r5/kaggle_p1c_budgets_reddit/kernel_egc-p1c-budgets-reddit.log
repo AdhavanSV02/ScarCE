@@ -1,0 +1,109 @@
+[{"stream_name":"stderr","time":6.363350033,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.363430065,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.363439402,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.363444061,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":6.915824593,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.915852021,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.915866043,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.915870244,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":8.771416786,"data":"scripts: ['bl1_condensation.py', 'bl2_features.py', 'bl3_pseudolabels.py', 'bl_common.py', 'queue_driver.py', 'run_settings.py', 'stream_egc.py']\n"}
+,{"stream_name":"stdout","time":8.771453616,"data":"Reddit2 raw files from /kaggle/input/datasets/adhavansv02/egc-reddit2-raw\n"}
+,{"stream_name":"stdout","time":18.946076816,"data":"GPU 0: Tesla T4 14.6 GB\n"}
+,{"stream_name":"stdout","time":18.946131734,"data":"GPU 1: Tesla T4 14.6 GB\n"}
+,{"stream_name":"stdout","time":18.946137015,"data":"torch 2.11.0+cu130 | RAM 31 GB\n"}
+,{"stream_name":"stdout","time":48.389065239,"data":"reddit 232965 nodes\n"}
+,{"stream_name":"stdout","time":48.389260946,"data":"  0.5 min\n"}
+,{"stream_name":"stdout","time":48.412449752,"data":"gpu0 on GPU 0: reddit B1 r0.025, reddit B2 r0.025\n"}
+,{"stream_name":"stdout","time":48.41247019,"data":"gpu1 on GPU 1: reddit B3 r0.025, reddit B3 r0.05\n"}
+,{"stream_name":"stdout","time":108.435199726,"data":"09:27 0.0 h\n"}
+,{"stream_name":"stdout","time":108.633589611,"data":"  gpu0   reddit B1 r0.025                   running on GPU 0\n"}
+,{"stream_name":"stdout","time":108.633629205,"data":"  gpu0   reddit B2 r0.025                   waiting\n"}
+,{"stream_name":"stdout","time":108.633634735,"data":"  gpu1   reddit B3 r0.025                   running on GPU 1\n"}
+,{"stream_name":"stdout","time":108.633639235,"data":"  gpu1   reddit B3 r0.05                    waiting\n"}
+,{"stream_name":"stdout","time":1908.444620858,"data":"09:57 0.5 h\n"}
+,{"stream_name":"stdout","time":1908.639709192,"data":"  gpu0   reddit B1 r0.025                   finished\n"}
+,{"stream_name":"stdout","time":1908.639735509,"data":"  gpu0   reddit B2 r0.025                   running on GPU 0\n"}
+,{"stream_name":"stdout","time":1908.639741766,"data":"  gpu1   reddit B3 r0.025                   running on GPU 1\n"}
+,{"stream_name":"stdout","time":1908.639746168,"data":"  gpu1   reddit B3 r0.05                    waiting\n"}
+,{"stream_name":"stdout","time":3708.44849698,"data":"10:27 1.0 h\n"}
+,{"stream_name":"stdout","time":3708.645844482,"data":"  gpu0   reddit B1 r0.025                   finished\n"}
+,{"stream_name":"stdout","time":3708.645867695,"data":"  gpu0   reddit B2 r0.025                   running on GPU 0\n"}
+,{"stream_name":"stdout","time":3708.645872982,"data":"  gpu1   reddit B3 r0.025                   running on GPU 1\n"}
+,{"stream_name":"stdout","time":3708.645877466,"data":"  gpu1   reddit B3 r0.05                    waiting\n"}
+,{"stream_name":"stdout","time":5508.455169758,"data":"10:57 1.5 h\n"}
+,{"stream_name":"stdout","time":5508.652540952,"data":"  gpu0   reddit B1 r0.025                   finished\n"}
+,{"stream_name":"stdout","time":5508.652583323,"data":"  gpu0   reddit B2 r0.025                   running on GPU 0\n"}
+,{"stream_name":"stdout","time":5508.652587662,"data":"  gpu1   reddit B3 r0.025                   running on GPU 1\n"}
+,{"stream_name":"stdout","time":5508.652591142,"data":"  gpu1   reddit B3 r0.05                    waiting\n"}
+,{"stream_name":"stdout","time":7308.464029455,"data":"11:27 2.0 h\n"}
+,{"stream_name":"stdout","time":7308.659657059,"data":"  gpu0   reddit B1 r0.025                   finished\n"}
+,{"stream_name":"stdout","time":7308.659720401,"data":"  gpu0   reddit B2 r0.025                   running on GPU 0\n"}
+,{"stream_name":"stdout","time":7308.659728769,"data":"  gpu1   reddit B3 r0.025                   running on GPU 1\n"}
+,{"stream_name":"stdout","time":7308.659734193,"data":"  gpu1   reddit B3 r0.05                    waiting\n"}
+,{"stream_name":"stdout","time":9108.467498297,"data":"11:57 2.5 h\n"}
+,{"stream_name":"stdout","time":9108.665712504,"data":"  gpu0   reddit B1 r0.025                   finished\n"}
+,{"stream_name":"stdout","time":9108.66574662,"data":"  gpu0   reddit B2 r0.025                   finished\n"}
+,{"stream_name":"stdout","time":9108.665751802,"data":"  gpu1   reddit B3 r0.025                   finished\n"}
+,{"stream_name":"stdout","time":9108.665755922,"data":"  gpu1   reddit B3 r0.05                    running on GPU 1\n"}
+,{"stream_name":"stdout","time":10908.475184927,"data":"12:27 3.0 h\n"}
+,{"stream_name":"stdout","time":10908.672087774,"data":"  gpu0   reddit B1 r0.025                   finished\n"}
+,{"stream_name":"stdout","time":10908.672112073,"data":"  gpu0   reddit B2 r0.025                   finished\n"}
+,{"stream_name":"stdout","time":10908.672117396,"data":"  gpu1   reddit B3 r0.025                   finished\n"}
+,{"stream_name":"stdout","time":10908.67212183,"data":"  gpu1   reddit B3 r0.05                    running on GPU 1\n"}
+,{"stream_name":"stdout","time":12708.480342661,"data":"12:57 3.5 h\n"}
+,{"stream_name":"stdout","time":12708.678266088,"data":"  gpu0   reddit B1 r0.025                   finished\n"}
+,{"stream_name":"stdout","time":12708.678288786,"data":"  gpu0   reddit B2 r0.025                   finished\n"}
+,{"stream_name":"stdout","time":12708.678295055,"data":"  gpu1   reddit B3 r0.025                   finished\n"}
+,{"stream_name":"stdout","time":12708.678299983,"data":"  gpu1   reddit B3 r0.05                    running on GPU 1\n"}
+,{"stream_name":"stdout","time":14508.488234275,"data":"13:27 4.0 h\n"}
+,{"stream_name":"stdout","time":14508.684797076,"data":"  gpu0   reddit B1 r0.025                   finished\n"}
+,{"stream_name":"stdout","time":14508.684839398,"data":"  gpu0   reddit B2 r0.025                   finished\n"}
+,{"stream_name":"stdout","time":14508.684854301,"data":"  gpu1   reddit B3 r0.025                   finished\n"}
+,{"stream_name":"stdout","time":14508.68485918,"data":"  gpu1   reddit B3 r0.05                    running on GPU 1\n"}
+,{"stream_name":"stdout","time":16308.49364914,"data":"13:57 4.5 h\n"}
+,{"stream_name":"stdout","time":16308.691312777,"data":"  gpu0   reddit B1 r0.025                   finished\n"}
+,{"stream_name":"stdout","time":16308.691333953,"data":"  gpu0   reddit B2 r0.025                   finished\n"}
+,{"stream_name":"stdout","time":16308.691340172,"data":"  gpu1   reddit B3 r0.025                   finished\n"}
+,{"stream_name":"stdout","time":16308.69134476,"data":"  gpu1   reddit B3 r0.05                    running on GPU 1\n"}
+,{"stream_name":"stdout","time":18108.602414602,"data":"14:27 5.0 h\n"}
+,{"stream_name":"stdout","time":18108.698228409,"data":"  gpu0   reddit B1 r0.025                   finished\n"}
+,{"stream_name":"stdout","time":18108.698268715,"data":"  gpu0   reddit B2 r0.025                   finished\n"}
+,{"stream_name":"stdout","time":18108.698273953,"data":"  gpu1   reddit B3 r0.025                   finished\n"}
+,{"stream_name":"stdout","time":18108.698277706,"data":"  gpu1   reddit B3 r0.05                    running on GPU 1\n"}
+,{"stream_name":"stdout","time":18768.619119224,"data":"  gpu0   reddit B1 r0.025                   finished\n"}
+,{"stream_name":"stdout","time":18768.619155346,"data":"  gpu0   reddit B2 r0.025                   finished\n"}
+,{"stream_name":"stdout","time":18768.619168937,"data":"  gpu1   reddit B3 r0.025                   finished\n"}
+,{"stream_name":"stdout","time":18768.619172891,"data":"  gpu1   reddit B3 r0.05                    finished\n"}
+,{"stream_name":"stdout","time":18768.619176793,"data":"saved results_small.zip\n"}
+,{"stream_name":"stdout","time":18768.669326624,"data":"reddit_bl1_raw_scarce_k1_r0.025_per_period_sel-valid5_nofull_T100_s1    DONE evo                     92.36\n"}
+,{"stream_name":"stdout","time":18768.669349998,"data":"reddit_bl1_raw_scarce_k1_r0.025_per_period_sel-valid5_nofull_T100_s1    DONE frozen_cond             33.67\n"}
+,{"stream_name":"stdout","time":18768.669358369,"data":"reddit_bl1_raw_scarce_k1_r0.025_per_period_sel-valid5_nofull_T100_s1    DONE scratch                 92.36\n"}
+,{"stream_name":"stdout","time":18768.669386164,"data":"reddit_bl2_all_scarce_k1_r0.025_per_period_sel-valid5_nofull_T100_s1    DONE deepwalk_cond           91.60\n"}
+,{"stream_name":"stdout","time":18768.669394359,"data":"reddit_bl2_all_scarce_k1_r0.025_per_period_sel-valid5_nofull_T100_s1    DONE degree_cond             42.16\n"}
+,{"stream_name":"stdout","time":18768.669399673,"data":"reddit_bl2_all_scarce_k1_r0.025_per_period_sel-valid5_nofull_T100_s1    DONE fastrp_cond             89.34\n"}
+,{"stream_name":"stdout","time":18768.669403913,"data":"reddit_bl2_all_scarce_k1_r0.025_per_period_sel-valid5_nofull_T100_s1    DONE fuse_cond               88.14\n"}
+,{"stream_name":"stdout","time":18768.66940936,"data":"reddit_bl2_all_scarce_k1_r0.025_per_period_sel-valid5_nofull_T100_s1    DONE lp                      87.57\n"}
+,{"stream_name":"stdout","time":18768.669413909,"data":"reddit_bl2_all_scarce_k1_r0.025_per_period_sel-valid5_nofull_T100_s1    DONE raw_cond                92.36\n"}
+,{"stream_name":"stdout","time":18768.669418269,"data":"reddit_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid5_nofull_T100  DONE cond_gcn_cond           73.67\n"}
+,{"stream_name":"stdout","time":18768.669422479,"data":"reddit_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid5_nofull_T100  DONE cond_proto_cond         84.83\n"}
+,{"stream_name":"stdout","time":18768.669426724,"data":"reddit_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid5_nofull_T100  DONE ensemble_cond           91.30\n"}
+,{"stream_name":"stdout","time":18768.669430945,"data":"reddit_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid5_nofull_T100  DONE lp_cond                 90.42\n"}
+,{"stream_name":"stdout","time":18768.669435324,"data":"reddit_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid5_nofull_T100  DONE ls_cond                 91.37\n"}
+,{"stream_name":"stdout","time":18768.669439594,"data":"reddit_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid5_nofull_T100  DONE none_cond               92.36\n"}
+,{"stream_name":"stdout","time":18768.669443888,"data":"reddit_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid5_nofull_T100  DONE oracle_cond             93.29\n"}
+,{"stream_name":"stdout","time":18768.669448872,"data":"reddit_bl3_full_raw_scarce_k1_r0.05_per_period_sel-valid5_nofull_T100_  DONE cond_gcn_cond           79.83\n"}
+,{"stream_name":"stdout","time":18768.669453549,"data":"reddit_bl3_full_raw_scarce_k1_r0.05_per_period_sel-valid5_nofull_T100_  DONE cond_proto_cond         83.87\n"}
+,{"stream_name":"stdout","time":18768.669468215,"data":"reddit_bl3_full_raw_scarce_k1_r0.05_per_period_sel-valid5_nofull_T100_  DONE ensemble_cond           91.50\n"}
+,{"stream_name":"stdout","time":18768.669472979,"data":"reddit_bl3_full_raw_scarce_k1_r0.05_per_period_sel-valid5_nofull_T100_  DONE lp_cond                 90.54\n"}
+,{"stream_name":"stdout","time":18768.669476734,"data":"reddit_bl3_full_raw_scarce_k1_r0.05_per_period_sel-valid5_nofull_T100_  DONE ls_cond                 91.57\n"}
+,{"stream_name":"stdout","time":18768.669480918,"data":"reddit_bl3_full_raw_scarce_k1_r0.05_per_period_sel-valid5_nofull_T100_  DONE none_cond               92.36\n"}
+,{"stream_name":"stdout","time":18768.669485076,"data":"reddit_bl3_full_raw_scarce_k1_r0.05_per_period_sel-valid5_nofull_T100_  DONE oracle_cond             93.72\n"}
+,{"stream_name":"stderr","time":18771.621246758,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":18771.621275479,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":18771.752916522,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":18771.752940698,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":18772.502345955,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":18772.577871115,"data":"[NbConvertApp] Writing 22246 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":18775.013004417,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":18775.524189335,"data":"[NbConvertApp] Writing 330176 bytes to __results__.html\n"}
+]

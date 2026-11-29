@@ -1,0 +1,21 @@
+Sun Nov  1 06:57:42 AM UTC 2026 start dblp_dygc_both_s1
+Sun Nov  1 06:58:50 AM UTC 2026 end   dblp_dygc_both_s1 (exit 0)
+Sun Nov  1 06:58:50 AM UTC 2026 start dblp_dygc_fuse_s1
+Sun Nov  1 06:59:49 AM UTC 2026 end   dblp_dygc_fuse_s1 (exit 0)
+Sun Nov  1 06:59:49 AM UTC 2026 start dblp_bonsai_both_s1
+Sun Nov  1 07:01:30 AM UTC 2026 end   dblp_bonsai_both_s1 (exit 0)
+Sun Nov  1 07:01:30 AM UTC 2026 start dblp_bonsai_fuse_s1
+Sun Nov  1 07:02:29 AM UTC 2026 end   dblp_bonsai_fuse_s1 (exit 0)
+Sun Nov  1 07:02:29 AM UTC 2026 start tmall_dygc_fuse_s1
+Sun Nov  1 07:03:58 AM UTC 2026 end   tmall_dygc_fuse_s1 (exit 0)
+Sun Nov  1 07:03:58 AM UTC 2026 start tmall_bonsai_fuse_s1
+Sun Nov  1 07:05:10 AM UTC 2026 end   tmall_bonsai_fuse_s1 (exit 0)
+2026-11-03 09:33:44  skip  dblp_dygc_both_s1 (DONE)
+2026-11-03 09:33:45  skip  dblp_dygc_fuse_s1 (DONE)
+2026-11-03 09:33:45  skip  dblp_bonsai_both_s1 (DONE)
+2026-11-03 09:33:45  skip  dblp_bonsai_fuse_s1 (DONE)
+2026-11-03 09:33:45  start tmall_dygc_fuse_s1
+2026-11-03 09:59:19  end   tmall_dygc_fuse_s1  exit=0  25.6 min
+2026-11-03 09:59:19  start tmall_bonsai_fuse_s1
+2026-11-03 10:22:37  end   tmall_bonsai_fuse_s1  exit=0  23.3 min
+2026-11-03 10:22:37  queue finished

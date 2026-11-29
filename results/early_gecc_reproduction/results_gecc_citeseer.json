@@ -1,0 +1,33 @@
+{
+  "hyperparameters": {
+    "dataset": "citeseer",
+    "reduction_rate": 0.5,
+    "agg_alpha": 0.5,
+    "agg_beta": 0.9,
+    "agg_gamma": -0.3,
+    "eval_wd": 0.001,
+    "fuzziness": 1.3,
+    "rep_fuzz": 50,
+    "depth": 2,
+    "balance_alpha": 1.0,
+    "run_eval": 10,
+    "eval_epochs": 300,
+    "seed": 1,
+    "evolve": false,
+    "no_incremental": false,
+    "realworld": false
+  },
+  "results": [
+    {
+      "si": "1+2+3+4+5",
+      "n_train": 120,
+      "n_syn": 60,
+      "val_mean": 74.53999999999999,
+      "val_std": 0.20099751242241798,
+      "test_mean": 73.10000000000001,
+      "test_std": 0.3033150177620623,
+      "t_reduce": 19.1473171710968,
+      "t_eval": 178.25452589988708
+    }
+  ]
+}

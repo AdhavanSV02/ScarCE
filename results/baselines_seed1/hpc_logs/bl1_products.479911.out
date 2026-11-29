@@ -1,0 +1,20 @@
+job 479911 on gnode1, Tue Nov 17 16:36:26 IST 2026: baseline 1, dataset ogbn-products, seeds 1, extra ''
+name, memory.total [MiB], driver_version
+Tesla P100-PCIE-16GB, 16384 MiB, 535.129.03
+Tesla P100-PCIE-16GB, 16384 MiB, 535.129.03
+torch 2.5.1+cu118 | GPU Tesla P100-PCIE-16GB | capability (6, 0)
+[data] loading ogbn-products from /home/sbgroup2/AdhavanSV/DScMinorScripts/data ...
+2026-11-17 16:38:26  [run] ogbn-products_bl1_raw_scarce_k1_per_period_sel-valid10_T100_s1  device=cuda:0  script 2026-11-15a  features raw  warm-up 1..20  GECC default {'alpha': 0.1, 'beta': 0.0, 'gamma': 0.9} (GECC preset)
+2026-11-17 16:38:26  [data] ogbn-products: 2,449,029 nodes (0 context), 47 classes, 61,859,012 edges, features 100, arrival random, T=100, split per_period 1,469,417/244,905/734,707; valid from step 1, test from step 1
+2026-11-17 16:38:28  [resume] 92 steps done -> continuing at step 93
+2026-11-17 16:38:54  [t=093 ] n=2,277,597 lab=3,765 G~=2277/2277 build 23.92s
+2026-11-17 16:39:18  [t=094 ] n=2,302,088 lab=3,804 G~=2302/2302 build 22.64s
+2026-11-17 16:39:40  [t=095 ] n=2,326,578 lab=3,845 G~=2326/2326 build 20.15s
+2026-11-17 16:40:06  [t=096 ] n=2,351,068 lab=3,887 G~=2351/2351 build 23.30s
+2026-11-17 16:40:31  [t=097 ] n=2,375,559 lab=3,929 G~=2375/2375 build 23.78s
+2026-11-17 16:40:57  [t=098 ] n=2,400,049 lab=3,968 G~=2400/2400 build 24.04s
+2026-11-17 16:41:23  [t=099 ] n=2,424,539 lab=4,010 G~=2424/2424 build 24.23s
+[full GCN] GPU out of memory on G_t with 2,449,029 nodes -> training the full-graph GCN on the CPU (28 threads)
+2026-11-17 18:36:10  [t=100 ] n=2,449,029 lab=4,052 G~=2449/2449 build 22.24s | unlab(2,200,072) acc G  60.1 G~evo  54.3 G~scr  53.7 frozG  15.8 frozG~  13.5 | fid G~evo  70.1 | time G 6202.29s G~evo 26.61s (233.1x)
+2026-11-17 18:36:10  [done] ogbn-products_bl1_raw_scarce_k1_per_period_sel-valid10_T100_s1
+finished Tue Nov 17 18:36:36 IST 2026

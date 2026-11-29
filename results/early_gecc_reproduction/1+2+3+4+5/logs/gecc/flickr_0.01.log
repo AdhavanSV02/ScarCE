@@ -1,0 +1,6 @@
+2026-10-02 10:23:28,545 - gecc_flickr_1+2+3+4+5 - INFO - ==== dataset=flickr, method=gecc, si=1+2+3+4+5 ====
+alpha=0.2, beta=0.0, gamma=0.3, ewd=0.001, fuzziness=1.0, rep=1, depth=2, balance_alpha=1.0, reduction_rate=0.01, evolve=False, device=cpu
+2026-10-02 10:23:32,149 - gecc_flickr_1+2+3+4+5 - INFO - === Finished ind PreAggregation in 1.84 sec ===
+2026-10-02 10:48:36,522 - gecc_flickr_1+2+3+4+5 - INFO - ==== dataset=flickr, method=gecc, si=1+2+3+4+5 ====
+alpha=0.2, beta=0.0, gamma=0.3, ewd=0.001, fuzziness=1.0, rep=1, depth=2, balance_alpha=1.0, reduction_rate=0.01, evolve=False, device=cpu
+2026-10-02 10:48:38,806 - gecc_flickr_1+2+3+4+5 - INFO - === Finished ind PreAggregation in 0.78 sec ===

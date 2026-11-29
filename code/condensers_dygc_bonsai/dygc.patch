@@ -1,0 +1,276 @@
+--- a/stream_gecc.py	2026-10-06 09:12:25.391181774 +0000
++++ b/stream_gecc.py	2026-10-06 09:14:31.717188209 +0000
+@@ -757,6 +757,10 @@
+     cls_loss: Optional[torch.Tensor]  # [C] EMA of prequential per-class NLL
+     extra_restarts: int
+     C: int
++    # optional, only used by graph-aware condensers (DyGC)
++    H: Optional[torch.Tensor] = None   # [n,d] base features of the seen nodes (before hop aggregation)
++    snaps: Optional[object] = None     # callable: list of stream steps -> list of GraphView on the same n nodes
++    t: int = 0                         # current stream step
+ 
+ 
+ class GECCCondenser:
+@@ -832,7 +836,225 @@
+         return CondensedGraph(torch.cat(feats), torch.cat(labs), torch.cat(masses))
+ 
+ 
+-CONDENSERS = {"gecc": GECCCondenser, "random": RandomCondenser}   # register new condensers here
++# =============================================================================
++# 6b. DyGC condenser  (Chen et al., "Evolution-consistent dynamic graph condensation", Pattern Recognition 2026)
++# =============================================================================
++# Mapping onto the stream: the induced graphs G_{s_1} c ... c G_{s_S=t} (S evenly spaced steps of the history) ARE a
++# discrete-time dynamic graph on the node set [0:n_t) (nodes that have not arrived yet are dangling, exactly the
++# paper's convention).  DyGC learns a synthetic dynamic graph (X~[S,m,d], binary spiking A~[S,m,m]) whose class-wise
++# "state-evolution field" matches the real one (MMD) + a task loss from a teacher.  The final-snapshot state of the
++# synthetic graph is exported in GECC's aggregated-feature space, so every downstream consumer (cond_gcn, cond_proto,
++# eval) works unchanged.  Pure torch; nothing from the DyGC repo is imported (the repo needs torch_sparse/deeprobust).
++class _ArctanSpike(torch.autograd.Function):
++    @staticmethod
++    def forward(ctx, x, alpha):
++        ctx.save_for_backward(x)
++        ctx.alpha = alpha
++        return x.gt(0).float()
++
++    @staticmethod
++    def backward(ctx, g):
++        (x,) = ctx.saved_tensors
++        return g / (1 + ctx.alpha * x * x), None
++
++
++class SpikeStructure(nn.Module):
++    """Spike-induced structure evolution (repo: SNN_PGE + LIF). One LIF neuron per node pair; stimulus = standardised
++    <x_i,x_j>; membrane v_t=(1-tau)v_{t-1}+tau*stim_t persists over snapshots; spike (binary edge) when v>sigmoid(vth_t),
++    soft reset. Parameters do not depend on m, so the module is warm-started across stream steps."""
++
++    def __init__(self, n_steps, alpha=1.0, vth_bias=0.0):
++        super().__init__()
++        self.tau = nn.Parameter(torch.zeros(()))
++        self.vth = nn.Parameter(torch.randn(n_steps) + vth_bias)      # repo: randn (-> ~25-35% dense graphs); bias>0 -> sparser
++        self.bn_w, self.bn_b = nn.Parameter(torch.ones(())), nn.Parameter(torch.zeros(()))
++        self.alpha, self.n_steps = alpha, n_steps
++
++    def forward(self, X):  # X [S,m,d] -> [S,m,m] symmetric binary adjacency, zero diagonal
++        S, m, _ = X.shape
++        tau, v, out = torch.sigmoid(self.tau), 0.0, []
++        off = 1 - torch.eye(m, device=X.device)
++        for j in range(S):
++            s = X[j] @ X[j].T                                              # all pair stimuli without the m^2*d gather
++            s = (s - s.mean()) / (s.std(unbiased=False) + 1e-5) * self.bn_w + self.bn_b
++            s = s + s.T
++            v = (1 - tau) * v + tau * s
++            spk = _ArctanSpike.apply(v - torch.sigmoid(self.vth[self.n_steps - S + j]), self.alpha)
++            v = (1 - spk) * v + spk * (tau * v)                            # v_reset = 0 (repo)
++            out.append(spk * off)
++        return torch.stack(out)
++
++
++def _dense_norm(A):  # D^-1/2 (A+I) D^-1/2 on [..,m,m], differentiable w.r.t. A
++    A = A + torch.eye(A.shape[-1], device=A.device)
++    d = A.sum(-1).pow(-0.5)
++    return d.unsqueeze(-1) * A * d.unsqueeze(-2)
++
++
++def _evo_field(X_list, prop, K, alpha_t, rows=None):
++    """State-evolution field: per snapshot j  [x, h1, .., hK], h_k = alpha_t*h_k(j-1) + (1-alpha_t)*prop(j, h_{k-1})
++    (hop states smoothed over time, as in the repo's _precompute_features). Returns [n_rows, S, (K+1)*d]."""
++    mem, out = [None] * K, []
++    for j, X in enumerate(X_list):
++        blocks, temp = [X], X
++        for k in range(K):
++            ag = prop(j, temp)
++            if j > 0:
++                ag = alpha_t * mem[k] + (1 - alpha_t) * ag
++            mem[k] = ag
++            blocks.append(ag)
++            temp = ag
++        out.append(torch.cat([b if rows is None else b[rows] for b in blocks], 1))
++    return torch.stack(out, 1)
++
++
++_MMD_MULT = (0.25, 0.5, 1.0, 2.0, 4.0)
++
++
++def _ksum(D2, bw):  # multi-bandwidth RBF (repo: RBF, 5 kernels, factor 2)
++    return sum(torch.exp(-D2 / (bw * mu)) for mu in _MMD_MULT)
++
++
++class DyGCCondenser:
++    """DyGC as a drop-in condenser (--condenser dygc).
++    Same membership / loss-aware budget rules as GECCCondenser; real class-c state-evolution samples are matched with
++    class-c synthetic nodes by (weighted) MMD; teacher = static GCN trained on revealed + confident pseudo labels.
++    State kept across steps: SSE parameters, per-class synthetic features (warm start), teacher."""
++
++    def __init__(self, args, dev):
++        self.a, self.dev = args, dev
++        self.gen, self.mem, self.teacher, self.first = None, {}, None, True
++
++    def _fit_teacher(self, ctx, A_hat):
++        a = self.a
++        conf, pred = ctx.P.max(1)
++        idx = (ctx.lab_mask | (conf >= ctx.tau)).nonzero().squeeze(1)
++        w = torch.where(ctx.lab_mask[idx], torch.full_like(conf[idx], a.w_lab), conf[idx])
++        d, ep = ctx.H.shape[1], a.dygc_teacher_epochs
++        if self.teacher is None or self.teacher.d != d:
++            self.teacher, ep = GCN(d, a.hidden, ctx.C, dropout=0.5).to(self.dev), a.cond_epochs
++        for p in self.teacher.parameters():
++            p.requires_grad_(True)
++        train_gcn(self.teacher, ctx.H, A_hat, pred[idx], w, ep, a.lr, a.wd, idx=idx)
++        for p in self.teacher.parameters():
++            p.requires_grad_(False)
++        return self.teacher
++
++    def condense(self, ctx: CondenseContext) -> CondensedGraph:
++        a, C, dev, H = self.a, ctx.C, self.dev, ctx.H
++        if ctx.snaps is None or H is None:
++            raise RuntimeError("dygc needs ctx.H / ctx.snaps (set in run())")
++        # ---- 1. membership + loss-aware budget (identical rules to GECCCondenser) ---------------------------------
++        P, conf = ctx.P, ctx.P.max(1).values
++        keep = ~ctx.lab_mask & (conf >= ctx.tau)
++        M = ((P >= a.min_soft) & keep[:, None]) if a.soft_membership else (F.one_hot(P.argmax(1), C).bool() & keep[:, None])
++        Wm = torch.zeros_like(P)
++        Wm[M] = P[M].pow(a.conf_pow)
++        Wm[ctx.lab_mask] = P[ctx.lab_mask] * a.w_lab
++        n_c = allocate_budget(ctx.budget, Wm.sum(0), (Wm > 0).sum(0), ctx.cls_loss, a.loss_kappa, a.min_per_class)
++        cls = [c for c in range(C) if int(n_c[c]) > 0]
++        ks = [int(n_c[c]) for c in cls]
++        so = np.cumsum([0] + ks)                                                  # synthetic row offsets per class
++        labels_syn = torch.cat([torch.full((k,), c, dtype=torch.long, device=dev) for c, k in zip(cls, ks)])
++        m = int(so[-1])
++        # ---- 2. the stream history as a dynamic graph --------------------------------------------------------------
++        ts = sorted(set(np.round(np.linspace(1, ctx.t, min(a.dygc_snaps, ctx.t))).astype(int).tolist()))
++        gvs, S, K, at = ctx.snaps(ts), len(ts), a.depth, a.dygc_temporal_alpha
++        fscale = H.float().std().clamp_min(1e-6)
++        # ---- 3. real side: class-wise samples of the state-evolution field + precomputed XX, bandwidth -------------
++        idxs, wxs = [], []
++        for c in cls:
++            idx = (Wm[:, c] > 0).nonzero().squeeze(1)
++            w = Wm[idx, c]
++            if idx.numel() > a.dygc_max_real:                                      # unbiased subsample of the weighted set
++                idx, w = idx[torch.multinomial(w, a.dygc_max_real, replacement=False)], torch.ones(a.dygc_max_real, device=dev)
++            idxs.append(idx)
++            wxs.append(w / w.sum())
++        ro = np.cumsum([0] + [i.numel() for i in idxs])
++        with torch.no_grad():
++            Fr = _evo_field([H] * S, lambda j, x: torch.sparse.mm(gvs[j].A_hat, x), K, at, torch.cat(idxs))
++            Fr = Fr.reshape(Fr.shape[0], -1)
++            Xr, bws, xxs = [], [], []
++            for i in range(len(cls)):
++                X = Fr[ro[i]:ro[i + 1]]
++                sub = X[:1024]
++                n_ = sub.shape[0]
++                bw = (_sqd(sub, sub).sum() / max(n_ * n_ - n_, 1)).clamp_min(1e-8)
++                Xr.append(X)
++                bws.append(bw)
++                xxs.append(wxs[i] @ _ksum(_sqd(X, X), bw) @ wxs[i])
++        # ---- 4. synthetic initialisation (warm start from the previous step, new rows from real samples) ----------
++        feat0 = torch.empty(S, m, H.shape[1], device=dev)
++        for i, c in enumerate(cls):
++            k, o, old, take = ks[i], int(so[i]), self.mem.get(c), 0
++            if old is not None and a.warm_start:
++                ti = torch.linspace(0, old.shape[0] - 1, S).round().long()
++                take = min(k, old.shape[1])
++                feat0[:, o:o + take] = old[ti][:, :take]
++            if take < k:
++                need = k - take
++                pick = idxs[i][torch.multinomial(wxs[i], need, replacement=need > idxs[i].numel())]
++                base = H[pick][None].expand(S, -1, -1)
++                feat0[:, o + take:o + k] = base + 0.01 * fscale * torch.randn_like(base) if a.dygc_init == "real" else torch.randn_like(base)
++        feat = nn.Parameter(feat0)
++        if self.gen is None:
++            self.gen = SpikeStructure(a.dygc_snaps, vth_bias=a.dygc_vth_bias).to(dev)
++        opt_f = torch.optim.Adam([feat], lr=a.dygc_lr_feat * float(fscale))
++        opt_g = torch.optim.Adam(self.gen.parameters(), lr=a.dygc_lr_adj)
++        teacher = self._fit_teacher(ctx, gvs[-1].A_hat) if a.dygc_teacher == "gcn" else None
++        coeff = torch.tensor(ks, dtype=torch.float, device=dev)
++        coeff = coeff / coeff.max()
++        if a.loss_kappa > 0 and ctx.cls_loss is not None and (~torch.isnan(ctx.cls_loss[cls])).any():   # loss-aware class weights
++            lc = ctx.cls_loss[cls]
++            lc = torch.nan_to_num(lc, nan=float(lc[~torch.isnan(lc)].mean()))
++            coeff = coeff * (1 + a.loss_kappa * lc / lc.mean().clamp_min(1e-8))
++        coeff = coeff / coeff.sum()
++        # ---- 5. optimisation:  L = loss_factor * MMD(field) + CE(teacher(X~, A~), y~)  (repo) ----------------------
++        iters = a.dygc_iters_first if self.first else a.dygc_iters
++        iters = int(round(iters * (1 + ctx.extra_restarts / max(a.restart_extra, 1))))   # loss jumped -> optimise longer
++        mmd = hard = torch.zeros((), device=dev)
++        for _ in range(iters):
++            An = _dense_norm(self.gen(feat))
++            Fs = _evo_field(list(feat), lambda j, x: An[j] @ x, K, at)             # [m,S,(K+1)d]
++            mmd = 0.0
++            for i in range(len(cls)):
++                Y = Fs[so[i]:so[i + 1]].reshape(ks[i], -1)
++                xy = (wxs[i] * _ksum(_sqd(Xr[i], Y), bws[i]).mean(1)).sum()
++                mmd = mmd + coeff[i] * (xxs[i] - 2 * xy + _ksum(_sqd(Y, Y), bws[i]).mean())
++            loss = a.dygc_loss_factor * mmd
++            if teacher is not None:
++                hard = sum(F.cross_entropy(teacher(feat[j], An[j]), labels_syn) for j in range(S)) / S
++                loss = loss + hard
++            opt_f.zero_grad()
++            opt_g.zero_grad()
++            loss.backward()
++            opt_f.step()
++            opt_g.step()
++        self.first = False
++        # ---- 6. export: final-snapshot state in GECC's aggregated space (cg.adj=None as in GECC) -------------------
++        with torch.no_grad():
++            A = self.gen(feat)
++            last = gecc_aggregate(_dense_norm(A[-1]).to_sparse(), feat[-1], a.agg_alpha, a.agg_beta, a.agg_gamma, a.depth)
++            masses = []
++            for i, c in enumerate(cls):
++                k, Fc = ks[i], last[so[i]:so[i + 1]]
++                if a.dygc_mass == "assign":                                       # real mass nearest to each synthetic node
++                    ia = (Wm[:, c] > 0).nonzero().squeeze(1)
++                    asg, _ = _assign(ctx.agg[ia], Fc)
++                    ms = torch.zeros(k, device=dev).index_add_(0, asg, Wm[ia, c])
++                    ms = ms + 0.01 * ms.sum() / k
++                else:
++                    ms = torch.full((k,), float(Wm[:, c].sum()) / k, device=dev)
++                masses.append(ms)
++                order = ms.argsort(descending=True)                               # heaviest first -> kept first on shrink
++                self.mem[c] = feat[:, so[i]:so[i + 1]][:, order].detach().clone()
++        return CondensedGraph(last, labels_syn, torch.cat(masses),
++                              meta=dict(n_c=n_c.tolist(), dygc_S=S, dygc_iters=iters, dygc_mmd=float(mmd),
++                                        dygc_hard=float(hard), dygc_density=float(A.mean()),
++                                        dyn_feat=feat.detach(), dyn_adj=A.bool()))
++
++
++CONDENSERS = {"gecc": GECCCondenser, "random": RandomCondenser, "dygc": DyGCCondenser}   # register new condensers here
+ 
+ 
+ # =============================================================================
+@@ -1012,6 +1234,20 @@
+     g("--restart_extra", type=int, default=4, help="max extra restarts when the loss jumps")
+     g("--loss_ema", type=float, default=0.7)
+     g("--warm_start", action=B, default=True)
++    # DyGC (--condenser dygc); depth / agg_* / loss_kappa / w_lab / min_soft are shared with GECC
++    g("--dygc_snaps", type=int, default=4, help="#evenly spaced stream steps used as snapshots of the dynamic graph")
++    g("--dygc_temporal_alpha", type=float, default=0.1, help="temporal smoothing of hop states (repo: temporal_alpha)")
++    g("--dygc_iters_first", type=int, default=100)
++    g("--dygc_iters", type=int, default=30, help="warm-started iterations per stream step")
++    g("--dygc_lr_feat", type=float, default=0.01, help="x feature scale (std of the base features)")
++    g("--dygc_lr_adj", type=float, default=0.01)
++    g("--dygc_loss_factor", type=float, default=10.0, help="MMD weight (repo: loss_factor)")
++    g("--dygc_teacher", default="gcn", choices=["gcn", "none"], help="gcn: static GCN on revealed+pseudo labels; none: MMD only")
++    g("--dygc_teacher_epochs", type=int, default=50)
++    g("--dygc_vth_bias", type=float, default=0.0, help="shift of the initial spike thresholds (0 = repo); >0 gives sparser synthetic graphs")
++    g("--dygc_max_real", type=int, default=2048, help="max real samples per class in the MMD")
++    g("--dygc_init", default="real", choices=["real", "randn"], help="new synthetic rows: real samples (+noise) | N(0,1) as in the repo")
++    g("--dygc_mass", default="assign", choices=["assign", "uniform"], help="cg.mass: nearest-real-mass | uniform per class")
+     # GCNs / evaluation
+     g("--hidden", type=int, default=128)
+     g("--lr", type=float, default=0.01)
+@@ -1210,11 +1446,13 @@
+         # ---- 5. loss-aware condensation -> G~_t ----------------------------------------------------
+         budget = a.n_syn if a.n_syn > 0 else max(int(a.reduction_rate * n_t), C * a.min_per_class)
+         ctx = CondenseContext(agg, P, labeled[:n_t], tau, budget, cond_prev if a.warm_start else None,
+-                              cls_loss.clone(), extra, C)
++                              cls_loss.clone(), extra, C, H=H, t=t,
++                              snaps=lambda ts, n=n_t, g=gv, tt=t: [g if s == tt else GraphView(e_lo[:int(st.m_t[s])], e_hi[:int(st.m_t[s])], n) for s in ts])
+         cg = condenser.condense(ctx)
+         cond_model.fit(cg)
+         cond_prev = cg
+         rec.update(n_syn=int(cg.feat.shape[0]), extra_restarts=extra)
++        rec.update({k: v for k, v in cg.meta.items() if k.startswith("dygc_")})
+ 
+         # ---- 6. evaluation ------------------------------------------------------------------------
+         if t % a.eval_every == 0 or t == T:

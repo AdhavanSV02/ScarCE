@@ -1,0 +1,126 @@
+
+===== 2026-11-27 23:10:02 start (GPU 1, attempt 1) =====
+[data] loading ogbn-products from /tmp/bl_data ...
+2026-11-27 23:10:40  [run] ogbn-products_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid10_ch-lp-cond_gcn-cond_proto_nofull_T100_s1  device=cuda:0  script 2026-11-27a  methods ['lp', 'cond_gcn', 'cond_proto']  features raw  warm-up 1..20
+2026-11-27 23:10:40  [data] ogbn-products: 2,449,029 nodes (0 context), 47 classes, 61,859,012 edges, features 100, arrival random, T=100, split per_period 1,469,417/244,905/734,707; valid from step 1, test from step 1
+2026-11-27 23:10:43  [t=001w] n=24,491 lab=39 | pseudo n/prec: lp 70/ 50.0 cond_gcn 0/  -   cond_proto 0/  -  
+2026-11-27 23:10:46  [t=002w] n=48,981 lab=79 | pseudo n/prec: lp 1608/ 45.0 cond_gcn 292/  6.5 cond_proto 3/ 66.7
+2026-11-27 23:10:48  [t=003w] n=73,471 lab=120 | pseudo n/prec: lp 325/ 61.5 cond_gcn 56/  5.4 cond_proto 8/ 87.5
+2026-11-27 23:10:51  [t=004w] n=97,962 lab=159 | pseudo n/prec: lp 1918/ 59.1 cond_gcn 92/  7.6 cond_proto 13/ 84.6
+2026-11-27 23:10:55  [t=005w] n=122,452 lab=198 | pseudo n/prec: lp 2582/ 60.5 cond_gcn 115/  7.8 cond_proto 18/ 83.3
+2026-11-27 23:11:01  [t=006w] n=146,942 lab=237 | pseudo n/prec: lp 3812/ 60.7 cond_gcn 150/  7.3 cond_proto 21/ 76.2
+2026-11-27 23:11:07  [t=007w] n=171,433 lab=277 | pseudo n/prec: lp 6127/ 60.7 cond_gcn 165/ 10.9 cond_proto 38/ 65.8
+2026-11-27 23:11:17  [t=008w] n=195,923 lab=316 | pseudo n/prec: lp 7539/ 62.0 cond_gcn 3482/ 21.9 cond_proto 94/ 41.5
+2026-11-27 23:11:28  [t=009w] n=220,413 lab=357 | pseudo n/prec: lp 10383/ 61.1 cond_gcn 6385/ 37.5 cond_proto 127/ 38.6
+2026-11-27 23:11:55  [t=010w] n=244,903 lab=396 | pseudo n/prec: lp 9415/ 61.4 cond_gcn 717/ 36.4 cond_proto 264/ 33.0 | G~ acc unlab(219,872)/shared(210,644): lp  39.2/ 38.3 cond_gcn  20.9/ 20.3 cond_proto  26.1/ 25.4
+2026-11-27 23:12:04  [t=011w] n=269,394 lab=435 | pseudo n/prec: lp 9134/ 63.1 cond_gcn 629/ 39.1 cond_proto 494/ 36.6
+2026-11-27 23:12:16  [t=012w] n=293,884 lab=475 | pseudo n/prec: lp 9691/ 62.9 cond_gcn 2698/ 56.1 cond_proto 752/ 30.3
+2026-11-27 23:12:32  [t=013w] n=318,374 lab=517 | pseudo n/prec: lp 10390/ 62.8 cond_gcn 5730/ 66.0 cond_proto 1071/ 27.0
+2026-11-27 23:12:50  [t=014w] n=342,865 lab=559 | pseudo n/prec: lp 9300/ 62.8 cond_gcn 12082/ 70.8 cond_proto 1456/ 23.6
+2026-11-27 23:13:10  [t=015w] n=367,355 lab=599 | pseudo n/prec: lp 9784/ 62.9 cond_gcn 12748/ 68.7 cond_proto 1869/ 22.1
+2026-11-27 23:13:32  [t=016w] n=391,845 lab=639 | pseudo n/prec: lp 14572/ 63.0 cond_gcn 14721/ 64.1 cond_proto 2409/ 20.8
+2026-11-27 23:13:57  [t=017w] n=416,335 lab=681 | pseudo n/prec: lp 19157/ 62.7 cond_gcn 20518/ 57.8 cond_proto 2889/ 20.0
+2026-11-27 23:14:23  [t=018w] n=440,826 lab=722 | pseudo n/prec: lp 15641/ 62.1 cond_gcn 19187/ 55.2 cond_proto 3588/ 18.3
+2026-11-27 23:14:52  [t=019w] n=465,316 lab=762 | pseudo n/prec: lp 16404/ 61.6 cond_gcn 22110/ 48.0 cond_proto 4367/ 18.0
+2026-11-27 23:16:04  [tune] ogbn-products|per_period|s1|raw|k1|T100|r0.025|tw20: cached -> {'alpha': 0.9, 'beta': 0.9, 'gamma': 0.3}
+2026-11-27 23:16:04  [t=020w] n=489,806 lab=803 | pseudo n/prec: lp 21682/ 61.3 cond_gcn 22126/ 43.8 cond_proto 5201/ 18.1 | G~ acc unlab(439,757)/shared(397,995): lp  48.2/ 46.6 cond_gcn  27.0/ 25.9 cond_proto  33.1/ 31.6
+2026-11-27 23:16:49  [t=021 ] n=514,297 lab=844 | pseudo n/prec: lp 26614/ 62.1 cond_gcn 23953/ 42.9 cond_proto 6330/ 19.4
+2026-11-27 23:17:18  [t=022 ] n=538,787 lab=886 | pseudo n/prec: lp 25967/ 62.1 cond_gcn 2765/ 38.6 cond_proto 10306/ 26.5
+2026-11-27 23:17:52  [t=023 ] n=563,277 lab=926 | pseudo n/prec: lp 30376/ 63.0 cond_gcn 3313/ 50.0 cond_proto 15210/ 27.6
+2026-11-27 23:18:27  [t=024 ] n=587,767 lab=965 | pseudo n/prec: lp 42404/ 64.5 cond_gcn 2794/ 50.6 cond_proto 11332/ 25.1
+2026-11-27 23:19:02  [t=025 ] n=612,258 lab=1,003 | pseudo n/prec: lp 54767/ 64.5 cond_gcn 3065/ 51.3 cond_proto 12477/ 25.6
+2026-11-27 23:19:43  [t=026 ] n=636,748 lab=1,041 | pseudo n/prec: lp 57550/ 64.8 cond_gcn 4445/ 56.4 cond_proto 14424/ 27.1
+2026-11-27 23:20:26  [t=027 ] n=661,238 lab=1,082 | pseudo n/prec: lp 62186/ 65.8 cond_gcn 4250/ 56.6 cond_proto 16712/ 27.8
+2026-11-27 23:21:10  [t=028 ] n=685,729 lab=1,124 | pseudo n/prec: lp 71236/ 66.1 cond_gcn 4584/ 58.9 cond_proto 18233/ 27.9
+2026-11-27 23:21:56  [t=029 ] n=710,219 lab=1,162 | pseudo n/prec: lp 75175/ 66.6 cond_gcn 4582/ 61.9 cond_proto 19577/ 28.0
+2026-11-27 23:23:58  [t=030 ] n=734,709 lab=1,200 | pseudo n/prec: lp 72110/ 67.0 cond_gcn 7587/ 66.8 cond_proto 20557/ 28.2 | G~ acc unlab(659,758)/shared(575,875): lp  51.5/ 49.8 cond_gcn  44.4/ 42.5 cond_proto  40.3/ 38.7
+2026-11-27 23:24:48  [t=031 ] n=759,199 lab=1,240 | pseudo n/prec: lp 85094/ 67.1 cond_gcn 6404/ 65.4 cond_proto 22143/ 28.2
+2026-11-27 23:25:42  [t=032 ] n=783,690 lab=1,281 | pseudo n/prec: lp 84708/ 67.2 cond_gcn 7211/ 66.5 cond_proto 23054/ 28.3
+2026-11-27 23:26:37  [t=033 ] n=808,180 lab=1,321 | pseudo n/prec: lp 79767/ 67.3 cond_gcn 7292/ 67.0 cond_proto 25139/ 28.6
+2026-11-27 23:27:39  [t=034 ] n=832,670 lab=1,362 | pseudo n/prec: lp 92991/ 67.5 cond_gcn 11198/ 68.8 cond_proto 28490/ 28.7
+2026-11-27 23:28:40  [t=035 ] n=857,161 lab=1,403 | pseudo n/prec: lp 85751/ 67.5 cond_gcn 10389/ 68.4 cond_proto 28705/ 28.3
+2026-11-27 23:29:45  [t=036 ] n=881,651 lab=1,444 | pseudo n/prec: lp 107900/ 68.1 cond_gcn 11273/ 69.3 cond_proto 31916/ 28.7
+2026-11-27 23:30:52  [t=037 ] n=906,141 lab=1,486 | pseudo n/prec: lp 112001/ 67.9 cond_gcn 11689/ 70.8 cond_proto 33612/ 28.8
+2026-11-27 23:32:02  [t=038 ] n=930,632 lab=1,525 | pseudo n/prec: lp 120672/ 67.9 cond_gcn 12047/ 72.9 cond_proto 35243/ 29.1
+2026-11-27 23:33:19  [t=039 ] n=955,122 lab=1,566 | pseudo n/prec: lp 141733/ 67.9 cond_gcn 17694/ 75.2 cond_proto 37200/ 29.2
+2026-11-27 23:36:28  [t=040 ] n=979,612 lab=1,607 | pseudo n/prec: lp 148555/ 67.6 cond_gcn 15350/ 75.4 cond_proto 37619/ 29.3 | G~ acc unlab(879,881)/shared(714,574): lp  53.8/ 51.2 cond_gcn  49.6/ 47.2 cond_proto  37.4/ 34.6
+2026-11-27 23:37:49  [t=041 ] n=1,004,102 lab=1,647 | pseudo n/prec: lp 151348/ 67.7 cond_gcn 17436/ 75.9 cond_proto 43404/ 29.7
+2026-11-27 23:39:13  [t=042 ] n=1,028,593 lab=1,689 | pseudo n/prec: lp 157426/ 68.0 cond_gcn 17257/ 77.0 cond_proto 43255/ 29.4
+2026-11-27 23:40:39  [t=043 ] n=1,053,083 lab=1,729 | pseudo n/prec: lp 165084/ 67.9 cond_gcn 17787/ 77.5 cond_proto 44353/ 29.3
+2026-11-27 23:42:07  [t=044 ] n=1,077,573 lab=1,769 | pseudo n/prec: lp 157166/ 68.1 cond_gcn 18264/ 77.2 cond_proto 45939/ 29.5
+2026-11-27 23:43:47  [t=045 ] n=1,102,064 lab=1,809 | pseudo n/prec: lp 157488/ 68.1 cond_gcn 26647/ 78.2 cond_proto 51465/ 29.9
+2026-11-27 23:45:24  [t=046 ] n=1,126,554 lab=1,849 | pseudo n/prec: lp 173328/ 68.5 cond_gcn 23941/ 79.3 cond_proto 54945/ 29.8
+2026-11-27 23:47:06  [t=047 ] n=1,151,044 lab=1,890 | pseudo n/prec: lp 177221/ 68.5 cond_gcn 26205/ 79.5 cond_proto 57564/ 29.7
+2026-11-27 23:48:52  [t=048 ] n=1,175,534 lab=1,929 | pseudo n/prec: lp 182521/ 68.8 cond_gcn 27110/ 79.6 cond_proto 62753/ 29.5
+2026-11-27 23:50:41  [t=049 ] n=1,200,025 lab=1,971 | pseudo n/prec: lp 176947/ 68.9 cond_gcn 26958/ 79.0 cond_proto 71139/ 29.8
+2026-11-27 23:53:24  [t=050 ] n=1,224,515 lab=2,011 | pseudo n/prec: lp 197217/ 68.9 cond_gcn 38966/ 79.4 cond_proto 78561/ 29.9 | G~ acc unlab(1,099,909)/shared(855,831): lp  54.7/ 51.9 cond_gcn  53.9/ 51.6 cond_proto  31.0/ 26.9
+2026-11-27 23:55:20  [t=051 ] n=1,249,005 lab=2,051 | pseudo n/prec: lp 202457/ 69.0 cond_gcn 35183/ 79.2 cond_proto 85115/ 29.8
+2026-11-27 23:57:21  [t=052 ] n=1,273,496 lab=2,091 | pseudo n/prec: lp 206997/ 68.9 cond_gcn 38479/ 78.6 cond_proto 89467/ 29.6
+2026-11-27 23:59:26  [t=053 ] n=1,297,986 lab=2,131 | pseudo n/prec: lp 215412/ 69.1 cond_gcn 38699/ 78.4 cond_proto 97747/ 29.5
+2026-11-28 00:01:33  [t=054 ] n=1,322,476 lab=2,170 | pseudo n/prec: lp 217665/ 69.3 cond_gcn 39857/ 78.0 cond_proto 98211/ 29.3
+2026-11-28 00:03:45  [t=055 ] n=1,346,966 lab=2,211 | pseudo n/prec: lp 224319/ 68.8 cond_gcn 41318/ 77.6 cond_proto 97664/ 29.3
+2026-11-28 00:06:01  [t=056 ] n=1,371,457 lab=2,252 | pseudo n/prec: lp 225040/ 68.9 cond_gcn 42196/ 77.6 cond_proto 100813/ 29.5
+2026-11-28 00:08:20  [t=057 ] n=1,395,947 lab=2,293 | pseudo n/prec: lp 230266/ 69.0 cond_gcn 43037/ 77.0 cond_proto 90787/ 29.3
+2026-11-28 00:10:43  [t=058 ] n=1,420,437 lab=2,336 | pseudo n/prec: lp 235469/ 69.0 cond_gcn 43397/ 76.7 cond_proto 84757/ 29.3
+2026-11-28 00:13:11  [t=059 ] n=1,444,928 lab=2,377 | pseudo n/prec: lp 239417/ 68.9 cond_gcn 61037/ 77.1 cond_proto 83506/ 29.4
+2026-11-28 00:16:49  [t=060 ] n=1,469,418 lab=2,418 | pseudo n/prec: lp 248256/ 69.0 cond_gcn 58826/ 77.0 cond_proto 88351/ 29.7 | G~ acc unlab(1,320,041)/shared(1,013,956): lp  55.6/ 52.2 cond_gcn  54.8/ 52.2 cond_proto  29.9/ 25.7
+2026-11-28 00:19:22  [t=061 ] n=1,493,908 lab=2,460 | pseudo n/prec: lp 260626/ 69.0 cond_gcn 62808/ 76.7 cond_proto 88401/ 29.6
+2026-11-28 00:22:02  [t=062 ] n=1,518,398 lab=2,500 | pseudo n/prec: lp 266207/ 69.1 cond_gcn 63629/ 76.7 cond_proto 90634/ 29.8
+2026-11-28 00:24:46  [t=063 ] n=1,542,889 lab=2,541 | pseudo n/prec: lp 270622/ 68.9 cond_gcn 65831/ 76.8 cond_proto 94028/ 29.9
+2026-11-28 00:27:33  [t=064 ] n=1,567,379 lab=2,581 | pseudo n/prec: lp 270851/ 69.0 cond_gcn 67106/ 77.1 cond_proto 97689/ 30.0
+2026-11-28 00:30:25  [t=065 ] n=1,591,869 lab=2,622 | pseudo n/prec: lp 271892/ 68.9 cond_gcn 67754/ 77.0 cond_proto 98290/ 30.0
+Traceback (most recent call last):
+  File "/tmp/bl_code/bl3_pseudolabels.py", line 496, in <module>
+    main()
+    ~~~~^^
+  File "/tmp/bl_code/bl3_pseudolabels.py", line 492, in main
+    run(a, ds, seed, raw)
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/tmp/bl_code/bl3_pseudolabels.py", line 368, in run
+    make_pseudo_labels(chains, st, gv, H, agg_proto, labeled, lab_idx, unl, shared2,
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                       None if teacher is None else teacher[0], d, device, T_)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/bl_code/bl3_pseudolabels.py", line 180, in make_pseudo_labels
+    Pe2 = chain_expert_probs(ch, shared2, H, agg_proto, gv, ncls, device, T_[name])
+  File "/tmp/bl_code/bl3_pseudolabels.py", line 128, in chain_expert_probs
+    out["cond_proto"] = proto_expert(agg_for_proto, ch.cg, n_classes, EXPERT_ARGS.proto_tau)
+                        ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/tmp/bl_code/stream_egc.py", line 905, in proto_expert
+    logit = -torch.cdist(agg[st:st + chunk], pfeat).pow(2) / (s * tau_p) + logm[None]
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.97 GiB. GPU 0 has a total capacity of 14.56 GiB of which 2.84 GiB is free. Including non-PyTorch memory, this process has 11.72 GiB memory in use. Of the allocated memory 11.42 GiB is allocated by PyTorch, and 165.12 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+===== 2026-11-28 00:31:20 exit code 1 =====
+
+===== 2026-11-28 00:31:20 start (GPU 1, attempt 2) =====
+[data] loading ogbn-products from /tmp/bl_data ...
+2026-11-28 00:31:59  [run] ogbn-products_bl3_full_raw_scarce_k1_r0.025_per_period_sel-valid10_ch-lp-cond_gcn-cond_proto_nofull_T100_s1  device=cuda:0  script 2026-11-27a  methods ['lp', 'cond_gcn', 'cond_proto']  features raw  warm-up 1..20
+2026-11-28 00:31:59  [data] ogbn-products: 2,449,029 nodes (0 context), 47 classes, 61,859,012 edges, features 100, arrival random, T=100, split per_period 1,469,417/244,905/734,707; valid from step 1, test from step 1
+2026-11-28 00:32:00  [resume] 65 steps done -> continuing at step 66
+2026-11-28 00:34:56  [t=066 ] n=1,616,360 lab=2,663 | pseudo n/prec: lp 280258/ 68.9 cond_gcn 90662/ 77.8 cond_proto 96796/ 30.0
+Traceback (most recent call last):
+  File "/tmp/bl_code/bl3_pseudolabels.py", line 496, in <module>
+    main()
+    ~~~~^^
+  File "/tmp/bl_code/bl3_pseudolabels.py", line 492, in main
+    run(a, ds, seed, raw)
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/tmp/bl_code/bl3_pseudolabels.py", line 368, in run
+    make_pseudo_labels(chains, st, gv, H, agg_proto, labeled, lab_idx, unl, shared2,
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                       None if teacher is None else teacher[0], d, device, T_)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/bl_code/bl3_pseudolabels.py", line 180, in make_pseudo_labels
+    Pe2 = chain_expert_probs(ch, shared2, H, agg_proto, gv, ncls, device, T_[name])
+  File "/tmp/bl_code/bl3_pseudolabels.py", line 128, in chain_expert_probs
+    out["cond_proto"] = proto_expert(agg_for_proto, ch.cg, n_classes, EXPERT_ARGS.proto_tau)
+                        ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/tmp/bl_code/stream_egc.py", line 905, in proto_expert
+    logit = -torch.cdist(agg[st:st + chunk], pfeat).pow(2) / (s * tau_p) + logm[None]
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 3.01 GiB. GPU 0 has a total capacity of 14.56 GiB of which 2.73 GiB is free. Including non-PyTorch memory, this process has 11.83 GiB memory in use. Of the allocated memory 11.52 GiB is allocated by PyTorch, and 177.68 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+===== 2026-11-28 00:35:52 exit code 1 =====

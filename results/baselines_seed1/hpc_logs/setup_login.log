@@ -1,0 +1,839 @@
+nohup: ignoring input
+[setup] installing Miniforge in /home/sbgroup2/AdhavanSV/DScMinorScripts/miniforge3
+PREFIX=/home/sbgroup2/AdhavanSV/DScMinorScripts/miniforge3
+Unpacking bootstrapper...
+Unpacking payload...
+Extracting ca-certificates-2026.10.23-hbd8a1cb_0.conda
+Extracting libgomp-16.2.0-he0feb66_7.conda
+Extracting libzlib-1.3.2-h25fd6f3_3.conda
+Extracting nlohmann_json-abi-3.12.0-h0f90c79_2.conda
+Extracting pybind11-abi-11-hc364b38_1.conda
+Extracting python_abi-3.14-9_cp314.conda
+Extracting tzdata-2026e-h5d301ff_0.conda
+Extracting _openmp_mutex-4.5-20_gnu.conda
+Extracting zstd-1.5.7-hb78ec9c_7.conda
+Extracting ld_impl_linux-64-2.46.1-default_hbd61a6d_103.conda
+Extracting libgcc-16.2.0-ha9f2e26_7.conda
+Extracting bzip2-1.0.8-hda65f42_10.conda
+Extracting c-ares-1.34.9-hebe6cf0_0.conda
+Extracting keyutils-1.6.3-h7cc23a3_1.conda
+Extracting libev-4.33-h280c20c_3.conda
+Extracting libexpat-2.9.0-hd2095e1_0.conda
+Extracting libffi-3.7.0-h81df57d_1.conda
+Extracting libiconv-1.18-h0cb94f2_3.conda
+Extracting liblzma-5.8.3-hb03c661_1.conda
+Extracting libmpdec-4.0.0-hb03c661_2.conda
+Extracting libpython-3.14.10-hd51c5da_100_cp314.conda
+Extracting libstdcxx-16.2.0-h934c35e_7.conda
+Extracting libuuid-2.42.4-hcfc3c73_1.conda
+Extracting lzo-2.10-hebe6cf0_1003.conda
+Extracting ncurses-6.6-hdb14827_1.conda
+Extracting openssl-3.6.5-h781a0a9_0.conda
+Extracting reproc-14.2.8.post0-hee9eb32_0.conda
+Extracting tk-8.6.13-noxft_h1df4ec4_4.conda
+Extracting cpp-expected-1.3.1-h171cf75_1.conda
+Extracting fmt-12.1.0-h76c4fd7_1.conda
+Extracting icu-78.3-py310h44b86e0_2.conda
+Extracting libedit-3.1.20260512-pl5321h373387f_0.conda
+Extracting libmsgpack-c-6.1.0-h54a6638_7.conda
+Extracting libnghttp2-1.71.0-hc5e5977_0.conda
+Extracting libsolv-0.7.41-h72ddc62_0.conda
+Extracting libssh2-1.11.1-h6154650_1.conda
+Extracting lz4-c-1.10.0-hee9eb32_2.conda
+Extracting readline-8.3-hd6e31c0_1.conda
+Extracting reproc-cpp-14.2.8.post0-h1c70be6_0.conda
+Extracting simdjson-5.0.6-h4dbf13b_0.conda
+Extracting yaml-cpp-0.8.0-h54a6638_1.conda
+Extracting krb5-1.22.2-hbc21106_2.conda
+Extracting libpsl-0.23.1-hd9e3e90_1.conda
+Extracting libsqlite-3.54.1-h13e7031_0.conda
+Extracting libxml2-16-2.15.4-hf3af7cc_1.conda
+Extracting spdlog-1.17.0-hb6aa676_2.conda
+Extracting libcurl-8.23.0-ha042cf0_0.conda
+Extracting libxml2-2.15.4-h7df9aa5_1.conda
+Extracting python-3.14.10-hcd007b5_100_cp314.conda
+Extracting libarchive-3.8.11-gpl_h3152399_100.conda
+Extracting tomli-2.5.0-pyh5ded981_0.conda
+Extracting tomli-w-1.2.0-pyhd8ed1ab_0.conda
+Extracting libmamba-2.9.0-py314h6ba947b_3.conda
+Extracting menuinst-2.5.2-pyhba3e0a1_4.conda
+Extracting archspec-0.2.6-pyhd8ed1ab_0.conda
+Extracting backports.zstd-1.8.0-py314h723298c_1.conda
+Extracting boltons-26.2.0-pyhd8ed1ab_0.conda
+Extracting brotli-python-1.2.1-py314hcd2bdb6_0.conda
+Extracting cached_property-2.0.1-pyhcf101f3_0.conda
+Extracting certifi-2026.10.23-pyhd8ed1ab_3.conda
+Extracting colorama-0.4.6-pyhd8ed1ab_1.conda
+Extracting cpython-3.14.10-py314hd8ed1ab_100.conda
+Extracting distro-1.9.0-pyhd8ed1ab_1.conda
+Extracting frozendict-2.5.0-pyhb5810a6_0.conda
+Extracting hpack-4.2.0-pyhd8ed1ab_0.conda
+Extracting hyperframe-6.1.0-pyhd8ed1ab_0.conda
+Extracting idna-3.20-pyh5ded981_0.conda
+Extracting libmamba-spdlog-2.9.0-h340cb06_3.conda
+Extracting mamba-2.9.0-h323ee07_3.conda
+Extracting markupsafe-3.0.4-py314h93e9acf_4.conda
+Extracting msgpack-python-1.2.4-py314h5383ef5_0.conda
+Extracting packaging-26.3-pyhc364b38_0.conda
+Extracting pip-26.2.2-pyh145f28c_2.conda
+Extracting platformdirs-4.14.5-pyh5ded981_0.conda
+Extracting pluggy-1.7.0-pyh5ded981_0.conda
+Extracting pycosat-0.6.6-py314h89acca1_6.conda
+Extracting pyproject_hooks-1.3.3-pyhd8ed1ab_0.conda
+Extracting pysocks-1.7.1-pyha55dd90_7.conda
+Extracting python-installer-1.1.0-pyhe730653_0.conda
+Extracting ruamel.yaml.clib-0.2.15-py314hfe1a184_5.conda
+Extracting setuptools-84.2.1-pyhe730653_0.conda
+Extracting tqdm-4.70.1-pyhfa0c392_0.conda
+Extracting truststore-0.10.5-pyh5ded981_0.conda
+Extracting typing_extensions-4.16.0-pyhcf101f3_0.conda
+Extracting zipp-4.1.2-pyh5ded981_0.conda
+Extracting anyio-4.16.0-pyh5ded981_1.conda
+Extracting cached-property-2.0.1-pyhcf101f3_0.conda
+Extracting conda-package-streaming-0.13.0-pyhd8ed1ab_0.conda
+Extracting h11-0.16.0-pyhcf101f3_1.conda
+Extracting h2-4.4.1-pyhcf101f3_0.conda
+Extracting importlib-metadata-10.0.0-pyh5ded981_0.conda
+Extracting jinja2-3.1.6-pyhcf101f3_1.conda
+Extracting libmambapy-2.9.0-py314h6226ee1_3.conda
+Extracting python-gil-3.14.10-h4df99d1_100.conda
+Extracting ruamel.yaml-0.19.1-pyhcf101f3_0.conda
+Extracting typing-extensions-4.16.0-h69aa097_0.conda
+Extracting typing-inspection-0.4.5-pyh5ded981_0.conda
+Extracting _python_abi3_support-1.0-hd8ed1ab_3.conda
+Extracting annotated-types-0.8.0-pyhd8ed1ab_0.conda
+Extracting conda-libmamba-solver-26.10.0-pyh5ded981_0.conda
+Extracting httpcore2-2.16.0-pyh5ded981_0.conda
+Extracting pydantic-core-2.50.4-py314h7e8cd81_0.conda
+Extracting python-build-1.6.1-pyhc364b38_0.conda
+Extracting urllib3-2.8.0-pyhd8ed1ab_0.conda
+Extracting charset-normalizer-3.5.2-h1114479_0.conda
+Extracting httpx2-2.16.0-pyh4fe4dc5_0.conda
+Extracting py-rattler-0.28.1-py311hc91d8b8_0.conda
+Extracting pydantic-2.14.3-pyh5ded981_0.conda
+Extracting requests-2.34.2-pyhcf101f3_0.conda
+Extracting conda-package-handling-2.6.0-pyh5ded981_0.conda
+Extracting unearth-0.19.0-pyhd8ed1ab_0.conda
+Extracting conda-index-0.13.0-pyh5ded981_0.conda
+Extracting conda-pypi-0.13.0-pyh5ded981_1.conda
+Extracting conda-lockfiles-0.2.2-pyhd8ed1ab_0.conda
+Extracting conda-rattler-solver-26.10.2-pyh5ded981_0.conda
+Extracting conda-26.9.4-py314h9e666f3_0.conda
+Extracting conda-self-0.3.0-pyhd8ed1ab_0.conda
+
+Installing base environment...
+
+Transaction
+
+  Prefix: /home/sbgroup2/AdhavanSV/DScMinorScripts/miniforge3
+
+  Updating specs:
+
+   - ca-certificates==2026.10.23=hbd8a1cb_0
+   - libgomp==16.2.0=he0feb66_7
+   - libzlib==1.3.2=h25fd6f3_3
+   - nlohmann_json-abi==3.12.0=h0f90c79_2
+   - pybind11-abi==11=hc364b38_1
+   - python_abi==3.14=9_cp314
+   - tzdata==2026e=h5d301ff_0
+   - _openmp_mutex==4.5=20_gnu
+   - zstd==1.5.7=hb78ec9c_7
+   - ld_impl_linux-64==2.46.1=default_hbd61a6d_103
+   - libgcc==16.2.0=ha9f2e26_7
+   - bzip2==1.0.8=hda65f42_10
+   - c-ares==1.34.9=hebe6cf0_0
+   - keyutils==1.6.3=h7cc23a3_1
+   - libev==4.33=h280c20c_3
+   - libexpat==2.9.0=hd2095e1_0
+   - libffi==3.7.0=h81df57d_1
+   - libiconv==1.18=h0cb94f2_3
+   - liblzma==5.8.3=hb03c661_1
+   - libmpdec==4.0.0=hb03c661_2
+   - libpython==3.14.10=hd51c5da_100_cp314
+   - libstdcxx==16.2.0=h934c35e_7
+   - libuuid==2.42.4=hcfc3c73_1
+   - lzo==2.10=hebe6cf0_1003
+   - ncurses==6.6=hdb14827_1
+   - openssl==3.6.5=h781a0a9_0
+   - reproc==14.2.8.post0=hee9eb32_0
+   - tk==8.6.13=noxft_h1df4ec4_4
+   - cpp-expected==1.3.1=h171cf75_1
+   - fmt==12.1.0=h76c4fd7_1
+   - icu==78.3=py310h44b86e0_2
+   - libedit==3.1.20260512=pl5321h373387f_0
+   - libmsgpack-c==6.1.0=h54a6638_7
+   - libnghttp2==1.71.0=hc5e5977_0
+   - libsolv==0.7.41=h72ddc62_0
+   - libssh2==1.11.1=h6154650_1
+   - lz4-c==1.10.0=hee9eb32_2
+   - readline==8.3=hd6e31c0_1
+   - reproc-cpp==14.2.8.post0=h1c70be6_0
+   - simdjson==5.0.6=h4dbf13b_0
+   - yaml-cpp==0.8.0=h54a6638_1
+   - krb5==1.22.2=hbc21106_2
+   - libpsl==0.23.1=hd9e3e90_1
+   - libsqlite==3.54.1=h13e7031_0
+   - libxml2-16==2.15.4=hf3af7cc_1
+   - spdlog==1.17.0=hb6aa676_2
+   - libcurl==8.23.0=ha042cf0_0
+   - libxml2==2.15.4=h7df9aa5_1
+   - python==3.14.10=hcd007b5_100_cp314
+   - libarchive==3.8.11=gpl_h3152399_100
+   - tomli==2.5.0=pyh5ded981_0
+   - tomli-w==1.2.0=pyhd8ed1ab_0
+   - libmamba==2.9.0=py314h6ba947b_3
+   - menuinst==2.5.2=pyhba3e0a1_4
+   - archspec==0.2.6=pyhd8ed1ab_0
+   - backports.zstd==1.8.0=py314h723298c_1
+   - boltons==26.2.0=pyhd8ed1ab_0
+   - brotli-python==1.2.1=py314hcd2bdb6_0
+   - cached_property==2.0.1=pyhcf101f3_0
+   - certifi==2026.10.23=pyhd8ed1ab_3
+   - colorama==0.4.6=pyhd8ed1ab_1
+   - cpython==3.14.10=py314hd8ed1ab_100
+   - distro==1.9.0=pyhd8ed1ab_1
+   - frozendict==2.5.0=pyhb5810a6_0
+   - hpack==4.2.0=pyhd8ed1ab_0
+   - hyperframe==6.1.0=pyhd8ed1ab_0
+   - idna==3.20=pyh5ded981_0
+   - libmamba-spdlog==2.9.0=h340cb06_3
+   - mamba==2.9.0=h323ee07_3
+   - markupsafe==3.0.4=py314h93e9acf_4
+   - msgpack-python==1.2.4=py314h5383ef5_0
+   - packaging==26.3=pyhc364b38_0
+   - pip==26.2.2=pyh145f28c_2
+   - platformdirs==4.14.5=pyh5ded981_0
+   - pluggy==1.7.0=pyh5ded981_0
+   - pycosat==0.6.6=py314h89acca1_6
+   - pyproject_hooks==1.3.3=pyhd8ed1ab_0
+   - pysocks==1.7.1=pyha55dd90_7
+   - python-installer==1.1.0=pyhe730653_0
+   - ruamel.yaml.clib==0.2.15=py314hfe1a184_5
+   - setuptools==84.2.1=pyhe730653_0
+   - tqdm==4.70.1=pyhfa0c392_0
+   - truststore==0.10.5=pyh5ded981_0
+   - typing_extensions==4.16.0=pyhcf101f3_0
+   - zipp==4.1.2=pyh5ded981_0
+   - anyio==4.16.0=pyh5ded981_1
+   - cached-property==2.0.1=pyhcf101f3_0
+   - conda-package-streaming==0.13.0=pyhd8ed1ab_0
+   - h11==0.16.0=pyhcf101f3_1
+   - h2==4.4.1=pyhcf101f3_0
+   - importlib-metadata==10.0.0=pyh5ded981_0
+   - jinja2==3.1.6=pyhcf101f3_1
+   - libmambapy==2.9.0=py314h6226ee1_3
+   - python-gil==3.14.10=h4df99d1_100
+   - ruamel.yaml==0.19.1=pyhcf101f3_0
+   - typing-extensions==4.16.0=h69aa097_0
+   - typing-inspection==0.4.5=pyh5ded981_0
+   - _python_abi3_support==1.0=hd8ed1ab_3
+   - annotated-types==0.8.0=pyhd8ed1ab_0
+   - conda-libmamba-solver==26.10.0=pyh5ded981_0
+   - httpcore2==2.16.0=pyh5ded981_0
+   - pydantic-core==2.50.4=py314h7e8cd81_0
+   - python-build==1.6.1=pyhc364b38_0
+   - urllib3==2.8.0=pyhd8ed1ab_0
+   - charset-normalizer==3.5.2=h1114479_0
+   - httpx2==2.16.0=pyh4fe4dc5_0
+   - py-rattler==0.28.1=py311hc91d8b8_0
+   - pydantic==2.14.3=pyh5ded981_0
+   - requests==2.34.2=pyhcf101f3_0
+   - conda-package-handling==2.6.0=pyh5ded981_0
+   - unearth==0.19.0=pyhd8ed1ab_0
+   - conda-index==0.13.0=pyh5ded981_0
+   - conda-pypi==0.13.0=pyh5ded981_1
+   - conda-lockfiles==0.2.2=pyhd8ed1ab_0
+   - conda-rattler-solver==26.10.2=pyh5ded981_0
+   - conda==26.9.4=py314h9e666f3_0
+   - conda-self==0.3.0=pyhd8ed1ab_0
+
+
+  Package                         Version  Build                 Channel         Size
+───────────────────────────────────────────────────────────────────────────────────────
+  Install:
+───────────────────────────────────────────────────────────────────────────────────────
+
+  + _openmp_mutex                     4.5  20_gnu                conda-forge         
+  + _python_abi3_support              1.0  hd8ed1ab_3            conda-forge         
+  + annotated-types                 0.8.0  pyhd8ed1ab_0          conda-forge         
+  + anyio                          4.16.0  pyh5ded981_1          conda-forge         
+  + archspec                        0.2.6  pyhd8ed1ab_0          conda-forge         
+  + backports.zstd                  1.8.0  py314h723298c_1       conda-forge         
+  + boltons                        26.2.0  pyhd8ed1ab_0          conda-forge         
+  + brotli-python                   1.2.1  py314hcd2bdb6_0       conda-forge         
+  + bzip2                           1.0.8  hda65f42_10           conda-forge         
+  + c-ares                         1.34.9  hebe6cf0_0            conda-forge         
+  + ca-certificates            2026.10.23  hbd8a1cb_0            conda-forge         
+  + cached-property                 2.0.1  pyhcf101f3_0          conda-forge         
+  + cached_property                 2.0.1  pyhcf101f3_0          conda-forge         
+  + certifi                    2026.10.23  pyhd8ed1ab_3          conda-forge         
+  + charset-normalizer              3.5.2  h1114479_0            conda-forge         
+  + colorama                        0.4.6  pyhd8ed1ab_1          conda-forge         
+  + conda                          26.9.4  py314h9e666f3_0       conda-forge         
+  + conda-index                    0.13.0  pyh5ded981_0          conda-forge         
+  + conda-libmamba-solver         26.10.0  pyh5ded981_0          conda-forge         
+  + conda-lockfiles                 0.2.2  pyhd8ed1ab_0          conda-forge         
+  + conda-package-handling          2.6.0  pyh5ded981_0          conda-forge         
+  + conda-package-streaming        0.13.0  pyhd8ed1ab_0          conda-forge         
+  + conda-pypi                     0.13.0  pyh5ded981_1          conda-forge         
+  + conda-rattler-solver          26.10.2  pyh5ded981_0          conda-forge         
+  + conda-self                      0.3.0  pyhd8ed1ab_0          conda-forge         
+  + cpp-expected                    1.3.1  h171cf75_1            conda-forge         
+  + cpython                       3.14.10  py314hd8ed1ab_100     conda-forge         
+  + distro                          1.9.0  pyhd8ed1ab_1          conda-forge         
+  + fmt                            12.1.0  h76c4fd7_1            conda-forge         
+  + frozendict                      2.5.0  pyhb5810a6_0          conda-forge         
+  + h11                            0.16.0  pyhcf101f3_1          conda-forge         
+  + h2                              4.4.1  pyhcf101f3_0          conda-forge         
+  + hpack                           4.2.0  pyhd8ed1ab_0          conda-forge         
+  + httpcore2                      2.16.0  pyh5ded981_0          conda-forge         
+  + httpx2                         2.16.0  pyh4fe4dc5_0          conda-forge         
+  + hyperframe                      6.1.0  pyhd8ed1ab_0          conda-forge         
+  + icu                              78.3  py310h44b86e0_2       conda-forge         
+  + idna                             3.20  pyh5ded981_0          conda-forge         
+  + importlib-metadata             10.0.0  pyh5ded981_0          conda-forge         
+  + jinja2                          3.1.6  pyhcf101f3_1          conda-forge         
+  + keyutils                        1.6.3  h7cc23a3_1            conda-forge         
+  + krb5                           1.22.2  hbc21106_2            conda-forge         
+  + ld_impl_linux-64               2.46.1  default_hbd61a6d_103  conda-forge         
+  + libarchive                     3.8.11  gpl_h3152399_100      conda-forge         
+  + libcurl                        8.23.0  ha042cf0_0            conda-forge         
+  + libedit                  3.1.20260512  pl5321h373387f_0      conda-forge         
+  + libev                            4.33  h280c20c_3            conda-forge         
+  + libexpat                        2.9.0  hd2095e1_0            conda-forge         
+  + libffi                          3.7.0  h81df57d_1            conda-forge         
+  + libgcc                         16.2.0  ha9f2e26_7            conda-forge         
+  + libgomp                        16.2.0  he0feb66_7            conda-forge         
+  + libiconv                         1.18  h0cb94f2_3            conda-forge         
+  + liblzma                         5.8.3  hb03c661_1            conda-forge         
+  + libmamba                        2.9.0  py314h6ba947b_3       conda-forge         
+  + libmamba-spdlog                 2.9.0  h340cb06_3            conda-forge         
+  + libmambapy                      2.9.0  py314h6226ee1_3       conda-forge         
+  + libmpdec                        4.0.0  hb03c661_2            conda-forge         
+  + libmsgpack-c                    6.1.0  h54a6638_7            conda-forge         
+  + libnghttp2                     1.71.0  hc5e5977_0            conda-forge         
+  + libpsl                         0.23.1  hd9e3e90_1            conda-forge         
+  + libpython                     3.14.10  hd51c5da_100_cp314    conda-forge         
+  + libsolv                        0.7.41  h72ddc62_0            conda-forge         
+  + libsqlite                      3.54.1  h13e7031_0            conda-forge         
+  + libssh2                        1.11.1  h6154650_1            conda-forge         
+  + libstdcxx                      16.2.0  h934c35e_7            conda-forge         
+  + libuuid                        2.42.4  hcfc3c73_1            conda-forge         
+  + libxml2                        2.15.4  h7df9aa5_1            conda-forge         
+  + libxml2-16                     2.15.4  hf3af7cc_1            conda-forge         
+  + libzlib                         1.3.2  h25fd6f3_3            conda-forge         
+  + lz4-c                          1.10.0  hee9eb32_2            conda-forge         
+  + lzo                              2.10  hebe6cf0_1003         conda-forge         
+  + mamba                           2.9.0  h323ee07_3            conda-forge         
+  + markupsafe                      3.0.4  py314h93e9acf_4       conda-forge         
+  + menuinst                        2.5.2  pyhba3e0a1_4          conda-forge         
+  + msgpack-python                  1.2.4  py314h5383ef5_0       conda-forge         
+  + ncurses                           6.6  hdb14827_1            conda-forge         
+  + nlohmann_json-abi              3.12.0  h0f90c79_2            conda-forge         
+  + openssl                         3.6.5  h781a0a9_0            conda-forge         
+  + packaging                        26.3  pyhc364b38_0          conda-forge         
+  + pip                            26.2.2  pyh145f28c_2          conda-forge         
+  + platformdirs                   4.14.5  pyh5ded981_0          conda-forge         
+  + pluggy                          1.7.0  pyh5ded981_0          conda-forge         
+  + py-rattler                     0.28.1  py311hc91d8b8_0       conda-forge         
+  + pybind11-abi                       11  hc364b38_1            conda-forge         
+  + pycosat                         0.6.6  py314h89acca1_6       conda-forge         
+  + pydantic                       2.14.3  pyh5ded981_0          conda-forge         
+  + pydantic-core                  2.50.4  py314h7e8cd81_0       conda-forge         
+  + pyproject_hooks                 1.3.3  pyhd8ed1ab_0          conda-forge         
+  + pysocks                         1.7.1  pyha55dd90_7          conda-forge         
+  + python                        3.14.10  hcd007b5_100_cp314    conda-forge         
+  + python-build                    1.6.1  pyhc364b38_0          conda-forge         
+  + python-gil                    3.14.10  h4df99d1_100          conda-forge         
+  + python-installer                1.1.0  pyhe730653_0          conda-forge         
+  + python_abi                       3.14  9_cp314               conda-forge         
+  + readline                          8.3  hd6e31c0_1            conda-forge         
+  + reproc                   14.2.8.post0  hee9eb32_0            conda-forge         
+  + reproc-cpp               14.2.8.post0  h1c70be6_0            conda-forge         
+  + requests                       2.34.2  pyhcf101f3_0          conda-forge         
+  + ruamel.yaml                    0.19.1  pyhcf101f3_0          conda-forge         
+  + ruamel.yaml.clib               0.2.15  py314hfe1a184_5       conda-forge         
+  + setuptools                     84.2.1  pyhe730653_0          conda-forge         
+  + simdjson                        5.0.6  h4dbf13b_0            conda-forge         
+  + spdlog                         1.17.0  hb6aa676_2            conda-forge         
+  + tk                             8.6.13  noxft_h1df4ec4_4      conda-forge         
+  + tomli                           2.5.0  pyh5ded981_0          conda-forge         
+  + tomli-w                         1.2.0  pyhd8ed1ab_0          conda-forge         
+  + tqdm                           4.70.1  pyhfa0c392_0          conda-forge         
+  + truststore                     0.10.5  pyh5ded981_0          conda-forge         
+  + typing-extensions              4.16.0  h69aa097_0            conda-forge         
+  + typing-inspection               0.4.5  pyh5ded981_0          conda-forge         
+  + typing_extensions              4.16.0  pyhcf101f3_0          conda-forge         
+  + tzdata                          2026e  h5d301ff_0            conda-forge         
+  + unearth                        0.19.0  pyhd8ed1ab_0          conda-forge         
+  + urllib3                         2.8.0  pyhd8ed1ab_0          conda-forge         
+  + yaml-cpp                        0.8.0  h54a6638_1            conda-forge         
+  + zipp                            4.1.2  pyh5ded981_0          conda-forge         
+  + zstd                            1.5.7  hb78ec9c_7            conda-forge         
+
+  Summary:
+
+  Install: 117 packages
+
+  Total download: 0 B
+
+───────────────────────────────────────────────────────────────────────────────────────
+
+
+warning  libmamba Security Warning: This transaction includes executing package scripts (pre/post-link/unlink) if present. These scripts can contain arbitrary code. Please ensure you trust the package sources.
+
+Transaction starting
+Linking ca-certificates-2026.10.23-hbd8a1cb_0
+Linking libgomp-16.2.0-he0feb66_7
+Linking libzlib-1.3.2-h25fd6f3_3
+Linking nlohmann_json-abi-3.12.0-h0f90c79_2
+Linking pybind11-abi-11-hc364b38_1
+Linking python_abi-3.14-9_cp314
+Linking tzdata-2026e-h5d301ff_0
+Linking _openmp_mutex-4.5-20_gnu
+Linking zstd-1.5.7-hb78ec9c_7
+Linking ld_impl_linux-64-2.46.1-default_hbd61a6d_103
+Linking libgcc-16.2.0-ha9f2e26_7
+Linking bzip2-1.0.8-hda65f42_10
+Linking c-ares-1.34.9-hebe6cf0_0
+Linking keyutils-1.6.3-h7cc23a3_1
+Linking libev-4.33-h280c20c_3
+Linking libexpat-2.9.0-hd2095e1_0
+Linking libffi-3.7.0-h81df57d_1
+Linking libiconv-1.18-h0cb94f2_3
+Linking liblzma-5.8.3-hb03c661_1
+Linking libmpdec-4.0.0-hb03c661_2
+Linking libpython-3.14.10-hd51c5da_100_cp314
+Linking libstdcxx-16.2.0-h934c35e_7
+Linking libuuid-2.42.4-hcfc3c73_1
+Linking lzo-2.10-hebe6cf0_1003
+Linking ncurses-6.6-hdb14827_1
+Linking openssl-3.6.5-h781a0a9_0
+Linking reproc-14.2.8.post0-hee9eb32_0
+Linking tk-8.6.13-noxft_h1df4ec4_4
+Linking cpp-expected-1.3.1-h171cf75_1
+Linking fmt-12.1.0-h76c4fd7_1
+Linking icu-78.3-py310h44b86e0_2
+Linking libedit-3.1.20260512-pl5321h373387f_0
+Linking libmsgpack-c-6.1.0-h54a6638_7
+Linking libnghttp2-1.71.0-hc5e5977_0
+Linking libsolv-0.7.41-h72ddc62_0
+Linking libssh2-1.11.1-h6154650_1
+Linking lz4-c-1.10.0-hee9eb32_2
+Linking readline-8.3-hd6e31c0_1
+Linking reproc-cpp-14.2.8.post0-h1c70be6_0
+Linking simdjson-5.0.6-h4dbf13b_0
+Linking yaml-cpp-0.8.0-h54a6638_1
+Linking krb5-1.22.2-hbc21106_2
+Linking libpsl-0.23.1-hd9e3e90_1
+Linking libsqlite-3.54.1-h13e7031_0
+Linking libxml2-16-2.15.4-hf3af7cc_1
+Linking spdlog-1.17.0-hb6aa676_2
+Linking libcurl-8.23.0-ha042cf0_0
+Linking libxml2-2.15.4-h7df9aa5_1
+Linking python-3.14.10-hcd007b5_100_cp314
+Linking libarchive-3.8.11-gpl_h3152399_100
+Linking tomli-2.5.0-pyh5ded981_0
+Linking tomli-w-1.2.0-pyhd8ed1ab_0
+Linking libmamba-2.9.0-py314h6ba947b_3
+Linking menuinst-2.5.2-pyhba3e0a1_4
+Linking archspec-0.2.6-pyhd8ed1ab_0
+Linking backports.zstd-1.8.0-py314h723298c_1
+Linking boltons-26.2.0-pyhd8ed1ab_0
+Linking brotli-python-1.2.1-py314hcd2bdb6_0
+Linking cached_property-2.0.1-pyhcf101f3_0
+Linking certifi-2026.10.23-pyhd8ed1ab_3
+Linking colorama-0.4.6-pyhd8ed1ab_1
+Linking cpython-3.14.10-py314hd8ed1ab_100
+Linking distro-1.9.0-pyhd8ed1ab_1
+Linking frozendict-2.5.0-pyhb5810a6_0
+Linking hpack-4.2.0-pyhd8ed1ab_0
+Linking hyperframe-6.1.0-pyhd8ed1ab_0
+Linking idna-3.20-pyh5ded981_0
+Linking libmamba-spdlog-2.9.0-h340cb06_3
+Linking mamba-2.9.0-h323ee07_3
+Linking markupsafe-3.0.4-py314h93e9acf_4
+Linking msgpack-python-1.2.4-py314h5383ef5_0
+Linking packaging-26.3-pyhc364b38_0
+Linking pip-26.2.2-pyh145f28c_2
+Linking platformdirs-4.14.5-pyh5ded981_0
+Linking pluggy-1.7.0-pyh5ded981_0
+Linking pycosat-0.6.6-py314h89acca1_6
+Linking pyproject_hooks-1.3.3-pyhd8ed1ab_0
+Linking pysocks-1.7.1-pyha55dd90_7
+Linking python-installer-1.1.0-pyhe730653_0
+Linking ruamel.yaml.clib-0.2.15-py314hfe1a184_5
+Linking setuptools-84.2.1-pyhe730653_0
+Linking tqdm-4.70.1-pyhfa0c392_0
+Linking truststore-0.10.5-pyh5ded981_0
+Linking typing_extensions-4.16.0-pyhcf101f3_0
+Linking zipp-4.1.2-pyh5ded981_0
+Linking anyio-4.16.0-pyh5ded981_1
+Linking cached-property-2.0.1-pyhcf101f3_0
+Linking conda-package-streaming-0.13.0-pyhd8ed1ab_0
+Linking h11-0.16.0-pyhcf101f3_1
+Linking h2-4.4.1-pyhcf101f3_0
+Linking importlib-metadata-10.0.0-pyh5ded981_0
+Linking jinja2-3.1.6-pyhcf101f3_1
+Linking libmambapy-2.9.0-py314h6226ee1_3
+Linking python-gil-3.14.10-h4df99d1_100
+Linking ruamel.yaml-0.19.1-pyhcf101f3_0
+Linking typing-extensions-4.16.0-h69aa097_0
+Linking typing-inspection-0.4.5-pyh5ded981_0
+Linking _python_abi3_support-1.0-hd8ed1ab_3
+Linking annotated-types-0.8.0-pyhd8ed1ab_0
+Linking conda-libmamba-solver-26.10.0-pyh5ded981_0
+Linking httpcore2-2.16.0-pyh5ded981_0
+Linking pydantic-core-2.50.4-py314h7e8cd81_0
+Linking python-build-1.6.1-pyhc364b38_0
+Linking urllib3-2.8.0-pyhd8ed1ab_0
+Linking charset-normalizer-3.5.2-h1114479_0
+Linking httpx2-2.16.0-pyh4fe4dc5_0
+Linking py-rattler-0.28.1-py311hc91d8b8_0
+Linking pydantic-2.14.3-pyh5ded981_0
+Linking requests-2.34.2-pyhcf101f3_0
+Linking conda-package-handling-2.6.0-pyh5ded981_0
+Linking unearth-0.19.0-pyhd8ed1ab_0
+Linking conda-index-0.13.0-pyh5ded981_0
+Linking conda-pypi-0.13.0-pyh5ded981_1
+Linking conda-lockfiles-0.2.2-pyhd8ed1ab_0
+Linking conda-rattler-solver-26.10.2-pyh5ded981_0
+Linking conda-26.9.4-py314h9e666f3_0
+Linking conda-self-0.3.0-pyhd8ed1ab_0
+
+Transaction finished
+
+installation finished.
+[setup] creating the environment /home/sbgroup2/AdhavanSV/DScMinorScripts/env (Python 3.11)
+Retrieving notices: ...working... done
+Channels:
+ - conda-forge
+Platform: linux-64
+Collecting package metadata (repodata.json): ...working... done
+Solving environment: ...working... done
+
+## Package Plan ##
+
+  environment location: /home/sbgroup2/AdhavanSV/DScMinorScripts/env
+
+  added / updated specs:
+    - python=3.11
+
+
+The following packages will be downloaded:
+
+    package                    |            build
+    ---------------------------|-----------------
+    _openmp_mutex-4.5          |           20_gnu          28 KB  conda-forge
+    bzip2-1.0.8                |      hda65f42_10         252 KB  conda-forge
+    ca-certificates-2026.10.23 |       hbd8a1cb_0         127 KB  conda-forge
+    ld_impl_linux-64-2.46.1    |default_hbd61a6d_103         725 KB  conda-forge
+    libexpat-2.9.0             |       hd2095e1_0          77 KB  conda-forge
+    libffi-3.7.0               |       h81df57d_1          66 KB  conda-forge
+    libgcc-16.2.0              |       ha9f2e26_7         1.0 MB  conda-forge
+    libgomp-16.2.0             |       he0feb66_7         626 KB  conda-forge
+    liblzma-5.8.3              |       hb03c661_1         110 KB  conda-forge
+    libnsl-2.0.1               |       hb9d3cd8_1          33 KB  conda-forge
+    libpython-3.11.18          |ha57cdbe_0_cpython         7.5 MB  conda-forge
+    libsqlite-3.54.1           |     h0737f62_101         958 KB  conda-forge
+    libuuid-2.42.4             |       hcfc3c73_1          35 KB  conda-forge
+    libxcrypt-4.4.38           |       h280c20c_0         100 KB  conda-forge
+    libzlib-1.3.2              |       h25fd6f3_3          62 KB  conda-forge
+    ncurses-6.6                |       hdb14827_1         890 KB  conda-forge
+    openssl-3.6.5              |       h781a0a9_0         3.0 MB  conda-forge
+    packaging-26.3             |     pyhc364b38_0         114 KB  conda-forge
+    pip-26.2.2                 |     pyh8b19718_2         1.0 MB  conda-forge
+    python-3.11.18             |h5f976f7_0_cpython        22.3 MB  conda-forge
+    readline-8.3               |       hd6e31c0_1         341 KB  conda-forge
+    setuptools-84.2.1          |     pyhe730653_0         554 KB  conda-forge
+    tk-8.6.13                  | noxft_h1df4ec4_4         3.4 MB  conda-forge
+    tzdata-2026e               |       h5d301ff_0         116 KB  conda-forge
+    wheel-0.48.0               |     pyhd8ed1ab_0          34 KB  conda-forge
+    zstd-1.5.7                 |       hb78ec9c_7         587 KB  conda-forge
+    ------------------------------------------------------------
+                                           Total:        43.9 MB
+
+The following NEW packages will be INSTALLED:
+
+  _openmp_mutex      conda-forge/linux-64::_openmp_mutex-4.5-20_gnu 
+  bzip2              conda-forge/linux-64::bzip2-1.0.8-hda65f42_10 
+  ca-certificates    conda-forge/noarch::ca-certificates-2026.10.23-hbd8a1cb_0 
+  ld_impl_linux-64   conda-forge/linux-64::ld_impl_linux-64-2.46.1-default_hbd61a6d_103 
+  libexpat           conda-forge/linux-64::libexpat-2.9.0-hd2095e1_0 
+  libffi             conda-forge/linux-64::libffi-3.7.0-h81df57d_1 
+  libgcc             conda-forge/linux-64::libgcc-16.2.0-ha9f2e26_7 
+  libgomp            conda-forge/linux-64::libgomp-16.2.0-he0feb66_7 
+  liblzma            conda-forge/linux-64::liblzma-5.8.3-hb03c661_1 
+  libnsl             conda-forge/linux-64::libnsl-2.0.1-hb9d3cd8_1 
+  libpython          conda-forge/linux-64::libpython-3.11.18-ha57cdbe_0_cpython 
+  libsqlite          conda-forge/linux-64::libsqlite-3.54.1-h0737f62_101 
+  libuuid            conda-forge/linux-64::libuuid-2.42.4-hcfc3c73_1 
+  libxcrypt          conda-forge/linux-64::libxcrypt-4.4.38-h280c20c_0 
+  libzlib            conda-forge/linux-64::libzlib-1.3.2-h25fd6f3_3 
+  ncurses            conda-forge/linux-64::ncurses-6.6-hdb14827_1 
+  openssl            conda-forge/linux-64::openssl-3.6.5-h781a0a9_0 
+  packaging          conda-forge/noarch::packaging-26.3-pyhc364b38_0 
+  pip                conda-forge/noarch::pip-26.2.2-pyh8b19718_2 
+  python             conda-forge/linux-64::python-3.11.18-h5f976f7_0_cpython 
+  readline           conda-forge/linux-64::readline-8.3-hd6e31c0_1 
+  setuptools         conda-forge/noarch::setuptools-84.2.1-pyhe730653_0 
+  tk                 conda-forge/linux-64::tk-8.6.13-noxft_h1df4ec4_4 
+  tzdata             conda-forge/noarch::tzdata-2026e-h5d301ff_0 
+  wheel              conda-forge/noarch::wheel-0.48.0-pyhd8ed1ab_0 
+  zstd               conda-forge/linux-64::zstd-1.5.7-hb78ec9c_7 
+
+
+
+Downloading and Extracting Packages: ...working... done
+Preparing transaction: ...working... done
+Verifying transaction: ...working... done
+Executing transaction: ...working... WARNING conda.conda_pypi.main:notify_conda_pypi_tip(158): 
+  Did you know? You can install many PyPI packages with conda
+  using conda-pypi. Get started:
+    https://bit.ly/4xXYt0B
+
+done
+#
+# To activate this environment, use
+#
+#     $ conda activate /home/sbgroup2/AdhavanSV/DScMinorScripts/env
+#
+# To deactivate an active environment, use
+#
+#     $ conda deactivate
+
+Requirement already satisfied: pip in /home/sbgroup2/AdhavanSV/DScMinorScripts/env/lib/python3.11/site-packages (26.2.2)
+Collecting pip
+  Downloading pip-26.3-py3-none-any.whl.metadata (4.6 kB)
+Downloading pip-26.3-py3-none-any.whl (2.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 9.5 MB/s  0:00:00
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 26.2.2
+    Uninstalling pip-26.2.2:
+      Successfully uninstalled pip-26.2.2
+Successfully installed pip-26.3
+Looking in indexes: https://download.pytorch.org/whl/cu118
+Collecting torch==2.5.1
+  Downloading torch-2.5.1%2Bcu118-cp311-cp311-linux_x86_64.whl (838.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 838.4/838.4 MB 26.5 MB/s  0:00:34
+Collecting filelock (from torch==2.5.1)
+  Downloading filelock-4.2.4-py3-none-any.whl.metadata (2.0 kB)
+Collecting typing-extensions>=4.8.0 (from torch==2.5.1)
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting networkx (from torch==2.5.1)
+  Downloading networkx-3.6.1-py3-none-any.whl.metadata (6.8 kB)
+Collecting jinja2 (from torch==2.5.1)
+  Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting fsspec (from torch==2.5.1)
+  Downloading fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+Collecting nvidia-cuda-nvrtc-cu11==11.8.89 (from torch==2.5.1)
+  Downloading nvidia_cuda_nvrtc_cu11-11.8.89-py3-none-manylinux1_x86_64.whl (23.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 23.2/23.2 MB 34.1 MB/s  0:00:00
+Collecting nvidia-cuda-runtime-cu11==11.8.89 (from torch==2.5.1)
+  Downloading nvidia_cuda_runtime_cu11-11.8.89-py3-none-manylinux1_x86_64.whl (875 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 875.6/875.6 kB 6.5 MB/s  0:00:00
+Collecting nvidia-cuda-cupti-cu11==11.8.87 (from torch==2.5.1)
+  Downloading nvidia_cuda_cupti_cu11-11.8.87-py3-none-manylinux1_x86_64.whl (13.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.1/13.1 MB 28.3 MB/s  0:00:00
+Collecting nvidia-cudnn-cu11==9.1.0.70 (from torch==2.5.1)
+  Downloading nvidia_cudnn_cu11-9.1.0.70-py3-none-manylinux2014_x86_64.whl (663.9 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 663.9/663.9 MB 30.3 MB/s  0:00:18
+Collecting nvidia-cublas-cu11==11.11.3.6 (from torch==2.5.1)
+  Downloading nvidia_cublas_cu11-11.11.3.6-py3-none-manylinux1_x86_64.whl (417.9 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 417.9/417.9 MB 32.7 MB/s  0:00:12
+Collecting nvidia-cufft-cu11==10.9.0.58 (from torch==2.5.1)
+  Downloading nvidia_cufft_cu11-10.9.0.58-py3-none-manylinux1_x86_64.whl (168.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 168.4/168.4 MB 39.3 MB/s  0:00:04
+Collecting nvidia-curand-cu11==10.3.0.86 (from torch==2.5.1)
+  Downloading nvidia_curand_cu11-10.3.0.86-py3-none-manylinux1_x86_64.whl (58.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58.1/58.1 MB 30.0 MB/s  0:00:01
+Collecting nvidia-cusolver-cu11==11.4.1.48 (from torch==2.5.1)
+  Downloading nvidia_cusolver_cu11-11.4.1.48-py3-none-manylinux1_x86_64.whl (128.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 128.2/128.2 MB 40.0 MB/s  0:00:03
+Collecting nvidia-cusparse-cu11==11.7.5.86 (from torch==2.5.1)
+  Downloading nvidia_cusparse_cu11-11.7.5.86-py3-none-manylinux1_x86_64.whl (204.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 204.1/204.1 MB 39.8 MB/s  0:00:05
+Collecting nvidia-nccl-cu11==2.21.5 (from torch==2.5.1)
+  Downloading nvidia_nccl_cu11-2.21.5-py3-none-manylinux2014_x86_64.whl (147.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 147.8/147.8 MB 42.2 MB/s  0:00:03
+Collecting nvidia-nvtx-cu11==11.8.86 (from torch==2.5.1)
+  Downloading nvidia_nvtx_cu11-11.8.86-py3-none-manylinux1_x86_64.whl (99 kB)
+Collecting triton==3.1.0 (from torch==2.5.1)
+  Downloading triton-3.1.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (209.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 209.5/209.5 MB 22.7 MB/s  0:00:09
+Collecting sympy==1.13.1 (from torch==2.5.1)
+  Downloading sympy-1.13.1-py3-none-any.whl.metadata (12 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy==1.13.1->torch==2.5.1)
+  Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Collecting MarkupSafe>=2.0 (from jinja2->torch==2.5.1)
+  Downloading markupsafe-3.0.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Downloading sympy-1.13.1-py3-none-any.whl (6.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.2/6.2 MB 7.6 MB/s  0:00:00
+Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 19.8 MB/s  0:00:00
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading filelock-4.2.4-py3-none-any.whl (162 kB)
+Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading markupsafe-3.0.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+Downloading networkx-3.6.1-py3-none-any.whl (2.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 44.3 MB/s  0:00:00
+Installing collected packages: mpmath, typing-extensions, sympy, nvidia-nvtx-cu11, nvidia-nccl-cu11, nvidia-cusparse-cu11, nvidia-curand-cu11, nvidia-cufft-cu11, nvidia-cuda-runtime-cu11, nvidia-cuda-nvrtc-cu11, nvidia-cuda-cupti-cu11, nvidia-cublas-cu11, networkx, MarkupSafe, fsspec, filelock, triton, nvidia-cusolver-cu11, nvidia-cudnn-cu11, jinja2, torch
+
+Successfully installed MarkupSafe-3.0.3 filelock-4.2.4 fsspec-2026.9.0 jinja2-3.1.6 mpmath-1.3.0 networkx-3.6.1 nvidia-cublas-cu11-11.11.3.6 nvidia-cuda-cupti-cu11-11.8.87 nvidia-cuda-nvrtc-cu11-11.8.89 nvidia-cuda-runtime-cu11-11.8.89 nvidia-cudnn-cu11-9.1.0.70 nvidia-cufft-cu11-10.9.0.58 nvidia-curand-cu11-10.3.0.86 nvidia-cusolver-cu11-11.4.1.48 nvidia-cusparse-cu11-11.7.5.86 nvidia-nccl-cu11-2.21.5 nvidia-nvtx-cu11-11.8.86 sympy-1.13.1 torch-2.5.1+cu118 triton-3.1.0 typing-extensions-4.16.0
+Collecting numpy<2
+  Downloading numpy-1.26.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+Collecting scipy
+  Downloading scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Collecting pandas
+  Downloading pandas-3.1.1-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (16 kB)
+Collecting scikit-learn
+  Downloading scikit_learn-1.9.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.3 kB)
+Collecting matplotlib
+  Downloading matplotlib-3.11.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (80 kB)
+Collecting torch_geometric==2.6.1
+  Downloading torch_geometric-2.6.1-py3-none-any.whl.metadata (63 kB)
+Collecting ogb
+  Downloading ogb-1.3.6-py3-none-any.whl.metadata (6.2 kB)
+Collecting aiohttp (from torch_geometric==2.6.1)
+  Downloading aiohttp-3.14.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (8.3 kB)
+Requirement already satisfied: fsspec in /home/sbgroup2/AdhavanSV/DScMinorScripts/env/lib/python3.11/site-packages (from torch_geometric==2.6.1) (2026.9.0)
+Requirement already satisfied: jinja2 in /home/sbgroup2/AdhavanSV/DScMinorScripts/env/lib/python3.11/site-packages (from torch_geometric==2.6.1) (3.1.6)
+Collecting psutil>=5.8.0 (from torch_geometric==2.6.1)
+  Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl.metadata (22 kB)
+Collecting pyparsing (from torch_geometric==2.6.1)
+  Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+Collecting requests (from torch_geometric==2.6.1)
+  Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting tqdm (from torch_geometric==2.6.1)
+  Downloading tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)
+Collecting pandas
+  Downloading pandas-3.1.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (18 kB)
+INFO: pip is looking at multiple versions of pandas to determine which version is compatible with other requirements. This could take a while.
+  Downloading pandas-3.0.6-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (79 kB)
+Collecting python-dateutil>=2.8.2 (from pandas)
+  Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting joblib>=1.4.0 (from scikit-learn)
+  Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting narwhals>=2.0.1 (from scikit-learn)
+  Downloading narwhals-2.28.0-py3-none-any.whl.metadata (15 kB)
+Collecting threadpoolctl>=3.5.0 (from scikit-learn)
+  Downloading threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+Collecting contourpy>=1.0.1 (from matplotlib)
+  Downloading contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (5.5 kB)
+Collecting cycler>=0.10 (from matplotlib)
+  Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools>=4.28.2 (from matplotlib)
+  Downloading fonttools-4.68.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (139 kB)
+Collecting kiwisolver>=1.3.1 (from matplotlib)
+  Downloading kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+Requirement already satisfied: packaging>=20.0 in /home/sbgroup2/AdhavanSV/DScMinorScripts/env/lib/python3.11/site-packages (from matplotlib) (26.3)
+Collecting pillow>=9 (from matplotlib)
+  Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+Requirement already satisfied: torch>=1.6.0 in /home/sbgroup2/AdhavanSV/DScMinorScripts/env/lib/python3.11/site-packages (from ogb) (2.5.1+cu118)
+Collecting six>=1.12.0 (from ogb)
+  Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Collecting urllib3>=1.24.0 (from ogb)
+  Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+Collecting outdated>=0.2.0 (from ogb)
+  Downloading outdated-0.2.2-py2.py3-none-any.whl.metadata (4.7 kB)
+Collecting cloudpickle>=3.0 (from joblib>=1.4.0->scikit-learn)
+  Downloading cloudpickle-3.1.2-py3-none-any.whl.metadata (7.1 kB)
+Requirement already satisfied: setuptools>=44 in /home/sbgroup2/AdhavanSV/DScMinorScripts/env/lib/python3.11/site-packages (from outdated>=0.2.0->ogb) (84.2.1)
+Collecting littleutils (from outdated>=0.2.0->ogb)
+  Downloading littleutils-0.2.4-py3-none-any.whl.metadata (679 bytes)
+Collecting tzdata (from python-dateutil>=2.8.2->pandas)
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Requirement already satisfied: filelock in /home/sbgroup2/AdhavanSV/DScMinorScripts/env/lib/python3.11/site-packages (from torch>=1.6.0->ogb) (4.2.4)
+Requirement already satisfied: typing-extensions>=4.8.0 in /home/sbgroup2/AdhavanSV/DScMinorScripts/env/lib/python3.11/site-packages (from torch>=1.6.0->ogb) (4.16.0)
+Requirement already satisfied: networkx in /home/sbgroup2/AdhavanSV/DScMinorScripts/env/lib/python3.11/site-packages (from torch>=1.6.0->ogb) (3.6.1)
+Requirement already satisfied: nvidia-cuda-nvrtc-cu11==11.8.89 in /home/sbgroup2/AdhavanSV/DScMinorScripts/env/lib/python3.11/site-packages (from torch>=1.6.0->ogb) (11.8.89)
+Requirement already satisfied: nvidia-cuda-runtime-cu11==11.8.89 in /home/sbgroup2/AdhavanSV/DScMinorScripts/env/lib/python3.11/site-packages (from torch>=1.6.0->ogb) (11.8.89)
+Requirement already satisfied: nvidia-cuda-cupti-cu11==11.8.87 in /home/sbgroup2/AdhavanSV/DScMinorScripts/env/lib/python3.11/site-packages (from torch>=1.6.0->ogb) (11.8.87)
+Requirement already satisfied: nvidia-cudnn-cu11==9.1.0.70 in /home/sbgroup2/AdhavanSV/DScMinorScripts/env/lib/python3.11/site-packages (from torch>=1.6.0->ogb) (9.1.0.70)
+Requirement already satisfied: nvidia-cublas-cu11==11.11.3.6 in /home/sbgroup2/AdhavanSV/DScMinorScripts/env/lib/python3.11/site-packages (from torch>=1.6.0->ogb) (11.11.3.6)
+Requirement already satisfied: nvidia-cufft-cu11==10.9.0.58 in /home/sbgroup2/AdhavanSV/DScMinorScripts/env/lib/python3.11/site-packages (from torch>=1.6.0->ogb) (10.9.0.58)
+Requirement already satisfied: nvidia-curand-cu11==10.3.0.86 in /home/sbgroup2/AdhavanSV/DScMinorScripts/env/lib/python3.11/site-packages (from torch>=1.6.0->ogb) (10.3.0.86)
+Requirement already satisfied: nvidia-cusolver-cu11==11.4.1.48 in /home/sbgroup2/AdhavanSV/DScMinorScripts/env/lib/python3.11/site-packages (from torch>=1.6.0->ogb) (11.4.1.48)
+Requirement already satisfied: nvidia-cusparse-cu11==11.7.5.86 in /home/sbgroup2/AdhavanSV/DScMinorScripts/env/lib/python3.11/site-packages (from torch>=1.6.0->ogb) (11.7.5.86)
+Requirement already satisfied: nvidia-nccl-cu11==2.21.5 in /home/sbgroup2/AdhavanSV/DScMinorScripts/env/lib/python3.11/site-packages (from torch>=1.6.0->ogb) (2.21.5)
+Requirement already satisfied: nvidia-nvtx-cu11==11.8.86 in /home/sbgroup2/AdhavanSV/DScMinorScripts/env/lib/python3.11/site-packages (from torch>=1.6.0->ogb) (11.8.86)
+Requirement already satisfied: triton==3.1.0 in /home/sbgroup2/AdhavanSV/DScMinorScripts/env/lib/python3.11/site-packages (from torch>=1.6.0->ogb) (3.1.0)
+Requirement already satisfied: sympy==1.13.1 in /home/sbgroup2/AdhavanSV/DScMinorScripts/env/lib/python3.11/site-packages (from torch>=1.6.0->ogb) (1.13.1)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in /home/sbgroup2/AdhavanSV/DScMinorScripts/env/lib/python3.11/site-packages (from sympy==1.13.1->torch>=1.6.0->ogb) (1.3.0)
+Collecting aiohappyeyeballs>=2.5.0 (from aiohttp->torch_geometric==2.6.1)
+  Downloading aiohappyeyeballs-2.7.1-py3-none-any.whl.metadata (5.9 kB)
+Collecting aiosignal>=1.4.0 (from aiohttp->torch_geometric==2.6.1)
+  Downloading aiosignal-1.4.0-py3-none-any.whl.metadata (3.7 kB)
+Collecting attrs>=17.3.0 (from aiohttp->torch_geometric==2.6.1)
+  Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+Collecting frozenlist>=1.1.1 (from aiohttp->torch_geometric==2.6.1)
+  Downloading frozenlist-1.8.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (20 kB)
+Collecting multidict<8.0,>=4.5 (from aiohttp->torch_geometric==2.6.1)
+  Downloading multidict-7.2.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (6.1 kB)
+Collecting propcache>=0.2.0 (from aiohttp->torch_geometric==2.6.1)
+  Downloading propcache-0.5.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (25 kB)
+Collecting yarl<2.0,>=1.25.1 (from aiohttp->torch_geometric==2.6.1)
+  Downloading yarl-1.25.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (111 kB)
+Collecting idna>=2.0 (from yarl<2.0,>=1.25.1->aiohttp->torch_geometric==2.6.1)
+  Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+Requirement already satisfied: MarkupSafe>=2.0 in /home/sbgroup2/AdhavanSV/DScMinorScripts/env/lib/python3.11/site-packages (from jinja2->torch_geometric==2.6.1) (3.0.3)
+Collecting charset_normalizer<4,>=2 (from requests->torch_geometric==2.6.1)
+  Downloading charset_normalizer-3.5.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (46 kB)
+Collecting certifi>=2023.5.7 (from requests->torch_geometric==2.6.1)
+  Downloading certifi-2026.10.23-py3-none-any.whl.metadata (2.5 kB)
+Downloading torch_geometric-2.6.1-py3-none-any.whl (1.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.1/1.1 MB 8.9 MB/s  0:00:00
+Downloading numpy-1.26.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (18.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.3/18.3 MB 24.4 MB/s  0:00:00
+Downloading scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 17.2 MB/s  0:00:02
+Downloading pandas-3.0.6-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (11.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.1/11.1 MB 15.6 MB/s  0:00:00
+Downloading scikit_learn-1.9.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (9.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.3/9.3 MB 13.3 MB/s  0:00:00
+Downloading matplotlib-3.11.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.9/9.9 MB 11.7 MB/s  0:00:00
+Downloading ogb-1.3.6-py3-none-any.whl (78 kB)
+Downloading contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (355 kB)
+Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading fonttools-4.68.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.5/5.5 MB 12.7 MB/s  0:00:00
+Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+Downloading cloudpickle-3.1.2-py3-none-any.whl (22 kB)
+Downloading kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 11.3 MB/s  0:00:00
+Downloading narwhals-2.28.0-py3-none-any.whl (490 kB)
+Downloading outdated-0.2.2-py2.py3-none-any.whl (7.5 kB)
+Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 12.8 MB/s  0:00:00
+Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+Downloading aiohttp-3.14.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (1.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.9/1.9 MB 12.8 MB/s  0:00:00
+Downloading multidict-7.2.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (510 kB)
+Downloading yarl-1.25.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (117 kB)
+Downloading aiohappyeyeballs-2.7.1-py3-none-any.whl (15 kB)
+Downloading aiosignal-1.4.0-py3-none-any.whl (7.5 kB)
+Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+Downloading frozenlist-1.8.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (231 kB)
+Downloading idna-3.20-py3-none-any.whl (69 kB)
+Downloading propcache-0.5.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (235 kB)
+Downloading littleutils-0.2.4-py3-none-any.whl (8.1 kB)
+Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+Downloading charset_normalizer-3.5.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (269 kB)
+Downloading certifi-2026.10.23-py3-none-any.whl (135 kB)
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: urllib3, tzdata, tqdm, threadpoolctl, six, pyparsing, psutil, propcache, pillow, numpy, narwhals, multidict, littleutils, kiwisolver, idna, frozenlist, fonttools, cycler, cloudpickle, charset_normalizer, certifi, attrs, aiohappyeyeballs, yarl, scipy, requests, python-dateutil, joblib, contourpy, aiosignal, scikit-learn, pandas, outdated, matplotlib, aiohttp, torch_geometric, ogb
+
+Successfully installed aiohappyeyeballs-2.7.1 aiohttp-3.14.5 aiosignal-1.4.0 attrs-26.1.0 certifi-2026.10.23 charset_normalizer-3.5.2 cloudpickle-3.1.2 contourpy-1.3.3 cycler-0.12.1 fonttools-4.68.0 frozenlist-1.8.0 idna-3.20 joblib-1.6.0 kiwisolver-1.5.1 littleutils-0.2.4 matplotlib-3.11.2 multidict-7.2.1 narwhals-2.28.0 numpy-1.26.4 ogb-1.3.6 outdated-0.2.2 pandas-3.0.6 pillow-13.0.0 propcache-0.5.4 psutil-7.2.2 pyparsing-3.3.3 python-dateutil-4.0.0 requests-2.34.2 scikit-learn-1.9.1 scipy-1.17.1 six-1.17.0 threadpoolctl-3.8.0 torch_geometric-2.6.1 tqdm-4.70.1 tzdata-2026.6 urllib3-2.8.0 yarl-1.25.1
+[setup] python /home/sbgroup2/AdhavanSV/DScMinorScripts/env/bin/python
+[setup] torch 2.5.1+cu118 | CUDA build 11.8 | torch_geometric 2.6.1 | ogb 1.3.6 | numpy 1.26.4
+[setup] done. (The GPU is only visible inside a gpu job; the job log checks it.)
+[setup] use it with:  /home/sbgroup2/AdhavanSV/DScMinorScripts/env/bin/python   (or: conda activate /home/sbgroup2/AdhavanSV/DScMinorScripts/env)

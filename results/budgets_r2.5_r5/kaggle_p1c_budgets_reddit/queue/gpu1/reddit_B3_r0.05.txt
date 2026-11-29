@@ -1,0 +1,108 @@
+
+===== 2026-11-28 11:40:41 start (GPU 1, attempt 1) =====
+[data] loading reddit from /tmp/bl_data ...
+2026-11-28 11:40:53  [run] reddit_bl3_full_raw_scarce_k1_r0.05_per_period_sel-valid5_nofull_T100_s1  device=cuda:0  script 2026-11-27a  methods ['none', 'ensemble', 'lp', 'ls', 'cond_gcn', 'cond_proto', 'oracle']  features raw  warm-up 1..20
+2026-11-28 11:40:53  [data] reddit: 232,965 nodes (0 context), 41 classes, 11,606,919 edges, features 602, arrival random, T=100, split per_period 139,779/23,298/69,888; valid from step 1, test from step 1
+2026-11-28 11:40:56  [t=001w] n=2,330 lab=41 | pseudo n/prec: ensemble 70/ 82.9 lp 101/ 63.4 ls 561/ 37.1 cond_gcn 0/  -   cond_proto 0/  -  
+2026-11-28 11:40:59  [t=002w] n=4,660 lab=82 | pseudo n/prec: ensemble 237/ 93.7 lp 167/ 85.0 ls 516/ 94.8 cond_gcn 20/ 15.0 cond_proto 0/  -  
+2026-11-28 11:41:03  [t=003w] n=6,989 lab=123 | pseudo n/prec: ensemble 1142/ 87.8 lp 1271/ 79.7 ls 559/ 98.9 cond_gcn 656/ 77.4 cond_proto 0/  -  
+2026-11-28 11:41:07  [t=004w] n=9,319 lab=164 | pseudo n/prec: ensemble 3653/ 82.6 lp 1828/ 82.6 ls 2511/ 84.5 cond_gcn 1239/ 83.5 cond_proto 12/100.0
+2026-11-28 11:41:24  [t=005w] n=11,649 lab=205 | pseudo n/prec: ensemble 5724/ 83.7 lp 1435/ 90.7 ls 3100/ 88.3 cond_gcn 2115/ 85.5 cond_proto 69/ 97.1 | G~ acc unlab(10,258)/shared(4,682): none  58.0/ 35.3 ensemble  59.0/ 35.5 lp  67.8/ 51.7 ls  51.0/ 25.9 cond_gcn  48.5/ 25.1 cond_proto  56.6/ 33.9 oracle  73.5/ 54.0
+2026-11-28 11:41:30  [t=006w] n=13,978 lab=246 | pseudo n/prec: ensemble 8172/ 83.2 lp 2343/ 90.3 ls 3890/ 90.2 cond_gcn 2792/ 85.7 cond_proto 306/ 98.7
+2026-11-28 11:41:38  [t=007w] n=16,308 lab=287 | pseudo n/prec: ensemble 9518/ 85.7 lp 7787/ 87.0 ls 4861/ 88.8 cond_gcn 3401/ 85.6 cond_proto 856/ 97.9
+2026-11-28 11:41:46  [t=008w] n=18,638 lab=328 | pseudo n/prec: ensemble 13240/ 83.6 lp 9708/ 88.4 ls 6450/ 87.6 cond_gcn 4364/ 83.3 cond_proto 1280/ 94.5
+2026-11-28 11:41:54  [t=009w] n=20,967 lab=369 | pseudo n/prec: ensemble 15567/ 84.4 lp 12715/ 88.1 ls 7687/ 86.5 cond_gcn 6131/ 80.5 cond_proto 1652/ 91.5
+2026-11-28 11:42:17  [t=010w] n=23,297 lab=410 | pseudo n/prec: ensemble 17614/ 85.6 lp 13916/ 88.9 ls 8508/ 87.8 cond_gcn 8912/ 78.6 cond_proto 2078/ 89.7 | G~ acc unlab(20,556)/shared(2,104): none  80.0/ 43.6 ensemble  76.0/ 41.2 lp  82.9/ 49.0 ls  75.9/ 40.1 cond_gcn  52.9/ 20.8 cond_proto  78.8/ 41.5 oracle  87.4/ 56.6
+2026-11-28 11:42:28  [t=011w] n=25,627 lab=451 | pseudo n/prec: ensemble 20081/ 85.9 lp 15774/ 89.9 ls 9863/ 87.7 cond_gcn 12484/ 76.4 cond_proto 2510/ 85.7
+2026-11-28 11:42:39  [t=012w] n=27,956 lab=492 | pseudo n/prec: ensemble 22704/ 86.5 lp 17213/ 90.2 ls 11013/ 88.2 cond_gcn 13586/ 76.6 cond_proto 2643/ 86.2
+2026-11-28 11:42:50  [t=013w] n=30,286 lab=533 | pseudo n/prec: ensemble 24974/ 87.4 lp 18825/ 90.4 ls 13145/ 86.6 cond_gcn 14833/ 75.9 cond_proto 2803/ 86.8
+2026-11-28 11:43:03  [t=014w] n=32,616 lab=574 | pseudo n/prec: ensemble 27146/ 87.5 lp 20667/ 90.7 ls 14964/ 86.3 cond_gcn 16544/ 74.3 cond_proto 3111/ 85.7
+2026-11-28 11:43:35  [t=015w] n=34,945 lab=615 | pseudo n/prec: ensemble 29228/ 87.9 lp 24202/ 90.5 ls 16181/ 86.9 cond_gcn 18408/ 72.3 cond_proto 3921/ 76.2 | G~ acc unlab(30,861)/shared(1,828): none  85.2/ 43.4 ensemble  81.0/ 40.3 lp  86.3/ 42.0 ls  83.1/ 40.0 cond_gcn  59.1/ 22.5 cond_proto  82.4/ 36.6 oracle  89.8/ 52.6
+2026-11-28 11:43:49  [t=016w] n=37,275 lab=656 | pseudo n/prec: ensemble 31372/ 88.2 lp 26073/ 91.0 ls 17386/ 87.3 cond_gcn 18774/ 72.9 cond_proto 3763/ 80.7
+2026-11-28 11:44:04  [t=017w] n=39,605 lab=697 | pseudo n/prec: ensemble 33461/ 88.5 lp 28293/ 91.3 ls 18992/ 87.9 cond_gcn 19658/ 73.3 cond_proto 3963/ 82.0
+2026-11-28 11:44:20  [t=018w] n=41,934 lab=738 | pseudo n/prec: ensemble 35627/ 88.7 lp 30328/ 91.6 ls 20325/ 88.1 cond_gcn 20618/ 73.6 cond_proto 4153/ 82.4
+2026-11-28 11:44:37  [t=019w] n=44,264 lab=779 | pseudo n/prec: ensemble 37780/ 89.1 lp 32240/ 91.6 ls 24076/ 85.4 cond_gcn 20199/ 75.7 cond_proto 4381/ 82.7
+2026-11-28 11:46:07  [tune] reddit|per_period|s1|raw|k1|T100|r0.05|tw20: best {'alpha': 0.9, 'beta': 0.9, 'gamma': 0.3} (valid acc 0.8791; default coefficients not in the grid) in 45.7s
+2026-11-28 11:46:07  [t=020w] n=46,593 lab=820 | pseudo n/prec: ensemble 39718/ 89.3 lp 34245/ 91.8 ls 25075/ 85.8 cond_gcn 21786/ 75.8 cond_proto 4593/ 83.3 | G~ acc unlab(41,174)/shared(2,027): none  88.3/ 46.5 ensemble  83.2/ 42.7 lp  88.6/ 46.5 ls  85.3/ 42.6 cond_gcn  63.6/ 25.0 cond_proto  86.6/ 41.6 oracle  91.4/ 54.5
+2026-11-28 11:46:32  [t=021 ] n=48,923 lab=861 | pseudo n/prec: ensemble 43400/ 89.1 lp 36206/ 92.1 ls 37038/ 93.6 cond_gcn 23324/ 76.2 cond_proto 4799/ 83.6
+2026-11-28 11:46:53  [t=022 ] n=51,253 lab=902 | pseudo n/prec: ensemble 45636/ 90.0 lp 37951/ 92.2 ls 38968/ 93.9 cond_gcn 22434/ 78.7 cond_proto 5836/ 85.3
+2026-11-28 11:47:14  [t=023 ] n=53,582 lab=943 | pseudo n/prec: ensemble 47987/ 91.0 lp 39809/ 92.3 ls 41093/ 94.0 cond_gcn 21249/ 81.7 cond_proto 8262/ 88.6
+2026-11-28 11:47:36  [t=024 ] n=55,912 lab=984 | pseudo n/prec: ensemble 50422/ 91.6 lp 44542/ 91.9 ls 43135/ 94.3 cond_gcn 21715/ 83.9 cond_proto 10619/ 85.9
+2026-11-28 11:48:34  [t=025 ] n=58,242 lab=1,025 | pseudo n/prec: ensemble 51687/ 92.8 lp 46627/ 91.9 ls 45294/ 94.1 cond_gcn 22940/ 86.1 cond_proto 13387/ 71.4 | G~ acc unlab(51,374)/shared(1,694): none  90.0/ 45.3 ensemble  89.3/ 43.7 lp  88.6/ 40.8 ls  88.9/ 41.8 cond_gcn  72.5/ 32.2 cond_proto  79.0/ 31.8 oracle  92.5/ 53.4
+2026-11-28 11:49:00  [t=026 ] n=60,571 lab=1,066 | pseudo n/prec: ensemble 53948/ 93.0 lp 48893/ 92.1 ls 47202/ 94.4 cond_gcn 25267/ 86.8 cond_proto 17619/ 53.1
+2026-11-28 11:49:30  [t=027 ] n=62,901 lab=1,107 | pseudo n/prec: ensemble 56351/ 92.6 lp 50863/ 92.2 ls 49273/ 94.4 cond_gcn 27543/ 87.2 cond_proto 22241/ 41.5
+2026-11-28 11:49:58  [t=028 ] n=65,231 lab=1,148 | pseudo n/prec: ensemble 58769/ 92.1 lp 52830/ 92.3 ls 51256/ 94.5 cond_gcn 29724/ 87.3 cond_proto 17761/ 50.9
+2026-11-28 11:50:27  [t=029 ] n=67,560 lab=1,189 | pseudo n/prec: ensemble 61058/ 91.9 lp 54614/ 92.3 ls 53205/ 94.6 cond_gcn 32751/ 87.4 cond_proto 12018/ 77.4
+2026-11-28 11:51:42  [t=030 ] n=69,890 lab=1,230 | pseudo n/prec: ensemble 63350/ 91.7 lp 56610/ 92.4 ls 55241/ 94.5 cond_gcn 35837/ 87.5 cond_proto 11048/ 86.4 | G~ acc unlab(61,676)/shared(1,736): none  90.8/ 48.5 ensemble  89.8/ 45.6 lp  89.2/ 43.5 ls  89.9/ 47.1 cond_gcn  76.0/ 35.4 cond_proto  82.9/ 31.3 oracle  93.0/ 57.1
+2026-11-28 11:52:13  [t=031 ] n=72,220 lab=1,271 | pseudo n/prec: ensemble 65704/ 91.6 lp 58585/ 92.5 ls 59123/ 93.7 cond_gcn 42215/ 87.5 cond_proto 11700/ 87.3
+2026-11-28 11:52:44  [t=032 ] n=74,549 lab=1,312 | pseudo n/prec: ensemble 67866/ 91.7 lp 60704/ 92.5 ls 61207/ 93.8 cond_gcn 46659/ 87.9 cond_proto 12128/ 87.7
+2026-11-28 11:53:18  [t=033 ] n=76,879 lab=1,353 | pseudo n/prec: ensemble 68763/ 92.5 lp 62566/ 92.6 ls 63298/ 93.7 cond_gcn 55104/ 87.9 cond_proto 12390/ 88.1
+2026-11-28 11:53:52  [t=034 ] n=79,209 lab=1,394 | pseudo n/prec: ensemble 70916/ 92.5 lp 64557/ 92.6 ls 65380/ 93.8 cond_gcn 60310/ 88.0 cond_proto 13152/ 88.5
+2026-11-28 11:55:26  [t=035 ] n=81,538 lab=1,435 | pseudo n/prec: ensemble 73137/ 92.4 lp 66477/ 92.7 ls 67492/ 93.7 cond_gcn 64795/ 88.0 cond_proto 13684/ 88.7 | G~ acc unlab(71,948)/shared(1,762): none  91.2/ 47.1 ensemble  90.2/ 43.1 lp  89.4/ 37.9 ls  90.2/ 44.2 cond_gcn  80.5/ 33.7 cond_proto  87.4/ 34.6 oracle  93.3/ 54.3
+2026-11-28 11:56:02  [t=036 ] n=83,868 lab=1,476 | pseudo n/prec: ensemble 75447/ 92.2 lp 68616/ 92.8 ls 69594/ 93.8 cond_gcn 68900/ 87.4 cond_proto 13895/ 88.9
+2026-11-28 11:56:40  [t=037 ] n=86,198 lab=1,517 | pseudo n/prec: ensemble 77555/ 92.4 lp 70492/ 92.9 ls 71620/ 94.0 cond_gcn 72168/ 86.6 cond_proto 14482/ 89.2
+2026-11-28 11:57:19  [t=038 ] n=88,527 lab=1,558 | pseudo n/prec: ensemble 79650/ 92.5 lp 72330/ 92.8 ls 73573/ 94.1 cond_gcn 74685/ 85.8 cond_proto 15047/ 89.4
+2026-11-28 11:58:00  [t=039 ] n=90,857 lab=1,599 | pseudo n/prec: ensemble 82000/ 92.3 lp 77344/ 92.3 ls 75655/ 94.1 cond_gcn 77433/ 85.2 cond_proto 15303/ 89.5
+2026-11-28 11:59:57  [t=040 ] n=93,186 lab=1,640 | pseudo n/prec: ensemble 84364/ 92.2 lp 79237/ 92.4 ls 77786/ 94.1 cond_gcn 79782/ 85.0 cond_proto 15668/ 89.6 | G~ acc unlab(82,224)/shared(1,295): none  91.7/ 44.9 ensemble  90.8/ 41.2 lp  89.8/ 34.0 ls  91.0/ 41.4 cond_gcn  79.5/ 27.1 cond_proto  88.5/ 34.0 oracle  93.4/ 50.1
+2026-11-28 12:00:42  [t=041 ] n=95,516 lab=1,681 | pseudo n/prec: ensemble 86567/ 92.2 lp 81163/ 92.4 ls 79895/ 94.1 cond_gcn 81794/ 84.9 cond_proto 15604/ 89.8
+2026-11-28 12:01:27  [t=042 ] n=97,846 lab=1,722 | pseudo n/prec: ensemble 88888/ 92.1 lp 83380/ 92.5 ls 81961/ 94.1 cond_gcn 83870/ 84.8 cond_proto 16442/ 89.9
+2026-11-28 12:02:15  [t=043 ] n=100,175 lab=1,763 | pseudo n/prec: ensemble 90899/ 92.3 lp 85476/ 92.5 ls 83971/ 94.2 cond_gcn 85755/ 84.9 cond_proto 16742/ 90.1
+2026-11-28 12:03:03  [t=044 ] n=102,505 lab=1,804 | pseudo n/prec: ensemble 93120/ 92.3 lp 87504/ 92.6 ls 86084/ 94.1 cond_gcn 87956/ 84.8 cond_proto 17568/ 90.0
+2026-11-28 12:05:25  [t=045 ] n=104,835 lab=1,845 | pseudo n/prec: ensemble 95386/ 92.2 lp 89589/ 92.7 ls 88241/ 94.1 cond_gcn 89800/ 84.7 cond_proto 18053/ 90.1 | G~ acc unlab(92,516)/shared(1,449): none  91.9/ 44.4 ensemble  91.1/ 41.4 lp  90.0/ 33.0 ls  91.1/ 39.0 cond_gcn  79.3/ 27.5 cond_proto  88.7/ 33.7 oracle  93.5/ 49.7
+2026-11-28 12:06:17  [t=046 ] n=107,164 lab=1,886 | pseudo n/prec: ensemble 97727/ 92.0 lp 91725/ 92.7 ls 90283/ 94.1 cond_gcn 91525/ 84.7 cond_proto 18473/ 90.1
+2026-11-28 12:07:11  [t=047 ] n=109,494 lab=1,927 | pseudo n/prec: ensemble 99990/ 92.0 lp 93817/ 92.8 ls 92417/ 94.2 cond_gcn 93634/ 84.5 cond_proto 19154/ 90.1
+2026-11-28 12:08:06  [t=048 ] n=111,824 lab=1,968 | pseudo n/prec: ensemble 102144/ 92.1 lp 96060/ 92.9 ls 94465/ 94.2 cond_gcn 95842/ 84.4 cond_proto 19955/ 90.1
+2026-11-28 12:09:03  [t=049 ] n=114,153 lab=2,009 | pseudo n/prec: ensemble 104399/ 92.0 lp 98238/ 92.9 ls 96444/ 94.2 cond_gcn 95688/ 84.8 cond_proto 21144/ 90.1
+2026-11-28 12:11:52  [t=050 ] n=116,483 lab=2,050 | pseudo n/prec: ensemble 104739/ 92.8 lp 100251/ 92.9 ls 98479/ 94.3 cond_gcn 96837/ 85.1 cond_proto 21194/ 90.4 | G~ acc unlab(102,807)/shared(1,940): none  92.1/ 46.5 ensemble  91.4/ 42.7 lp  90.5/ 38.5 ls  91.4/ 43.7 cond_gcn  79.3/ 28.1 cond_proto  89.0/ 36.3 oracle  93.6/ 50.4
+2026-11-28 12:12:52  [t=051 ] n=118,813 lab=2,091 | pseudo n/prec: ensemble 106796/ 92.9 lp 102352/ 93.0 ls 100545/ 94.3 cond_gcn 98954/ 85.2 cond_proto 22563/ 90.5
+2026-11-28 12:13:55  [t=052 ] n=121,142 lab=2,132 | pseudo n/prec: ensemble 110716/ 92.3 lp 104378/ 93.0 ls 102650/ 94.3 cond_gcn 101408/ 84.9 cond_proto 22748/ 90.5
+2026-11-28 12:14:59  [t=053 ] n=123,472 lab=2,173 | pseudo n/prec: ensemble 113078/ 92.1 lp 106556/ 93.0 ls 104785/ 94.3 cond_gcn 102940/ 85.1 cond_proto 23712/ 90.6
+2026-11-28 12:16:05  [t=054 ] n=125,802 lab=2,214 | pseudo n/prec: ensemble 113339/ 92.9 lp 108746/ 93.0 ls 106827/ 94.3 cond_gcn 105310/ 85.1 cond_proto 23868/ 90.7
+2026-11-28 12:19:23  [t=055 ] n=128,131 lab=2,255 | pseudo n/prec: ensemble 115445/ 92.9 lp 110902/ 93.1 ls 108900/ 94.3 cond_gcn 109488/ 85.0 cond_proto 24650/ 90.7 | G~ acc unlab(113,180)/shared(1,915): none  92.3/ 45.3 ensemble  91.3/ 39.6 lp  90.6/ 35.1 ls  91.6/ 40.6 cond_gcn  79.6/ 27.3 cond_proto  89.0/ 35.3 oracle  93.7/ 49.7
+2026-11-28 12:20:34  [t=056 ] n=130,461 lab=2,296 | pseudo n/prec: ensemble 117549/ 93.0 lp 112958/ 93.1 ls 111041/ 94.3 cond_gcn 109676/ 85.2 cond_proto 25101/ 90.7
+2026-11-28 12:21:46  [t=057 ] n=132,791 lab=2,337 | pseudo n/prec: ensemble 119879/ 92.9 lp 115061/ 93.2 ls 113045/ 94.4 cond_gcn 110588/ 85.2 cond_proto 25472/ 90.8
+2026-11-28 12:23:01  [t=058 ] n=135,120 lab=2,378 | pseudo n/prec: ensemble 122148/ 92.8 lp 117117/ 93.2 ls 115146/ 94.4 cond_gcn 113205/ 85.0 cond_proto 26209/ 90.8
+2026-11-28 12:24:17  [t=059 ] n=137,450 lab=2,419 | pseudo n/prec: ensemble 124483/ 92.7 lp 119253/ 93.2 ls 117283/ 94.4 cond_gcn 115140/ 85.2 cond_proto 26974/ 90.9
+2026-11-28 12:28:11  [t=060 ] n=139,779 lab=2,460 | pseudo n/prec: ensemble 126797/ 92.7 lp 121312/ 93.2 ls 119471/ 94.4 cond_gcn 117142/ 85.0 cond_proto 27730/ 90.8 | G~ acc unlab(123,445)/shared(2,031): none  92.6/ 47.3 ensemble  91.7/ 43.1 lp  90.6/ 38.1 ls  91.7/ 44.1 cond_gcn  79.5/ 30.6 cond_proto  89.2/ 37.3 oracle  93.9/ 51.9
+2026-11-28 12:29:33  [t=061 ] n=142,109 lab=2,501 | pseudo n/prec: ensemble 129013/ 92.7 lp 123440/ 93.2 ls 121551/ 94.4 cond_gcn 118477/ 85.1 cond_proto 28614/ 90.5
+2026-11-28 12:30:56  [t=062 ] n=144,439 lab=2,542 | pseudo n/prec: ensemble 131228/ 92.7 lp 125433/ 93.2 ls 123673/ 94.4 cond_gcn 120160/ 85.2 cond_proto 29109/ 90.4
+2026-11-28 12:32:20  [t=063 ] n=146,768 lab=2,583 | pseudo n/prec: ensemble 133252/ 92.8 lp 127527/ 93.2 ls 125768/ 94.4 cond_gcn 121575/ 85.5 cond_proto 30487/ 90.0
+2026-11-28 12:33:47  [t=064 ] n=149,098 lab=2,624 | pseudo n/prec: ensemble 135495/ 92.8 lp 129527/ 93.2 ls 127830/ 94.5 cond_gcn 124034/ 85.6 cond_proto 31075/ 89.8
+2026-11-28 12:38:18  [t=065 ] n=151,428 lab=2,665 | pseudo n/prec: ensemble 137726/ 92.7 lp 131537/ 93.2 ls 129854/ 94.5 cond_gcn 126427/ 85.5 cond_proto 31953/ 89.8 | G~ acc unlab(133,685)/shared(2,172): none  92.7/ 48.6 ensemble  91.8/ 44.4 lp  90.8/ 41.1 ls  92.0/ 45.2 cond_gcn  79.3/ 29.0 cond_proto  88.0/ 37.8 oracle  93.8/ 54.0
+2026-11-28 12:39:50  [t=066 ] n=153,757 lab=2,706 | pseudo n/prec: ensemble 139733/ 92.9 lp 133567/ 93.2 ls 131918/ 94.6 cond_gcn 127762/ 85.6 cond_proto 33037/ 89.9
+2026-11-28 12:41:23  [t=067 ] n=156,087 lab=2,747 | pseudo n/prec: ensemble 141966/ 92.9 lp 135605/ 93.3 ls 133970/ 94.6 cond_gcn 130450/ 85.6 cond_proto 33777/ 89.9
+2026-11-28 12:42:59  [t=068 ] n=158,417 lab=2,788 | pseudo n/prec: ensemble 144243/ 92.9 lp 137689/ 93.3 ls 136059/ 94.6 cond_gcn 132445/ 85.6 cond_proto 34870/ 89.5
+2026-11-28 12:44:37  [t=069 ] n=160,746 lab=2,829 | pseudo n/prec: ensemble 146391/ 93.0 lp 139763/ 93.3 ls 138141/ 94.6 cond_gcn 134419/ 85.7 cond_proto 36569/ 88.3
+2026-11-28 12:49:46  [t=070 ] n=163,076 lab=2,870 | pseudo n/prec: ensemble 148596/ 92.9 lp 141762/ 93.3 ls 140188/ 94.6 cond_gcn 136012/ 85.8 cond_proto 36971/ 86.8 | G~ acc unlab(143,986)/shared(2,304): none  92.9/ 50.0 ensemble  92.0/ 45.5 lp  91.0/ 41.3 ls  92.3/ 46.9 cond_gcn  79.8/ 31.1 cond_proto  84.6/ 38.2 oracle  94.0/ 54.6
+2026-11-28 12:51:30  [t=071 ] n=165,406 lab=2,911 | pseudo n/prec: ensemble 150821/ 93.0 lp 143948/ 93.3 ls 142267/ 94.7 cond_gcn 136902/ 85.8 cond_proto 39384/ 83.7
+2026-11-28 12:53:19  [t=072 ] n=167,735 lab=2,952 | pseudo n/prec: ensemble 153202/ 92.9 lp 146019/ 93.4 ls 144424/ 94.6 cond_gcn 139378/ 85.7 cond_proto 44207/ 77.9
+2026-11-28 12:55:15  [t=073 ] n=170,065 lab=2,993 | pseudo n/prec: ensemble 155330/ 92.9 lp 148136/ 93.4 ls 149369/ 93.9 cond_gcn 141411/ 85.8 cond_proto 51136/ 70.0
+2026-11-28 12:57:25  [t=074 ] n=172,395 lab=3,034 | pseudo n/prec: ensemble 157446/ 93.0 lp 150123/ 93.4 ls 151411/ 94.0 cond_gcn 142390/ 86.0 cond_proto 67536/ 54.4
+2026-11-28 13:04:21  [t=075 ] n=174,724 lab=3,075 | pseudo n/prec: ensemble 159625/ 92.9 lp 152172/ 93.4 ls 153572/ 94.0 cond_gcn 144385/ 86.2 cond_proto 107708/ 32.2 | G~ acc unlab(154,278)/shared(1,168): none  93.0/ 50.1 ensemble  92.0/ 41.4 lp  91.2/ 37.3 ls  92.4/ 47.7 cond_gcn  79.6/ 29.0 cond_proto  37.9/ 11.6 oracle  94.0/ 53.6
+2026-11-28 13:07:44  [t=076 ] n=177,054 lab=3,116 | pseudo n/prec: ensemble 161883/ 92.9 lp 154197/ 93.4 ls 155668/ 94.0 cond_gcn 145788/ 86.6 cond_proto 123173/ 25.5
+2026-11-28 13:10:50  [t=077 ] n=179,384 lab=3,157 | pseudo n/prec: ensemble 164097/ 92.9 lp 156306/ 93.5 ls 157751/ 94.0 cond_gcn 147036/ 87.0 cond_proto 104446/ 28.2
+2026-11-28 13:13:24  [t=078 ] n=181,713 lab=3,198 | pseudo n/prec: ensemble 166350/ 92.8 lp 158376/ 93.5 ls 159866/ 94.0 cond_gcn 148873/ 87.4 cond_proto 72686/ 40.9
+2026-11-28 13:15:35  [t=079 ] n=184,043 lab=3,239 | pseudo n/prec: ensemble 168500/ 92.9 lp 160409/ 93.5 ls 162027/ 94.0 cond_gcn 150964/ 87.6 cond_proto 44517/ 68.9
+2026-11-28 13:22:09  [t=080 ] n=186,372 lab=3,280 | pseudo n/prec: ensemble 170580/ 93.0 lp 162417/ 93.5 ls 164079/ 94.1 cond_gcn 153550/ 87.9 cond_proto 38180/ 84.8 | G~ acc unlab(164,480)/shared(2,451): none  93.2/ 52.4 ensemble  92.3/ 48.5 lp  91.0/ 41.9 ls  92.3/ 48.3 cond_gcn  82.4/ 37.6 cond_proto  76.6/ 27.4 oracle  94.1/ 56.6
+2026-11-28 13:24:18  [t=081 ] n=188,702 lab=3,321 | pseudo n/prec: ensemble 172652/ 93.0 lp 164319/ 93.5 ls 166205/ 94.1 cond_gcn 156474/ 88.2 cond_proto 38191/ 87.6
+2026-11-28 13:26:30  [t=082 ] n=191,032 lab=3,362 | pseudo n/prec: ensemble 174655/ 93.1 lp 166314/ 93.5 ls 168294/ 94.1 cond_gcn 158734/ 88.5 cond_proto 38186/ 88.8
+2026-11-28 13:28:43  [t=083 ] n=193,361 lab=3,403 | pseudo n/prec: ensemble 176908/ 93.2 lp 168463/ 93.5 ls 170518/ 94.1 cond_gcn 160616/ 88.6 cond_proto 38151/ 89.4
+2026-11-28 13:31:00  [t=084 ] n=195,691 lab=3,444 | pseudo n/prec: ensemble 179116/ 93.2 lp 170509/ 93.6 ls 172576/ 94.2 cond_gcn 161909/ 88.8 cond_proto 38784/ 89.6
+2026-11-28 13:38:22  [t=085 ] n=198,021 lab=3,485 | pseudo n/prec: ensemble 181250/ 93.2 lp 172622/ 93.6 ls 174676/ 94.2 cond_gcn 164101/ 88.9 cond_proto 38136/ 89.9 | G~ acc unlab(174,715)/shared(2,812): none  93.3/ 51.8 ensemble  92.4/ 48.0 lp  91.3/ 42.6 ls  92.6/ 48.2 cond_gcn  83.8/ 41.4 cond_proto  89.7/ 33.2 oracle  94.1/ 57.1
+2026-11-28 13:40:44  [t=086 ] n=200,350 lab=3,526 | pseudo n/prec: ensemble 183322/ 93.3 lp 174704/ 93.6 ls 176719/ 94.2 cond_gcn 166037/ 88.9 cond_proto 39339/ 90.2
+2026-11-28 13:43:09  [t=087 ] n=202,680 lab=3,567 | pseudo n/prec: ensemble 185415/ 93.3 lp 176803/ 93.6 ls 178781/ 94.2 cond_gcn 167804/ 88.8 cond_proto 38152/ 90.4
+2026-11-28 13:45:36  [t=088 ] n=205,010 lab=3,608 | pseudo n/prec: ensemble 187663/ 93.3 lp 178855/ 93.6 ls 180937/ 94.2 cond_gcn 170135/ 88.6 cond_proto 39279/ 90.6
+2026-11-28 13:48:07  [t=089 ] n=207,339 lab=3,649 | pseudo n/prec: ensemble 189816/ 93.3 lp 181010/ 93.6 ls 182974/ 94.2 cond_gcn 171200/ 88.4 cond_proto 41073/ 90.9
+2026-11-28 13:56:17  [t=090 ] n=209,669 lab=3,690 | pseudo n/prec: ensemble 191880/ 93.3 lp 182990/ 93.6 ls 185094/ 94.2 cond_gcn 173034/ 88.1 cond_proto 41635/ 91.0 | G~ acc unlab(184,986)/shared(3,064): none  93.3/ 50.4 ensemble  92.5/ 45.9 lp  91.5/ 41.7 ls  92.5/ 46.1 cond_gcn  82.8/ 40.8 cond_proto  90.1/ 34.7 oracle  94.1/ 56.5
+2026-11-28 13:58:53  [t=091 ] n=211,999 lab=3,731 | pseudo n/prec: ensemble 194009/ 93.3 lp 185026/ 93.6 ls 187282/ 94.2 cond_gcn 175126/ 88.0 cond_proto 42383/ 91.1
+2026-11-28 14:01:32  [t=092 ] n=214,328 lab=3,772 | pseudo n/prec: ensemble 196079/ 93.3 lp 186998/ 93.6 ls 185826/ 94.9 cond_gcn 177037/ 88.0 cond_proto 42739/ 91.3
+2026-11-28 14:04:14  [t=093 ] n=216,658 lab=3,813 | pseudo n/prec: ensemble 198314/ 93.3 lp 189049/ 93.6 ls 191352/ 94.2 cond_gcn 179478/ 87.9 cond_proto 43248/ 91.4
+2026-11-28 14:07:00  [t=094 ] n=218,988 lab=3,854 | pseudo n/prec: ensemble 200418/ 93.3 lp 191099/ 93.7 ls 193460/ 94.2 cond_gcn 185887/ 87.5 cond_proto 43294/ 91.4
+2026-11-28 14:16:05  [t=095 ] n=221,317 lab=3,895 | pseudo n/prec: ensemble 202575/ 93.4 lp 193158/ 93.7 ls 195614/ 94.2 cond_gcn 189363/ 87.2 cond_proto 45480/ 91.5 | G~ acc unlab(195,265)/shared(2,985): none  93.4/ 48.7 ensemble  92.7/ 44.2 lp  91.4/ 38.9 ls  92.6/ 43.5 cond_gcn  82.3/ 38.2 cond_proto  90.6/ 34.4 oracle  94.2/ 54.1
+2026-11-28 14:18:57  [t=096 ] n=223,647 lab=3,936 | pseudo n/prec: ensemble 204714/ 93.4 lp 195277/ 93.7 ls 197739/ 94.2 cond_gcn 191676/ 86.8 cond_proto 46269/ 91.6
+2026-11-28 14:21:53  [t=097 ] n=225,977 lab=3,977 | pseudo n/prec: ensemble 206725/ 93.5 lp 197217/ 93.7 ls 199779/ 94.3 cond_gcn 193649/ 86.5 cond_proto 47979/ 91.8
+2026-11-28 14:24:52  [t=098 ] n=228,306 lab=4,018 | pseudo n/prec: ensemble 208886/ 93.5 lp 199178/ 93.7 ls 198191/ 94.9 cond_gcn 195595/ 86.1 cond_proto 48801/ 91.9
+2026-11-28 14:27:53  [t=099 ] n=230,636 lab=4,059 | pseudo n/prec: ensemble 210998/ 93.5 lp 201286/ 93.7 ls 200269/ 94.9 cond_gcn 198265/ 85.8 cond_proto 48940/ 91.9
+2026-11-28 14:37:53  [t=100 ] n=232,965 lab=4,100 | pseudo n/prec: ensemble 213095/ 93.5 lp 203329/ 93.7 ls 202371/ 94.9 cond_gcn 195668/ 85.7 cond_proto 50578/ 92.1 | G~ acc unlab(205,567)/shared(3,379): none  93.5/ 49.5 ensemble  92.7/ 45.9 lp  91.7/ 42.0 ls  92.7/ 45.7 cond_gcn  81.0/ 38.4 cond_proto  90.8/ 35.9 oracle  94.3/ 55.5
+2026-11-28 14:37:53  [done] reddit_bl3_full_raw_scarce_k1_r0.05_per_period_sel-valid5_nofull_T100_s1
+===== 2026-11-28 14:37:54 exit code 0 =====

@@ -1,0 +1,30 @@
+2026-11-15 18:59:32  [run] tmall_bl1_fuse_scarce_k5_per_period_sel-valid_T20_s1  device=cpu  script 2026-11-15a  features fuse  warm-up 1..4  GECC default {'alpha': 0.3, 'beta': 0.9, 'gamma': 0.0} (stream_egc default)
+2026-11-15 18:59:32  [data] tmall: 577,314 nodes (495,934 context), 5 classes, 2,992,964 edges, features None, arrival snapshot, T=20, split per_period 48,830/8,148/24,402; valid from step 1, test from step 1
+2026-11-15 19:00:24  [t=001w] n=26,916 lab=25 G~=25/269 build 0.05s | unlab(3,894) acc G  27.4 G~evo  26.9 G~scr  26.9 frozG  27.4 frozG~  26.9 | fid G~evo  87.7 | time G 17.13s G~evo 3.69s (4.6x)
+2026-11-15 19:04:42  [t=002w] n=87,094 lab=50 G~=50/870 build 0.16s | unlab(12,595) acc G  24.8 G~evo  24.3 G~scr  24.3 frozG  25.4 frozG~  25.3 | fid G~evo  84.5 | time G 78.17s G~evo 6.61s (11.8x)
+2026-11-15 19:11:21  [t=003w] n=126,651 lab=75 G~=75/1266 build 0.26s | unlab(17,986) acc G  23.2 G~evo  24.8 G~scr  24.8 frozG  25.1 frozG~  25.6 | fid G~evo  77.3 | time G 121.25s G~evo 7.85s (15.4x)
+2026-11-15 19:23:10  [tune] tmall|per_period|s1|fuse|k5|T20|r0.01|tw4: best {'alpha': 0.9, 'beta': 0.0, 'gamma': 0.9} (valid acc 0.2737; default coefficients not in the grid) in 166.7s
+2026-11-15 19:23:10  [t=004w] n=161,784 lab=100 G~=100/1617 build 0.34s | unlab(22,625) acc G  24.8 G~evo  24.9 G~scr  24.9 frozG  25.4 frozG~  26.0 | fid G~evo  86.1 | time G 164.67s G~evo 9.03s (18.2x)
+2026-11-15 19:33:52  [t=005 ] n=194,878 lab=125 G~=125/1948 build 0.45s | unlab(27,375) acc G  25.3 G~evo  25.7 G~scr  25.7 frozG  25.7 frozG~  26.2 | fid G~evo  80.1 | time G 192.37s G~evo 10.46s (18.4x)
+2026-11-15 19:46:12  [t=006 ] n=218,832 lab=150 G~=150/2188 build 0.53s | unlab(30,606) acc G  26.4 G~evo  26.3 G~scr  26.3 frozG  25.9 frozG~  26.3 | fid G~evo  80.8 | time G 223.96s G~evo 11.08s (20.2x)
+2026-11-15 19:59:56  [t=007 ] n=239,749 lab=175 G~=175/2397 build 0.69s | unlab(33,405) acc G  26.2 G~evo  26.0 G~scr  26.0 frozG  26.1 frozG~  26.5 | fid G~evo  79.9 | time G 251.01s G~evo 12.24s (20.5x)
+2026-11-15 20:15:12  [t=008 ] n=257,278 lab=200 G~=200/2572 build 0.68s | unlab(35,626) acc G  26.1 G~evo  25.9 G~scr  25.9 frozG  25.9 frozG~  26.5 | fid G~evo  80.3 | time G 278.20s G~evo 12.56s (22.1x)
+2026-11-15 20:32:03  [t=009 ] n=275,118 lab=225 G~=225/2751 build 0.95s | unlab(37,753) acc G  26.0 G~evo  26.2 G~scr  26.2 frozG  26.1 frozG~  26.6 | fid G~evo  79.8 | time G 316.06s G~evo 16.07s (19.7x)
+2026-11-15 20:49:31  [t=010 ] n=289,803 lab=250 G~=250/2898 build 0.82s | unlab(39,688) acc G  26.9 G~evo  26.1 G~scr  26.1 frozG  26.3 frozG~  26.7 | fid G~evo  62.6 | time G 316.37s G~evo 14.02s (22.6x)
+2026-11-15 21:08:22  [t=011 ] n=307,486 lab=275 G~=275/3074 build 0.91s | unlab(41,873) acc G  26.7 G~evo  26.1 G~scr  26.1 frozG  26.4 frozG~  26.8 | fid G~evo  58.5 | time G 341.64s G~evo 15.65s (21.8x)
+2026-11-15 21:29:10  [t=012 ] n=324,831 lab=300 G~=300/3248 build 0.97s | unlab(43,965) acc G  26.9 G~evo  26.3 G~scr  26.3 frozG  26.2 frozG~  26.8 | fid G~evo  58.7 | time G 365.97s G~evo 16.68s (21.9x)
+2026-11-15 21:44:36  [run] tmall_bl1_fuse_scarce_k5_per_period_sel-valid_T20_s1  device=cpu  script 2026-11-15a  features fuse  warm-up 1..4  GECC default {'alpha': 0.3, 'beta': 0.9, 'gamma': 0.0} (stream_egc default)
+2026-11-15 21:44:36  [data] tmall: 577,314 nodes (495,934 context), 5 classes, 2,992,964 edges, features None, arrival snapshot, T=20, split per_period 48,830/8,148/24,402; valid from step 1, test from step 1
+2026-11-15 21:44:36  [resume] 12 steps done -> continuing at step 13
+2026-11-15 22:14:27  [t=013 ] n=343,212 lab=325 G~=325/3432 build 2.96s | unlab(46,214) acc G  27.0 G~evo  26.0 G~scr  26.0 frozG  26.4 frozG~  26.9 | fid G~evo  58.9 | time G 615.94s G~evo 63.76s (9.7x)
+2026-11-16 15:19:50  [run] tmall_bl1_fuse_scarce_k5_per_period_sel-valid_T20_s1  device=cuda:0  script 2026-11-15a  features fuse  warm-up 1..4  GECC default {'alpha': 0.3, 'beta': 0.9, 'gamma': 0.0} (stream_egc default)
+2026-11-16 15:19:50  [data] tmall: 577,314 nodes (495,934 context), 5 classes, 2,992,964 edges, features None, arrival snapshot, T=20, split per_period 48,830/8,148/24,402; valid from step 1, test from step 1
+2026-11-16 15:19:50  [resume] 13 steps done -> continuing at step 14
+2026-11-16 15:22:30  [t=014 ] n=362,883 lab=350 G~=350/3628 build 0.43s | unlab(48,713) acc G  27.3 G~evo  25.9 G~scr  25.9 frozG  26.7 frozG~  27.2 | fid G~evo  60.7 | time G 41.49s G~evo 4.39s (9.4x)
+2026-11-16 15:24:59  [t=015 ] n=380,638 lab=375 G~=375/3806 build 0.39s | unlab(50,743) acc G  26.3 G~evo  25.9 G~scr  25.9 frozG  27.1 frozG~  27.6 | fid G~evo  60.7 | time G 42.69s G~evo 2.91s (14.6x)
+2026-11-16 15:27:37  [t=016 ] n=395,489 lab=400 G~=400/3954 build 0.40s | unlab(52,528) acc G  25.8 G~evo  25.6 G~scr  25.6 frozG  27.0 frozG~  27.6 | fid G~evo  73.9 | time G 45.19s G~evo 3.05s (14.8x)
+2026-11-16 15:30:28  [t=017 ] n=417,279 lab=425 G~=425/4172 build 0.41s | unlab(55,193) acc G  26.0 G~evo  25.8 G~scr  25.8 frozG  27.3 frozG~  28.0 | fid G~evo  73.4 | time G 48.92s G~evo 3.32s (14.7x)
+2026-11-16 15:33:35  [t=018 ] n=441,265 lab=450 G~=450/4412 build 0.44s | unlab(57,909) acc G  26.3 G~evo  25.3 G~scr  25.3 frozG  27.5 frozG~  28.2 | fid G~evo  69.8 | time G 53.55s G~evo 3.61s (14.8x)
+2026-11-16 15:37:02  [t=019 ] n=470,522 lab=475 G~=475/4705 build 0.43s | unlab(61,173) acc G  26.1 G~evo  25.3 G~scr  25.3 frozG  27.7 frozG~  28.4 | fid G~evo  67.4 | time G 59.11s G~evo 3.98s (14.9x)
+2026-11-16 15:41:58  [t=020 ] n=577,314 lab=500 G~=500/5773 build 0.59s | unlab(72,732) acc G  26.9 G~evo  25.9 G~scr  25.9 frozG  28.6 frozG~  29.4 | fid G~evo  76.4 | time G 84.49s G~evo 5.84s (14.5x)
+2026-11-16 15:41:59  [done] tmall_bl1_fuse_scarce_k5_per_period_sel-valid_T20_s1

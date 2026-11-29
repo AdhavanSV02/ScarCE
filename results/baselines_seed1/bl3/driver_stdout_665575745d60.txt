@@ -1,0 +1,32 @@
+[data] loading reddit from /tmp/bl_data ...
+Downloading https://drive.usercontent.google.com/download?id=1sncK996BM5lpuDf75lDFqCiDZyErc1c2&confirm=t
+Downloading https://drive.usercontent.google.com/download?id=1ZsHaJ0ussP1W722krmEIp_8pwKAoi5b3&confirm=t
+Downloading https://drive.usercontent.google.com/download?id=1JF3Pjv9OboMNYs2aXRQGbJbc4t_nDd5u&confirm=t
+Downloading https://drive.usercontent.google.com/download?id=1nJIKd77lcAGU4j-kVNx_AIGEkveIKz3A&confirm=t
+Processing...
+Done!
+2026-11-16 11:09:02  [run] reddit_bl3_full_raw_scarce_k1_per_period_sel-valid5_T100_s1  device=cuda:0  script 2026-11-15a  methods ['none', 'ensemble', 'lp', 'ls', 'cond_gcn', 'cond_proto', 'self_training', 'oracle']  features raw  warm-up 1..20
+2026-11-16 11:09:02  [data] reddit: 232,965 nodes (0 context), 41 classes, 11,606,919 edges, features 602, arrival random, T=100, split per_period 139,779/23,298/69,888; valid from step 1, test from step 1
+2026-11-16 11:09:05  [resume] 79 steps done -> continuing at step 80
+2026-11-16 11:26:38  [t=080 ] n=186,372 lab=3,280 | pseudo n/prec: ensemble 165951/ 92.2 lp 162417/ 93.5 ls 160140/ 93.2 cond_gcn 49249/ 57.7 cond_proto 25813/ 93.4 self_training 123338/ 91.3 | G~ acc unlab(164,480)/shared(1,392): none  91.6/ 62.0 ensemble  90.9/ 65.2 lp  91.1/ 65.1 ls  91.0/ 64.8 cond_gcn  59.6/ 20.0 cond_proto  82.1/ 31.0 self_training  91.6/ 60.3 oracle  92.2/ 69.1
+2026-11-16 11:30:21  [t=081 ] n=188,702 lab=3,321 | pseudo n/prec: ensemble 167947/ 92.2 lp 164319/ 93.5 ls 162168/ 93.1 cond_gcn 53487/ 56.8 cond_proto 25505/ 94.7 self_training 125059/ 91.2
+2026-11-16 11:34:09  [t=082 ] n=191,032 lab=3,362 | pseudo n/prec: ensemble 169945/ 92.3 lp 166314/ 93.5 ls 164222/ 93.2 cond_gcn 49351/ 60.1 cond_proto 26980/ 94.6 self_training 126420/ 91.2
+2026-11-16 11:38:03  [t=083 ] n=193,361 lab=3,403 | pseudo n/prec: ensemble 172083/ 92.4 lp 168463/ 93.5 ls 166358/ 93.2 cond_gcn 53742/ 58.2 cond_proto 26645/ 94.9 self_training 127954/ 91.3
+2026-11-16 11:42:03  [t=084 ] n=195,691 lab=3,444 | pseudo n/prec: ensemble 174241/ 92.4 lp 170509/ 93.6 ls 168427/ 93.3 cond_gcn 53845/ 57.9 cond_proto 27135/ 94.9 self_training 129243/ 91.5
+2026-11-16 12:02:13  [t=085 ] n=198,021 lab=3,485 | pseudo n/prec: ensemble 176403/ 92.4 lp 172622/ 93.6 ls 170433/ 93.3 cond_gcn 53785/ 59.2 cond_proto 25704/ 95.1 self_training 130967/ 91.4 | G~ acc unlab(174,715)/shared(1,557): none  91.8/ 61.7 ensemble  91.2/ 65.3 lp  91.1/ 63.5 ls  91.3/ 64.8 cond_gcn  60.5/ 19.4 cond_proto  90.2/ 54.2 self_training  91.7/ 61.1 oracle  92.2/ 68.6
+2026-11-16 12:06:24  [t=086 ] n=200,350 lab=3,526 | pseudo n/prec: ensemble 178424/ 92.5 lp 174704/ 93.6 ls 172460/ 93.3 cond_gcn 51619/ 62.5 cond_proto 27397/ 95.1 self_training 132316/ 91.5
+2026-11-16 12:10:42  [t=087 ] n=202,680 lab=3,567 | pseudo n/prec: ensemble 180492/ 92.5 lp 176803/ 93.6 ls 174541/ 93.3 cond_gcn 53904/ 62.4 cond_proto 28108/ 95.2 self_training 133640/ 91.7
+2026-11-16 12:15:06  [t=088 ] n=205,010 lab=3,608 | pseudo n/prec: ensemble 182630/ 92.5 lp 178855/ 93.6 ls 176634/ 93.3 cond_gcn 51833/ 64.0 cond_proto 28794/ 95.2 self_training 135356/ 91.6
+2026-11-16 12:19:36  [t=089 ] n=207,339 lab=3,649 | pseudo n/prec: ensemble 184776/ 92.5 lp 181010/ 93.6 ls 178616/ 93.3 cond_gcn 50717/ 68.8 cond_proto 29214/ 95.3 self_training 136966/ 91.6
+2026-11-16 12:42:06  [t=090 ] n=209,669 lab=3,690 | pseudo n/prec: ensemble 186844/ 92.5 lp 182990/ 93.6 ls 180745/ 93.3 cond_gcn 51609/ 70.4 cond_proto 29321/ 95.3 self_training 138541/ 91.6 | G~ acc unlab(184,986)/shared(1,666): none  92.1/ 63.3 ensemble  91.4/ 67.8 lp  91.4/ 66.0 ls  91.3/ 66.4 cond_gcn  65.2/ 21.4 cond_proto  90.4/ 56.9 self_training  91.6/ 60.9 oracle  92.4/ 70.0
+2026-11-16 12:46:49  [t=091 ] n=211,999 lab=3,731 | pseudo n/prec: ensemble 188970/ 92.5 lp 185026/ 93.6 ls 182745/ 93.3 cond_gcn 61917/ 71.3 cond_proto 29455/ 95.4 self_training 139962/ 91.7
+2026-11-16 12:51:37  [t=092 ] n=214,328 lab=3,772 | pseudo n/prec: ensemble 194291/ 91.7 lp 186998/ 93.6 ls 184836/ 93.3 cond_gcn 65910/ 70.8 cond_proto 30208/ 95.5 self_training 141898/ 91.8
+2026-11-16 12:56:31  [t=093 ] n=216,658 lab=3,813 | pseudo n/prec: ensemble 196443/ 91.8 lp 189049/ 93.6 ls 186906/ 93.3 cond_gcn 67449/ 70.4 cond_proto 30901/ 95.5 self_training 143828/ 91.7
+2026-11-16 13:01:31  [t=094 ] n=218,988 lab=3,854 | pseudo n/prec: ensemble 198539/ 91.8 lp 191099/ 93.7 ls 189017/ 93.3 cond_gcn 68625/ 71.1 cond_proto 31384/ 95.5 self_training 145373/ 91.7
+2026-11-16 13:26:41  [t=095 ] n=221,317 lab=3,895 | pseudo n/prec: ensemble 200660/ 91.8 lp 193158/ 93.7 ls 191051/ 93.3 cond_gcn 70235/ 71.7 cond_proto 30683/ 95.6 self_training 147126/ 91.6 | G~ acc unlab(195,265)/shared(1,503): none  92.1/ 64.3 ensemble  91.6/ 68.1 lp  91.7/ 68.5 ls  91.5/ 67.2 cond_gcn  72.9/ 26.9 cond_proto  90.4/ 56.6 self_training  91.7/ 61.5 oracle  92.5/ 71.2
+2026-11-16 13:31:53  [t=096 ] n=223,647 lab=3,936 | pseudo n/prec: ensemble 202748/ 91.9 lp 195277/ 93.7 ls 193107/ 93.3 cond_gcn 69818/ 70.8 cond_proto 32796/ 95.4 self_training 148119/ 91.9
+2026-11-16 13:37:13  [t=097 ] n=225,977 lab=3,977 | pseudo n/prec: ensemble 204785/ 91.9 lp 197217/ 93.7 ls 195131/ 93.4 cond_gcn 133482/ 78.1 cond_proto 32699/ 96.1 self_training 149797/ 91.9
+2026-11-16 13:42:39  [t=098 ] n=228,306 lab=4,018 | pseudo n/prec: ensemble 206881/ 92.0 lp 199178/ 93.7 ls 197102/ 93.4 cond_gcn 159854/ 79.8 cond_proto 33201/ 95.5 self_training 150930/ 92.1
+2026-11-16 13:48:12  [t=099 ] n=230,636 lab=4,059 | pseudo n/prec: ensemble 208976/ 92.0 lp 201286/ 93.7 ls 199202/ 93.4 cond_gcn 175940/ 80.0 cond_proto 32887/ 95.9 self_training 153150/ 91.8
+2026-11-16 14:16:01  [t=100 ] n=232,965 lab=4,100 | pseudo n/prec: ensemble 211079/ 92.0 lp 203329/ 93.7 ls 196821/ 94.2 cond_gcn 173900/ 80.2 cond_proto 34030/ 95.4 self_training 154523/ 91.8 | G~ acc unlab(205,567)/shared(1,350): none  92.3/ 62.0 ensemble  91.8/ 64.8 lp  91.7/ 62.7 ls  91.8/ 64.5 cond_gcn  73.7/ 33.8 cond_proto  90.6/ 53.0 self_training  91.9/ 59.1 oracle  92.7/ 67.5
+2026-11-16 14:16:01  [done] reddit_bl3_full_raw_scarce_k1_per_period_sel-valid5_T100_s1

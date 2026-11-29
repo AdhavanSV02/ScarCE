@@ -1,0 +1,166 @@
+$ /Users/anaconda3/bin/python -u /Users/arunachalam/Desktop/egc/stream_egc.py --dataset pubmed --arrival strat_random --T 100 --k_labels 1 --eval_every 10 --condenser gecc --feat_mode both --label_mode all --pseudo off --seed 1 --knn_impl tiled --data_root /Users/arunachalam/egc_data --run_name pubmed_gecc_both_all_s1 --out_dir /Users/arunachalam/Desktop/egc/results/pubmed_gecc_both_all_s1
+
+CUDA not available -> CPU
+[run] pubmed_gecc_both_all_s1  setting=both_all  condenser=gecc  knn=tiled  -> /Users/arunachalam/Desktop/egc/results/pubmed_gecc_both_all_s1/stream_pubmed_gecc_both_all_s1.json
+
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.4.3 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+Traceback (most recent call last):  File "/Users/arunachalam/Desktop/egc/stream_egc.py", line 2388, in <module>
+    run(get_args())
+  File "/Users/arunachalam/Desktop/egc/stream_egc.py", line 2161, in run
+    raw = load_graph(a)
+  File "/Users/arunachalam/Desktop/egc/stream_egc.py", line 412, in load_graph
+    raw = _load_graph_base(args)
+  File "/Users/arunachalam/Desktop/egc/stream_egc.py", line 120, in _load_graph_base
+    from torch_geometric.datasets import Planetoid
+  File "/Users/anaconda3/lib/python3.11/site-packages/torch_geometric/__init__.py", line 22, in <module>
+    import torch_geometric.datasets
+  File "/Users/anaconda3/lib/python3.11/site-packages/torch_geometric/datasets/__init__.py", line 80, in <module>
+    from .web_qsp_dataset import WebQSPDataset, CWQDataset
+  File "/Users/anaconda3/lib/python3.11/site-packages/torch_geometric/datasets/web_qsp_dataset.py", line 11, in <module>
+    from torch_geometric.llm.large_graph_indexer import (
+  File "/Users/anaconda3/lib/python3.11/site-packages/torch_geometric/llm/__init__.py", line 2, in <module>
+    from .rag_loader import RAGQueryLoader
+  File "/Users/anaconda3/lib/python3.11/site-packages/torch_geometric/llm/rag_loader.py", line 5, in <module>
+    from torch_geometric.llm.utils.vectorrag import VectorRetriever
+  File "/Users/anaconda3/lib/python3.11/site-packages/torch_geometric/llm/utils/__init__.py", line 1, in <module>
+    from .backend_utils import *  # noqa
+  File "/Users/anaconda3/lib/python3.11/site-packages/torch_geometric/llm/utils/backend_utils.py", line 40, in <module>
+    from pandas import DataFrame
+  File "/Users/anaconda3/lib/python3.11/site-packages/pandas/__init__.py", line 22, in <module>
+    from pandas.compat import (
+  File "/Users/anaconda3/lib/python3.11/site-packages/pandas/compat/__init__.py", line 28, in <module>
+    from pandas.compat.pyarrow import (
+  File "/Users/anaconda3/lib/python3.11/site-packages/pandas/compat/pyarrow.py", line 12, in <module>
+    import pyarrow as pa
+  File "/Users/anaconda3/lib/python3.11/site-packages/pyarrow/__init__.py", line 65, in <module>
+    import pyarrow.lib as _lib
+AttributeError: _ARRAY_API not found
+
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.4.3 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+Traceback (most recent call last):  File "/Users/arunachalam/Desktop/egc/stream_egc.py", line 2388, in <module>
+    run(get_args())
+  File "/Users/arunachalam/Desktop/egc/stream_egc.py", line 2161, in run
+    raw = load_graph(a)
+  File "/Users/arunachalam/Desktop/egc/stream_egc.py", line 412, in load_graph
+    raw = _load_graph_base(args)
+  File "/Users/arunachalam/Desktop/egc/stream_egc.py", line 120, in _load_graph_base
+    from torch_geometric.datasets import Planetoid
+  File "/Users/anaconda3/lib/python3.11/site-packages/torch_geometric/__init__.py", line 22, in <module>
+    import torch_geometric.datasets
+  File "/Users/anaconda3/lib/python3.11/site-packages/torch_geometric/datasets/__init__.py", line 80, in <module>
+    from .web_qsp_dataset import WebQSPDataset, CWQDataset
+  File "/Users/anaconda3/lib/python3.11/site-packages/torch_geometric/datasets/web_qsp_dataset.py", line 11, in <module>
+    from torch_geometric.llm.large_graph_indexer import (
+  File "/Users/anaconda3/lib/python3.11/site-packages/torch_geometric/llm/__init__.py", line 2, in <module>
+    from .rag_loader import RAGQueryLoader
+  File "/Users/anaconda3/lib/python3.11/site-packages/torch_geometric/llm/rag_loader.py", line 5, in <module>
+    from torch_geometric.llm.utils.vectorrag import VectorRetriever
+  File "/Users/anaconda3/lib/python3.11/site-packages/torch_geometric/llm/utils/__init__.py", line 1, in <module>
+    from .backend_utils import *  # noqa
+  File "/Users/anaconda3/lib/python3.11/site-packages/torch_geometric/llm/utils/backend_utils.py", line 40, in <module>
+    from pandas import DataFrame
+  File "/Users/anaconda3/lib/python3.11/site-packages/pandas/__init__.py", line 46, in <module>
+    from pandas.core.api import (
+  File "/Users/anaconda3/lib/python3.11/site-packages/pandas/core/api.py", line 9, in <module>
+    from pandas.core.dtypes.dtypes import (
+  File "/Users/anaconda3/lib/python3.11/site-packages/pandas/core/dtypes/dtypes.py", line 28, in <module>
+    from pandas._libs import (
+  File "/Users/anaconda3/lib/python3.11/site-packages/pyarrow/__init__.py", line 65, in <module>
+    import pyarrow.lib as _lib
+AttributeError: _ARRAY_API not found
+
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.4.3 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+Traceback (most recent call last):  File "/Users/arunachalam/Desktop/egc/stream_egc.py", line 2388, in <module>
+    run(get_args())
+  File "/Users/arunachalam/Desktop/egc/stream_egc.py", line 2161, in run
+    raw = load_graph(a)
+  File "/Users/arunachalam/Desktop/egc/stream_egc.py", line 412, in load_graph
+    raw = _load_graph_base(args)
+  File "/Users/arunachalam/Desktop/egc/stream_egc.py", line 120, in _load_graph_base
+    from torch_geometric.datasets import Planetoid
+  File "/Users/anaconda3/lib/python3.11/site-packages/torch_geometric/__init__.py", line 22, in <module>
+    import torch_geometric.datasets
+  File "/Users/anaconda3/lib/python3.11/site-packages/torch_geometric/datasets/__init__.py", line 80, in <module>
+    from .web_qsp_dataset import WebQSPDataset, CWQDataset
+  File "/Users/anaconda3/lib/python3.11/site-packages/torch_geometric/datasets/web_qsp_dataset.py", line 11, in <module>
+    from torch_geometric.llm.large_graph_indexer import (
+  File "/Users/anaconda3/lib/python3.11/site-packages/torch_geometric/llm/__init__.py", line 2, in <module>
+    from .rag_loader import RAGQueryLoader
+  File "/Users/anaconda3/lib/python3.11/site-packages/torch_geometric/llm/rag_loader.py", line 5, in <module>
+    from torch_geometric.llm.utils.vectorrag import VectorRetriever
+  File "/Users/anaconda3/lib/python3.11/site-packages/torch_geometric/llm/utils/__init__.py", line 1, in <module>
+    from .backend_utils import *  # noqa
+  File "/Users/anaconda3/lib/python3.11/site-packages/torch_geometric/llm/utils/backend_utils.py", line 40, in <module>
+    from pandas import DataFrame
+  File "/Users/anaconda3/lib/python3.11/site-packages/pandas/__init__.py", line 46, in <module>
+    from pandas.core.api import (
+  File "/Users/anaconda3/lib/python3.11/site-packages/pandas/core/api.py", line 27, in <module>
+    from pandas.core.arrays import Categorical
+  File "/Users/anaconda3/lib/python3.11/site-packages/pandas/core/arrays/__init__.py", line 1, in <module>
+    from pandas.core.arrays.arrow import ArrowExtensionArray
+  File "/Users/anaconda3/lib/python3.11/site-packages/pandas/core/arrays/arrow/__init__.py", line 5, in <module>
+    from pandas.core.arrays.arrow.array import ArrowExtensionArray
+  File "/Users/anaconda3/lib/python3.11/site-packages/pandas/core/arrays/arrow/array.py", line 65, in <module>
+    from pandas.core import (
+  File "/Users/anaconda3/lib/python3.11/site-packages/pandas/core/ops/__init__.py", line 9, in <module>
+    from pandas.core.ops.array_ops import (
+  File "/Users/anaconda3/lib/python3.11/site-packages/pandas/core/ops/array_ops.py", line 55, in <module>
+    from pandas.core.computation import expressions
+  File "/Users/anaconda3/lib/python3.11/site-packages/pandas/core/computation/expressions.py", line 22, in <module>
+    from pandas.core.computation.check import NUMEXPR_INSTALLED
+  File "/Users/anaconda3/lib/python3.11/site-packages/pandas/core/computation/check.py", line 5, in <module>
+    ne = import_optional_dependency("numexpr", errors="warn")
+  File "/Users/anaconda3/lib/python3.11/site-packages/pandas/compat/_optional.py", line 158, in import_optional_dependency
+    module = importlib.import_module(name)
+  File "/Users/anaconda3/lib/python3.11/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/Users/anaconda3/lib/python3.11/site-packages/numexpr/__init__.py", line 24, in <module>
+    from numexpr.interpreter import MAX_THREADS, use_vml, __BLOCK_SIZE1__
+AttributeError: _ARRAY_API not found
+pubmed: N=19717 edges=44324 classes=3 T=100 k=1 label_mode=all pseudo=off pool=11830 val=1972 test=5915 dev=cpu
+stream:   0%|          | 0/100 [00:00<?, ?it/s]stream:   0%|          | 0/100 [00:00<?, ?it/s, acc=nan, lab=119, n=197, ps=0, syn=19]stream:   0%|          | 0/100 [00:00<?, ?it/s, acc=nan, lab=226, n=394, ps=0, syn=39]stream:   2%|▏         | 2/100 [00:00<00:05, 17.89it/s, acc=nan, lab=226, n=394, ps=0, syn=39]stream:   2%|▏         | 2/100 [00:00<00:05, 17.89it/s, acc=nan, lab=342, n=591, ps=0, syn=59]stream:   2%|▏         | 2/100 [00:00<00:05, 17.89it/s, acc=nan, lab=470, n=789, ps=0, syn=78]stream:   4%|▍         | 4/100 [00:00<00:06, 13.77it/s, acc=nan, lab=470, n=789, ps=0, syn=78]stream:   4%|▍         | 4/100 [00:00<00:06, 13.77it/s, acc=nan, lab=589, n=985, ps=0, syn=98]stream:   4%|▍         | 4/100 [00:00<00:06, 13.77it/s, acc=nan, lab=705, n=1182, ps=0, syn=118]stream:   6%|▌         | 6/100 [00:00<00:08, 10.75it/s, acc=nan, lab=705, n=1182, ps=0, syn=118]stream:   6%|▌         | 6/100 [00:00<00:08, 10.75it/s, acc=nan, lab=839, n=1380, ps=0, syn=138]stream:   6%|▌         | 6/100 [00:00<00:08, 10.75it/s, acc=nan, lab=951, n=1577, ps=0, syn=157]stream:   8%|▊         | 8/100 [00:00<00:11,  8.21it/s, acc=nan, lab=951, n=1577, ps=0, syn=157]stream:   8%|▊         | 8/100 [00:01<00:11,  8.21it/s, acc=nan, lab=1082, n=1774, ps=0, syn=177]stream:   9%|▉         | 9/100 [00:01<00:13,  6.95it/s, acc=nan, lab=1082, n=1774, ps=0, syn=177]stream:   9%|▉         | 9/100 [00:04<00:13,  6.95it/s, acc=0.793, lab=1198, n=1972, ps=0, syn=197]
+[t=10] n=1972 labels=1198 pseudo=0 syn=197/197 G~ GCN test acc=79.33+-0.00 macroF1=79.19 | full(labels) acc=77.06 f1_macro=76.70 | condense 0.2s vs full GCN 1.4s
+stream:  10%|█         | 10/100 [00:04<01:20,  1.12it/s, acc=0.793, lab=1198, n=1972, ps=0, syn=197]stream:  10%|█         | 10/100 [00:04<01:20,  1.12it/s, acc=nan, lab=1320, n=2169, ps=0, syn=216]  stream:  11%|█         | 11/100 [00:04<01:06,  1.35it/s, acc=nan, lab=1320, n=2169, ps=0, syn=216]stream:  11%|█         | 11/100 [00:04<01:06,  1.35it/s, acc=nan, lab=1445, n=2367, ps=0, syn=236]stream:  12%|█▏        | 12/100 [00:04<00:54,  1.61it/s, acc=nan, lab=1445, n=2367, ps=0, syn=236]stream:  12%|█▏        | 12/100 [00:05<00:54,  1.61it/s, acc=nan, lab=1556, n=2563, ps=0, syn=256]stream:  13%|█▎        | 13/100 [00:05<00:47,  1.83it/s, acc=nan, lab=1556, n=2563, ps=0, syn=256]stream:  13%|█▎        | 13/100 [00:05<00:47,  1.83it/s, acc=nan, lab=1679, n=2761, ps=0, syn=276]stream:  14%|█▍        | 14/100 [00:05<00:43,  1.99it/s, acc=nan, lab=1679, n=2761, ps=0, syn=276]stream:  14%|█▍        | 14/100 [00:06<00:43,  1.99it/s, acc=nan, lab=1809, n=2958, ps=0, syn=295]stream:  15%|█▌        | 15/100 [00:06<00:41,  2.06it/s, acc=nan, lab=1809, n=2958, ps=0, syn=295]stream:  15%|█▌        | 15/100 [00:06<00:41,  2.06it/s, acc=nan, lab=1935, n=3155, ps=0, syn=315]stream:  16%|█▌        | 16/100 [00:06<00:41,  2.04it/s, acc=nan, lab=1935, n=3155, ps=0, syn=315]stream:  16%|█▌        | 16/100 [00:07<00:41,  2.04it/s, acc=nan, lab=2049, n=3352, ps=0, syn=335]stream:  17%|█▋        | 17/100 [00:07<00:41,  1.99it/s, acc=nan, lab=2049, n=3352, ps=0, syn=335]stream:  17%|█▋        | 17/100 [00:07<00:41,  1.99it/s, acc=nan, lab=2155, n=3549, ps=0, syn=354]stream:  18%|█▊        | 18/100 [00:07<00:43,  1.89it/s, acc=nan, lab=2155, n=3549, ps=0, syn=354]stream:  18%|█▊        | 18/100 [00:08<00:43,  1.89it/s, acc=nan, lab=2282, n=3747, ps=0, syn=374]stream:  19%|█▉        | 19/100 [00:08<00:45,  1.80it/s, acc=nan, lab=2282, n=3747, ps=0, syn=374]stream:  19%|█▉        | 19/100 [00:15<00:45,  1.80it/s, acc=0.774, lab=2396, n=3944, ps=0, syn=394]
+[t=20] n=3944 labels=2396 pseudo=0 syn=394/394 G~ GCN test acc=77.40+-1.08 macroF1=77.07 | full(labels) acc=80.03 f1_macro=79.83 | condense 0.5s vs full GCN 3.1s
+stream:  20%|██        | 20/100 [00:15<03:14,  2.43s/it, acc=0.774, lab=2396, n=3944, ps=0, syn=394]stream:  20%|██        | 20/100 [00:15<03:14,  2.43s/it, acc=nan, lab=2516, n=4140, ps=0, syn=414]  stream:  21%|██        | 21/100 [00:15<02:31,  1.91s/it, acc=nan, lab=2516, n=4140, ps=0, syn=414]stream:  21%|██        | 21/100 [00:16<02:31,  1.91s/it, acc=nan, lab=2645, n=4338, ps=0, syn=433]stream:  22%|██▏       | 22/100 [00:16<02:02,  1.56s/it, acc=nan, lab=2645, n=4338, ps=0, syn=433]stream:  22%|██▏       | 22/100 [00:17<02:02,  1.56s/it, acc=nan, lab=2775, n=4535, ps=0, syn=453]stream:  23%|██▎       | 23/100 [00:17<01:44,  1.35s/it, acc=nan, lab=2775, n=4535, ps=0, syn=453]stream:  23%|██▎       | 23/100 [00:18<01:44,  1.35s/it, acc=nan, lab=2905, n=4733, ps=0, syn=473]stream:  24%|██▍       | 24/100 [00:18<01:32,  1.21s/it, acc=nan, lab=2905, n=4733, ps=0, syn=473]stream:  24%|██▍       | 24/100 [00:19<01:32,  1.21s/it, acc=nan, lab=3023, n=4929, ps=0, syn=492]stream:  25%|██▌       | 25/100 [00:19<01:24,  1.12s/it, acc=nan, lab=3023, n=4929, ps=0, syn=492]stream:  25%|██▌       | 25/100 [00:20<01:24,  1.12s/it, acc=nan, lab=3128, n=5126, ps=0, syn=512]stream:  26%|██▌       | 26/100 [00:20<01:19,  1.08s/it, acc=nan, lab=3128, n=5126, ps=0, syn=512]stream:  26%|██▌       | 26/100 [00:21<01:19,  1.08s/it, acc=nan, lab=3243, n=5324, ps=0, syn=532]stream:  27%|██▋       | 27/100 [00:21<01:17,  1.07s/it, acc=nan, lab=3243, n=5324, ps=0, syn=532]stream:  27%|██▋       | 27/100 [00:22<01:17,  1.07s/it, acc=nan, lab=3363, n=5521, ps=0, syn=552]stream:  28%|██▊       | 28/100 [00:22<01:17,  1.08s/it, acc=nan, lab=3363, n=5521, ps=0, syn=552]stream:  28%|██▊       | 28/100 [00:23<01:17,  1.08s/it, acc=nan, lab=3481, n=5717, ps=0, syn=571]stream:  29%|██▉       | 29/100 [00:23<01:18,  1.11s/it, acc=nan, lab=3481, n=5717, ps=0, syn=571]stream:  29%|██▉       | 29/100 [00:33<01:18,  1.11s/it, acc=0.794, lab=3593, n=5915, ps=0, syn=591]
+[t=30] n=5915 labels=3593 pseudo=0 syn=591/591 G~ GCN test acc=79.42+-0.07 macroF1=79.27 | full(labels) acc=80.15 f1_macro=79.89 | condense 1.1s vs full GCN 4.5s
+stream:  30%|███       | 30/100 [00:33<04:22,  3.74s/it, acc=0.794, lab=3593, n=5915, ps=0, syn=591]stream:  30%|███       | 30/100 [00:34<04:22,  3.74s/it, acc=nan, lab=3691, n=6112, ps=0, syn=611]  stream:  31%|███       | 31/100 [00:34<03:28,  3.03s/it, acc=nan, lab=3691, n=6112, ps=0, syn=611]stream:  31%|███       | 31/100 [00:36<03:28,  3.03s/it, acc=nan, lab=3812, n=6310, ps=0, syn=631]stream:  32%|███▏      | 32/100 [00:36<02:51,  2.53s/it, acc=nan, lab=3812, n=6310, ps=0, syn=631]stream:  32%|███▏      | 32/100 [00:37<02:51,  2.53s/it, acc=nan, lab=3937, n=6506, ps=0, syn=650]stream:  33%|███▎      | 33/100 [00:37<02:28,  2.22s/it, acc=nan, lab=3937, n=6506, ps=0, syn=650]stream:  33%|███▎      | 33/100 [00:39<02:28,  2.22s/it, acc=nan, lab=4059, n=6703, ps=0, syn=670]stream:  34%|███▍      | 34/100 [00:39<02:14,  2.03s/it, acc=nan, lab=4059, n=6703, ps=0, syn=670]stream:  34%|███▍      | 34/100 [00:41<02:14,  2.03s/it, acc=nan, lab=4174, n=6901, ps=0, syn=690]stream:  35%|███▌      | 35/100 [00:41<02:05,  1.93s/it, acc=nan, lab=4174, n=6901, ps=0, syn=690]stream:  35%|███▌      | 35/100 [00:42<02:05,  1.93s/it, acc=nan, lab=4295, n=7098, ps=0, syn=709]stream:  36%|███▌      | 36/100 [00:42<02:01,  1.90s/it, acc=nan, lab=4295, n=7098, ps=0, syn=709]stream:  36%|███▌      | 36/100 [00:44<02:01,  1.90s/it, acc=nan, lab=4405, n=7295, ps=0, syn=729]stream:  37%|███▋      | 37/100 [00:44<01:59,  1.90s/it, acc=nan, lab=4405, n=7295, ps=0, syn=729]stream:  37%|███▋      | 37/100 [00:46<01:59,  1.90s/it, acc=nan, lab=4513, n=7492, ps=0, syn=749]stream:  38%|███▊      | 38/100 [00:46<02:00,  1.94s/it, acc=nan, lab=4513, n=7492, ps=0, syn=749]stream:  38%|███▊      | 38/100 [00:48<02:00,  1.94s/it, acc=nan, lab=4637, n=7689, ps=0, syn=768]stream:  39%|███▉      | 39/100 [00:48<02:00,  1.98s/it, acc=nan, lab=4637, n=7689, ps=0, syn=768]stream:  39%|███▉      | 39/100 [01:02<02:00,  1.98s/it, acc=0.786, lab=4757, n=7887, ps=0, syn=788]
+[t=40] n=7887 labels=4757 pseudo=0 syn=788/788 G~ GCN test acc=78.63+-0.25 macroF1=78.52 | full(labels) acc=81.87 f1_macro=81.76 | condense 2.0s vs full GCN 5.9s
+stream:  40%|████      | 40/100 [01:02<05:20,  5.34s/it, acc=0.786, lab=4757, n=7887, ps=0, syn=788]stream:  40%|████      | 40/100 [01:04<05:20,  5.34s/it, acc=nan, lab=4876, n=8083, ps=0, syn=808]  stream:  41%|████      | 41/100 [01:04<04:21,  4.43s/it, acc=nan, lab=4876, n=8083, ps=0, syn=808]stream:  41%|████      | 41/100 [01:06<04:21,  4.43s/it, acc=nan, lab=4989, n=8281, ps=0, syn=828]stream:  42%|████▏     | 42/100 [01:06<03:42,  3.83s/it, acc=nan, lab=4989, n=8281, ps=0, syn=828]stream:  42%|████▏     | 42/100 [01:09<03:42,  3.83s/it, acc=nan, lab=5105, n=8479, ps=0, syn=847]stream:  43%|████▎     | 43/100 [01:09<03:15,  3.44s/it, acc=nan, lab=5105, n=8479, ps=0, syn=847]stream:  43%|████▎     | 43/100 [01:11<03:15,  3.44s/it, acc=nan, lab=5215, n=8676, ps=0, syn=867]stream:  44%|████▍     | 44/100 [01:11<02:59,  3.21s/it, acc=nan, lab=5215, n=8676, ps=0, syn=867]stream:  44%|████▍     | 44/100 [01:14<02:59,  3.21s/it, acc=nan, lab=5326, n=8873, ps=0, syn=887]stream:  45%|████▌     | 45/100 [01:14<02:49,  3.08s/it, acc=nan, lab=5326, n=8873, ps=0, syn=887]stream:  45%|████▌     | 45/100 [01:17<02:49,  3.08s/it, acc=nan, lab=5444, n=9070, ps=0, syn=907]stream:  46%|████▌     | 46/100 [01:17<02:41,  2.99s/it, acc=nan, lab=5444, n=9070, ps=0, syn=907]stream:  46%|████▌     | 46/100 [01:20<02:41,  2.99s/it, acc=nan, lab=5562, n=9267, ps=0, syn=926]stream:  47%|████▋     | 47/100 [01:20<02:38,  2.98s/it, acc=nan, lab=5562, n=9267, ps=0, syn=926]stream:  47%|████▋     | 47/100 [01:23<02:38,  2.98s/it, acc=nan, lab=5681, n=9465, ps=0, syn=946]stream:  48%|████▊     | 48/100 [01:23<02:37,  3.03s/it, acc=nan, lab=5681, n=9465, ps=0, syn=946]stream:  48%|████▊     | 48/100 [01:26<02:37,  3.03s/it, acc=nan, lab=5789, n=9661, ps=0, syn=966]stream:  49%|████▉     | 49/100 [01:26<02:37,  3.09s/it, acc=nan, lab=5789, n=9661, ps=0, syn=966]stream:  49%|████▉     | 49/100 [01:44<02:37,  3.09s/it, acc=0.806, lab=5919, n=9859, ps=0, syn=985]
+[t=50] n=9859 labels=5919 pseudo=0 syn=985/985 G~ GCN test acc=80.62+-0.08 macroF1=80.27 | full(labels) acc=81.64 f1_macro=81.20 | condense 3.1s vs full GCN 7.9s
+stream:  50%|█████     | 50/100 [01:44<06:17,  7.55s/it, acc=0.806, lab=5919, n=9859, ps=0, syn=985]stream:  50%|█████     | 50/100 [01:48<06:17,  7.55s/it, acc=nan, lab=6039, n=10056, ps=0, syn=1005]stream:  51%|█████     | 51/100 [01:48<05:11,  6.35s/it, acc=nan, lab=6039, n=10056, ps=0, syn=1005]stream:  51%|█████     | 51/100 [01:52<05:11,  6.35s/it, acc=nan, lab=6160, n=10253, ps=0, syn=1025]stream:  52%|█████▏    | 52/100 [01:52<04:26,  5.55s/it, acc=nan, lab=6160, n=10253, ps=0, syn=1025]stream:  52%|█████▏    | 52/100 [01:55<04:26,  5.55s/it, acc=nan, lab=6273, n=10450, ps=0, syn=1045]stream:  53%|█████▎    | 53/100 [01:55<03:56,  5.03s/it, acc=nan, lab=6273, n=10450, ps=0, syn=1045]stream:  53%|█████▎    | 53/100 [01:59<03:56,  5.03s/it, acc=nan, lab=6392, n=10647, ps=0, syn=1064]stream:  54%|█████▍    | 54/100 [01:59<03:34,  4.67s/it, acc=nan, lab=6392, n=10647, ps=0, syn=1064]stream:  54%|█████▍    | 54/100 [02:03<03:34,  4.67s/it, acc=nan, lab=6520, n=10845, ps=0, syn=1084]stream:  55%|█████▌    | 55/100 [02:03<03:22,  4.49s/it, acc=nan, lab=6520, n=10845, ps=0, syn=1084]stream:  55%|█████▌    | 55/100 [02:08<03:22,  4.49s/it, acc=nan, lab=6642, n=11042, ps=0, syn=1104]stream:  56%|█████▌    | 56/100 [02:08<03:14,  4.43s/it, acc=nan, lab=6642, n=11042, ps=0, syn=1104]stream:  56%|█████▌    | 56/100 [02:12<03:14,  4.43s/it, acc=nan, lab=6763, n=11238, ps=0, syn=1123]stream:  57%|█████▋    | 57/100 [02:12<03:09,  4.42s/it, acc=nan, lab=6763, n=11238, ps=0, syn=1123]stream:  57%|█████▋    | 57/100 [02:16<03:09,  4.42s/it, acc=nan, lab=6882, n=11436, ps=0, syn=1143]stream:  58%|█████▊    | 58/100 [02:16<03:06,  4.45s/it, acc=nan, lab=6882, n=11436, ps=0, syn=1143]stream:  58%|█████▊    | 58/100 [02:21<03:06,  4.45s/it, acc=nan, lab=6987, n=11633, ps=0, syn=1163]stream:  59%|█████▉    | 59/100 [02:21<03:04,  4.51s/it, acc=nan, lab=6987, n=11633, ps=0, syn=1163]stream:  59%|█████▉    | 59/100 [02:44<03:04,  4.51s/it, acc=0.81, lab=7103, n=11831, ps=0, syn=1183]
+[t=60] n=11831 labels=7103 pseudo=0 syn=1183/1183 G~ GCN test acc=80.96+-0.12 macroF1=80.58 | full(labels) acc=82.61 f1_macro=82.32 | condense 4.5s vs full GCN 9.7s
+stream:  60%|██████    | 60/100 [02:44<06:40, 10.01s/it, acc=0.81, lab=7103, n=11831, ps=0, syn=1183]stream:  60%|██████    | 60/100 [02:49<06:40, 10.01s/it, acc=nan, lab=7221, n=12027, ps=0, syn=1202] stream:  61%|██████    | 61/100 [02:49<05:31,  8.49s/it, acc=nan, lab=7221, n=12027, ps=0, syn=1202]stream:  61%|██████    | 61/100 [02:54<05:31,  8.49s/it, acc=nan, lab=7345, n=12224, ps=0, syn=1222]stream:  62%|██████▏   | 62/100 [02:54<04:45,  7.51s/it, acc=nan, lab=7345, n=12224, ps=0, syn=1222]stream:  62%|██████▏   | 62/100 [02:59<04:45,  7.51s/it, acc=nan, lab=7465, n=12422, ps=0, syn=1242]stream:  63%|██████▎   | 63/100 [02:59<04:13,  6.85s/it, acc=nan, lab=7465, n=12422, ps=0, syn=1242]stream:  63%|██████▎   | 63/100 [03:05<04:13,  6.85s/it, acc=nan, lab=7572, n=12619, ps=0, syn=1261]stream:  64%|██████▍   | 64/100 [03:05<03:52,  6.45s/it, acc=nan, lab=7572, n=12619, ps=0, syn=1261]stream:  64%|██████▍   | 64/100 [03:11<03:52,  6.45s/it, acc=nan, lab=7694, n=12815, ps=0, syn=1281]stream:  65%|██████▌   | 65/100 [03:11<03:37,  6.22s/it, acc=nan, lab=7694, n=12815, ps=0, syn=1281]stream:  65%|██████▌   | 65/100 [03:17<03:37,  6.22s/it, acc=nan, lab=7819, n=13013, ps=0, syn=1301]stream:  66%|██████▌   | 66/100 [03:17<03:28,  6.14s/it, acc=nan, lab=7819, n=13013, ps=0, syn=1301]stream:  66%|██████▌   | 66/100 [03:23<03:28,  6.14s/it, acc=nan, lab=7942, n=13210, ps=0, syn=1321]stream:  67%|██████▋   | 67/100 [03:23<03:21,  6.11s/it, acc=nan, lab=7942, n=13210, ps=0, syn=1321]stream:  67%|██████▋   | 67/100 [03:29<03:21,  6.11s/it, acc=nan, lab=8058, n=13408, ps=0, syn=1340]stream:  68%|██████▊   | 68/100 [03:29<03:17,  6.18s/it, acc=nan, lab=8058, n=13408, ps=0, syn=1340]stream:  68%|██████▊   | 68/100 [03:35<03:17,  6.18s/it, acc=nan, lab=8178, n=13604, ps=0, syn=1360]stream:  69%|██████▉   | 69/100 [03:35<03:13,  6.23s/it, acc=nan, lab=8178, n=13604, ps=0, syn=1360]stream:  69%|██████▉   | 69/100 [04:04<03:13,  6.23s/it, acc=0.817, lab=8298, n=13801, ps=0, syn=1380]
+[t=70] n=13801 labels=8298 pseudo=0 syn=1380/1380 G~ GCN test acc=81.70+-0.20 macroF1=81.11 | full(labels) acc=83.89 f1_macro=83.43 | condense 6.0s vs full GCN 11.4s
+stream:  70%|███████   | 70/100 [04:04<06:25, 12.83s/it, acc=0.817, lab=8298, n=13801, ps=0, syn=1380]stream:  70%|███████   | 70/100 [04:10<06:25, 12.83s/it, acc=nan, lab=8410, n=13999, ps=0, syn=1399]  stream:  71%|███████   | 71/100 [04:10<05:17, 10.94s/it, acc=nan, lab=8410, n=13999, ps=0, syn=1399]stream:  71%|███████   | 71/100 [04:17<05:17, 10.94s/it, acc=nan, lab=8523, n=14196, ps=0, syn=1419]stream:  72%|███████▏  | 72/100 [04:17<04:30,  9.68s/it, acc=nan, lab=8523, n=14196, ps=0, syn=1419]stream:  72%|███████▏  | 72/100 [04:24<04:30,  9.68s/it, acc=nan, lab=8632, n=14393, ps=0, syn=1439]stream:  73%|███████▎  | 73/100 [04:24<03:57,  8.81s/it, acc=nan, lab=8632, n=14393, ps=0, syn=1439]stream:  73%|███████▎  | 73/100 [04:31<03:57,  8.81s/it, acc=nan, lab=8765, n=14590, ps=0, syn=1459]stream:  74%|███████▍  | 74/100 [04:31<03:34,  8.26s/it, acc=nan, lab=8765, n=14590, ps=0, syn=1459]stream:  74%|███████▍  | 74/100 [04:38<03:34,  8.26s/it, acc=nan, lab=8879, n=14787, ps=0, syn=1478]stream:  75%|███████▌  | 75/100 [04:38<03:18,  7.94s/it, acc=nan, lab=8879, n=14787, ps=0, syn=1478]stream:  75%|███████▌  | 75/100 [04:45<03:18,  7.94s/it, acc=nan, lab=8983, n=14986, ps=0, syn=1498]stream:  76%|███████▌  | 76/100 [04:45<03:06,  7.77s/it, acc=nan, lab=8983, n=14986, ps=0, syn=1498]stream:  76%|███████▌  | 76/100 [04:53<03:06,  7.77s/it, acc=nan, lab=9096, n=15182, ps=0, syn=1518]stream:  77%|███████▋  | 77/100 [04:53<02:57,  7.72s/it, acc=nan, lab=9096, n=15182, ps=0, syn=1518]stream:  77%|███████▋  | 77/100 [05:01<02:57,  7.72s/it, acc=nan, lab=9215, n=15380, ps=0, syn=1538]stream:  78%|███████▊  | 78/100 [05:01<02:50,  7.75s/it, acc=nan, lab=9215, n=15380, ps=0, syn=1538]stream:  78%|███████▊  | 78/100 [05:09<02:50,  7.75s/it, acc=nan, lab=9342, n=15577, ps=0, syn=1557]stream:  79%|███████▉  | 79/100 [05:09<02:44,  7.82s/it, acc=nan, lab=9342, n=15577, ps=0, syn=1557]stream:  79%|███████▉  | 79/100 [05:42<02:44,  7.82s/it, acc=0.825, lab=9457, n=15774, ps=0, syn=1577]
+[t=80] n=15774 labels=9457 pseudo=0 syn=1577/1577 G~ GCN test acc=82.49+-0.08 macroF1=81.62 | full(labels) acc=85.40 f1_macro=84.76 | condense 7.8s vs full GCN 13.3s
+stream:  80%|████████  | 80/100 [05:42<05:12, 15.64s/it, acc=0.825, lab=9457, n=15774, ps=0, syn=1577]stream:  80%|████████  | 80/100 [05:51<05:12, 15.64s/it, acc=nan, lab=9577, n=15971, ps=0, syn=1597]  stream:  81%|████████  | 81/100 [05:51<04:14, 13.41s/it, acc=nan, lab=9577, n=15971, ps=0, syn=1597]stream:  81%|████████  | 81/100 [05:59<04:14, 13.41s/it, acc=nan, lab=9694, n=16168, ps=0, syn=1616]stream:  82%|████████▏ | 82/100 [05:59<03:34, 11.91s/it, acc=nan, lab=9694, n=16168, ps=0, syn=1616]stream:  82%|████████▏ | 82/100 [06:08<03:34, 11.91s/it, acc=nan, lab=9822, n=16366, ps=0, syn=1636]stream:  83%|████████▎ | 83/100 [06:08<03:06, 11.00s/it, acc=nan, lab=9822, n=16366, ps=0, syn=1636]stream:  83%|████████▎ | 83/100 [06:17<03:06, 11.00s/it, acc=nan, lab=9941, n=16563, ps=0, syn=1656]stream:  84%|████████▍ | 84/100 [06:17<02:46, 10.43s/it, acc=nan, lab=9941, n=16563, ps=0, syn=1656]stream:  84%|████████▍ | 84/100 [06:26<02:46, 10.43s/it, acc=nan, lab=10054, n=16759, ps=0, syn=1675]stream:  85%|████████▌ | 85/100 [06:26<02:30, 10.03s/it, acc=nan, lab=10054, n=16759, ps=0, syn=1675]stream:  85%|████████▌ | 85/100 [06:36<02:30, 10.03s/it, acc=nan, lab=10176, n=16957, ps=0, syn=1695]stream:  86%|████████▌ | 86/100 [06:36<02:18,  9.87s/it, acc=nan, lab=10176, n=16957, ps=0, syn=1695]stream:  86%|████████▌ | 86/100 [06:45<02:18,  9.87s/it, acc=nan, lab=10295, n=17154, ps=0, syn=1715]stream:  87%|████████▋ | 87/100 [06:45<02:08,  9.85s/it, acc=nan, lab=10295, n=17154, ps=0, syn=1715]stream:  87%|████████▋ | 87/100 [06:56<02:08,  9.85s/it, acc=nan, lab=10415, n=17351, ps=0, syn=1735]stream:  88%|████████▊ | 88/100 [06:56<02:00, 10.01s/it, acc=nan, lab=10415, n=17351, ps=0, syn=1735]stream:  88%|████████▊ | 88/100 [07:06<02:00, 10.01s/it, acc=nan, lab=10529, n=17548, ps=0, syn=1754]stream:  89%|████████▉ | 89/100 [07:06<01:51, 10.09s/it, acc=nan, lab=10529, n=17548, ps=0, syn=1754]stream:  89%|████████▉ | 89/100 [07:44<01:51, 10.09s/it, acc=0.831, lab=10644, n=17745, ps=0, syn=1774]
+[t=90] n=17745 labels=10644 pseudo=0 syn=1774/1774 G~ GCN test acc=83.09+-0.06 macroF1=82.25 | full(labels) acc=86.09 f1_macro=85.55 | condense 10.5s vs full GCN 14.1s
+stream:  90%|█████████ | 90/100 [07:44<03:04, 18.40s/it, acc=0.831, lab=10644, n=17745, ps=0, syn=1774]stream:  90%|█████████ | 90/100 [07:55<03:04, 18.40s/it, acc=nan, lab=10767, n=17943, ps=0, syn=1794]  stream:  91%|█████████ | 91/100 [07:55<02:25, 16.20s/it, acc=nan, lab=10767, n=17943, ps=0, syn=1794]stream:  91%|█████████ | 91/100 [08:07<02:25, 16.20s/it, acc=nan, lab=10884, n=18140, ps=0, syn=1814]stream:  92%|█████████▏| 92/100 [08:07<01:58, 14.81s/it, acc=nan, lab=10884, n=18140, ps=0, syn=1814]stream:  92%|█████████▏| 92/100 [08:18<01:58, 14.81s/it, acc=nan, lab=11002, n=18336, ps=0, syn=1833]stream:  93%|█████████▎| 93/100 [08:18<01:36, 13.80s/it, acc=nan, lab=11002, n=18336, ps=0, syn=1833]stream:  93%|█████████▎| 93/100 [08:30<01:36, 13.80s/it, acc=nan, lab=11118, n=18534, ps=0, syn=1853]stream:  94%|█████████▍| 94/100 [08:30<01:18, 13.13s/it, acc=nan, lab=11118, n=18534, ps=0, syn=1853]stream:  94%|█████████▍| 94/100 [08:41<01:18, 13.13s/it, acc=nan, lab=11241, n=18731, ps=0, syn=1873]stream:  95%|█████████▌| 95/100 [08:41<01:03, 12.74s/it, acc=nan, lab=11241, n=18731, ps=0, syn=1873]stream:  95%|█████████▌| 95/100 [08:54<01:03, 12.74s/it, acc=nan, lab=11364, n=18929, ps=0, syn=1892]stream:  96%|█████████▌| 96/100 [08:54<00:50, 12.68s/it, acc=nan, lab=11364, n=18929, ps=0, syn=1892]stream:  96%|█████████▌| 96/100 [09:07<00:50, 12.68s/it, acc=nan, lab=11479, n=19125, ps=0, syn=1912]stream:  97%|█████████▋| 97/100 [09:07<00:37, 12.66s/it, acc=nan, lab=11479, n=19125, ps=0, syn=1912]stream:  97%|█████████▋| 97/100 [09:19<00:37, 12.66s/it, acc=nan, lab=11595, n=19322, ps=0, syn=1932]stream:  98%|█████████▊| 98/100 [09:19<00:25, 12.68s/it, acc=nan, lab=11595, n=19322, ps=0, syn=1932]stream:  98%|█████████▊| 98/100 [09:32<00:25, 12.68s/it, acc=nan, lab=11712, n=19520, ps=0, syn=1952]stream:  99%|█████████▉| 99/100 [09:32<00:12, 12.76s/it, acc=nan, lab=11712, n=19520, ps=0, syn=1952]stream:  99%|█████████▉| 99/100 [10:16<00:12, 12.76s/it, acc=0.835, lab=11830, n=19717, ps=0, syn=1971]
+[t=100] n=19717 labels=11830 pseudo=0 syn=1971/1971 G~ GCN test acc=83.47+-0.05 macroF1=82.56 | full(labels) acc=86.15 f1_macro=85.72 | condense 12.9s vs full GCN 16.2s
+stream: 100%|██████████| 100/100 [10:16<00:00, 22.08s/it, acc=0.835, lab=11830, n=19717, ps=0, syn=1971]stream: 100%|██████████| 100/100 [10:16<00:00,  6.17s/it, acc=0.835, lab=11830, n=19717, ps=0, syn=1971]
+[done] pubmed_gecc_both_all_s1: 10.3 min -> /Users/arunachalam/Desktop/egc/results/pubmed_gecc_both_all_s1/stream_pubmed_gecc_both_all_s1.json

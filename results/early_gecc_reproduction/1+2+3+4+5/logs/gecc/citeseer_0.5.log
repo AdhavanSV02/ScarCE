@@ -1,0 +1,22 @@
+2026-10-01 19:36:23,698 - gecc_citeseer_1+2+3+4+5 - INFO - ==== dataset=citeseer, method=gecc, si=1+2+3+4+5 ====
+alpha=0.4, beta=0.9, gamma=-0.3, ewd=0.001, fuzziness=1.3, rep=50, depth=2, balance_alpha=1.0, reduction_rate=0.5, evolve=False, device=cpu
+2026-10-01 19:36:25,058 - gecc_citeseer_1+2+3+4+5 - INFO - === Finished trans PreAggregation in 0.99 sec ===
+2026-10-01 19:36:25,061 - gecc_citeseer_1+2+3+4+5 - INFO - === Finished ind PreAggregation in 1.00 sec ===
+2026-10-01 19:36:46,361 - gecc_citeseer_1+2+3+4+5 - INFO - Saved ./checkpoints/1+2+3+4+5/reduced_graph/gecc/adj_citeseer_0.5_1.pt
+2026-10-01 19:36:46,361 - gecc_citeseer_1+2+3+4+5 - INFO - === Finished ECA Reduction in 19.51 sec ===
+2026-10-02 10:00:27,730 - gecc_citeseer_1+2+3+4+5 - INFO - ==== dataset=citeseer, method=gecc, si=1+2+3+4+5 ====
+alpha=0.5, beta=0.9, gamma=-0.3, ewd=0.001, fuzziness=1.3, rep=50, depth=2, balance_alpha=1.0, reduction_rate=0.5, evolve=False, device=cpu
+2026-10-02 10:00:29,069 - gecc_citeseer_1+2+3+4+5 - INFO - === Finished trans PreAggregation in 1.15 sec ===
+2026-10-02 10:00:29,072 - gecc_citeseer_1+2+3+4+5 - INFO - === Finished ind PreAggregation in 1.15 sec ===
+2026-10-02 10:00:47,061 - gecc_citeseer_1+2+3+4+5 - INFO - Saved ./checkpoints/1+2+3+4+5/reduced_graph/gecc/adj_citeseer_0.5_1.pt
+2026-10-02 10:00:47,061 - gecc_citeseer_1+2+3+4+5 - INFO - === Finished ECA Reduction in 19.14 sec ===
+2026-10-02 10:03:45,323 - gecc_citeseer_1+2+3+4+5 - INFO - Val Mean Accuracy: 74.54 +/- 0.20
+Test Mean Accuracy: 73.10 +/- 0.30
+2026-10-02 10:16:23,937 - gecc_citeseer_1+2+3+4+5 - INFO - ==== dataset=citeseer, method=gecc, si=1+2+3+4+5 ====
+alpha=0.5, beta=0.9, gamma=-0.3, ewd=0.001, fuzziness=1.3, rep=50, depth=2, balance_alpha=1.0, reduction_rate=0.5, evolve=True, device=cpu
+2026-10-02 10:16:24,332 - gecc_citeseer_1+2+3+4+5 - INFO - === Finished trans PreAggregation in 0.21 sec ===
+2026-10-02 10:16:24,333 - gecc_citeseer_1+2+3+4+5 - INFO - === Finished ind PreAggregation in 0.22 sec ===
+2026-10-02 10:16:42,679 - gecc_citeseer_1+2+3+4+5 - INFO - Saved ./checkpoints/1+2+3+4+5/reduced_graph/gecc/adj_citeseer_0.5_1.pt
+2026-10-02 10:16:42,679 - gecc_citeseer_1+2+3+4+5 - INFO - === Finished ECA Reduction in 18.56 sec ===
+2026-10-02 10:19:28,802 - gecc_citeseer_1+2+3+4+5 - INFO - Val Mean Accuracy: 74.54 +/- 0.20
+Test Mean Accuracy: 73.10 +/- 0.30

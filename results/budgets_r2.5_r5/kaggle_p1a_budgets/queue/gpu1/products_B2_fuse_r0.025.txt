@@ -1,0 +1,109 @@
+
+===== 2026-11-27 19:29:30 start (GPU 1, attempt 1) =====
+[data] loading ogbn-products from /tmp/bl_data ...
+2026-11-27 19:30:09  [run] ogbn-products_bl2_fuse_scarce_k1_r0.025_per_period_sel-valid10_nofull_T100_s1  device=cuda:0  script 2026-11-27a  sources ['fuse']  warm-up 1..20
+2026-11-27 19:30:09  [data] ogbn-products: 2,449,029 nodes (0 context), 47 classes, 61,859,012 edges, features 100, arrival random, T=100, split per_period 1,469,417/244,905/734,707; valid from step 1, test from step 1
+2026-11-27 19:30:10  [no_full] the full-graph GCN is skipped: condensed graphs and label propagation only
+2026-11-27 19:30:11  [t=001w] n=24,491 lab=39 | feature s: fuse 0.70
+2026-11-27 19:30:12  [t=002w] n=48,981 lab=79 | feature s: fuse 0.24
+2026-11-27 19:30:13  [t=003w] n=73,471 lab=120 | feature s: fuse 0.40
+2026-11-27 19:30:15  [t=004w] n=97,962 lab=159 | feature s: fuse 0.54
+2026-11-27 19:30:16  [t=005w] n=122,452 lab=198 | feature s: fuse 0.70
+2026-11-27 19:30:18  [t=006w] n=146,942 lab=237 | feature s: fuse 0.88
+2026-11-27 19:30:20  [t=007w] n=171,433 lab=277 | feature s: fuse 1.07
+2026-11-27 19:30:22  [t=008w] n=195,923 lab=316 | feature s: fuse 1.28
+2026-11-27 19:30:25  [t=009w] n=220,413 lab=357 | feature s: fuse 1.49
+2026-11-27 19:30:35  [t=010w] n=244,903 lab=396 | unlab(219,872) acc G~/G: fuse   9.5/  -   lp  34.1 | feature s: fuse 1.71
+2026-11-27 19:30:38  [t=011w] n=269,394 lab=435 | feature s: fuse 1.96
+2026-11-27 19:30:41  [t=012w] n=293,884 lab=475 | feature s: fuse 2.22
+2026-11-27 19:30:45  [t=013w] n=318,374 lab=517 | feature s: fuse 2.47
+2026-11-27 19:30:49  [t=014w] n=342,865 lab=559 | feature s: fuse 2.76
+2026-11-27 19:30:54  [t=015w] n=367,355 lab=599 | feature s: fuse 3.05
+2026-11-27 19:30:58  [t=016w] n=391,845 lab=639 | feature s: fuse 3.37
+2026-11-27 19:31:04  [t=017w] n=416,335 lab=681 | feature s: fuse 3.68
+2026-11-27 19:31:09  [t=018w] n=440,826 lab=722 | feature s: fuse 4.03
+2026-11-27 19:31:15  [t=019w] n=465,316 lab=762 | feature s: fuse 4.35
+2026-11-27 19:34:06  [tune] ogbn-products|per_period|s1|fuse|k1|T100|r0.025|tw20: best {'alpha': 0.9, 'beta': 0.9, 'gamma': 0.9} (valid acc 0.1874; default coefficients 0.1769) in 149.8s
+2026-11-27 19:34:06  [t=020w] n=489,806 lab=803 | unlab(439,757) acc G~/G: fuse  17.5/  -   lp  45.3 | feature s: fuse 4.72
+2026-11-27 19:34:13  [t=021 ] n=514,297 lab=844 | feature s: fuse 5.02
+2026-11-27 19:34:20  [t=022 ] n=538,787 lab=886 | feature s: fuse 5.39
+2026-11-27 19:34:28  [t=023 ] n=563,277 lab=926 | feature s: fuse 5.77
+2026-11-27 19:34:36  [t=024 ] n=587,767 lab=965 | feature s: fuse 6.17
+2026-11-27 19:34:45  [t=025 ] n=612,258 lab=1,003 | feature s: fuse 6.59
+2026-11-27 19:34:54  [t=026 ] n=636,748 lab=1,041 | feature s: fuse 6.97
+2026-11-27 19:35:03  [t=027 ] n=661,238 lab=1,082 | feature s: fuse 7.45
+2026-11-27 19:35:13  [t=028 ] n=685,729 lab=1,124 | feature s: fuse 7.87
+2026-11-27 19:35:24  [t=029 ] n=710,219 lab=1,162 | feature s: fuse 8.32
+2026-11-27 19:36:01  [t=030 ] n=734,709 lab=1,200 | unlab(659,758) acc G~/G: fuse  24.5/  -   lp  50.0 | feature s: fuse 8.76
+2026-11-27 19:36:13  [t=031 ] n=759,199 lab=1,240 | feature s: fuse 9.25
+2026-11-27 19:36:25  [t=032 ] n=783,690 lab=1,281 | feature s: fuse 9.77
+2026-11-27 19:36:38  [t=033 ] n=808,180 lab=1,321 | feature s: fuse 10.26
+2026-11-27 19:36:51  [t=034 ] n=832,670 lab=1,362 | feature s: fuse 10.75
+2026-11-27 19:37:06  [t=035 ] n=857,161 lab=1,403 | feature s: fuse 11.25
+2026-11-27 19:37:20  [t=036 ] n=881,651 lab=1,444 | feature s: fuse 11.81
+2026-11-27 19:37:36  [t=037 ] n=906,141 lab=1,486 | feature s: fuse 12.53
+2026-11-27 19:37:52  [t=038 ] n=930,632 lab=1,525 | feature s: fuse 13.06
+2026-11-27 19:38:08  [t=039 ] n=955,122 lab=1,566 | feature s: fuse 13.59
+2026-11-27 19:39:06  [t=040 ] n=979,612 lab=1,607 | unlab(879,881) acc G~/G: fuse  30.5/  -   lp  53.2 | feature s: fuse 13.99
+2026-11-27 19:39:28  [t=041 ] n=1,004,102 lab=1,647 | feature s: fuse 12.93
+2026-11-27 19:39:51  [t=042 ] n=1,028,593 lab=1,689 | feature s: fuse 13.20
+2026-11-27 19:40:13  [t=043 ] n=1,053,083 lab=1,729 | feature s: fuse 12.92
+2026-11-27 19:40:37  [t=044 ] n=1,077,573 lab=1,769 | feature s: fuse 14.25
+2026-11-27 19:41:03  [t=045 ] n=1,102,064 lab=1,809 | feature s: fuse 14.32
+2026-11-27 19:41:28  [t=046 ] n=1,126,554 lab=1,849 | feature s: fuse 15.02
+2026-11-27 19:41:55  [t=047 ] n=1,151,044 lab=1,890 | feature s: fuse 15.99
+2026-11-27 19:42:23  [t=048 ] n=1,175,534 lab=1,929 | feature s: fuse 16.60
+2026-11-27 19:42:52  [t=049 ] n=1,200,025 lab=1,971 | feature s: fuse 17.43
+2026-11-27 19:43:42  [t=050 ] n=1,224,515 lab=2,011 | unlab(1,099,909) acc G~/G: fuse  35.7/  -   lp  56.1 | feature s: fuse 18.01
+2026-11-27 19:44:13  [t=051 ] n=1,249,005 lab=2,051 | feature s: fuse 18.31
+2026-11-27 19:44:44  [t=052 ] n=1,273,496 lab=2,091 | feature s: fuse 18.92
+2026-11-27 19:45:17  [t=053 ] n=1,297,986 lab=2,131 | feature s: fuse 19.87
+2026-11-27 19:45:50  [t=054 ] n=1,322,476 lab=2,170 | feature s: fuse 19.46
+2026-11-27 19:46:27  [t=055 ] n=1,346,966 lab=2,211 | feature s: fuse 20.79
+2026-11-27 19:47:04  [t=056 ] n=1,371,457 lab=2,252 | feature s: fuse 21.75
+2026-11-27 19:47:42  [t=057 ] n=1,395,947 lab=2,293 | feature s: fuse 22.80
+2026-11-27 19:48:22  [t=058 ] n=1,420,437 lab=2,336 | feature s: fuse 23.98
+2026-11-27 19:49:02  [t=059 ] n=1,444,928 lab=2,377 | feature s: fuse 24.77
+2026-11-27 19:50:11  [t=060 ] n=1,469,418 lab=2,418 | unlab(1,320,041) acc G~/G: fuse  38.8/  -   lp  57.0 | feature s: fuse 24.51
+2026-11-27 19:50:53  [t=061 ] n=1,493,908 lab=2,460 | feature s: fuse 25.26
+2026-11-27 19:51:37  [t=062 ] n=1,518,398 lab=2,500 | feature s: fuse 26.35
+2026-11-27 19:52:23  [t=063 ] n=1,542,889 lab=2,541 | feature s: fuse 27.59
+2026-11-27 19:53:10  [t=064 ] n=1,567,379 lab=2,581 | feature s: fuse 28.49
+2026-11-27 19:54:00  [t=065 ] n=1,591,869 lab=2,622 | feature s: fuse 28.23
+2026-11-27 19:54:49  [t=066 ] n=1,616,360 lab=2,663 | feature s: fuse 30.28
+2026-11-27 19:55:41  [t=067 ] n=1,640,850 lab=2,704 | feature s: fuse 31.41
+2026-11-27 19:56:33  [t=068 ] n=1,665,340 lab=2,746 | feature s: fuse 31.00
+2026-11-27 19:57:28  [t=069 ] n=1,689,831 lab=2,787 | feature s: fuse 32.81
+2026-11-27 19:58:59  [t=070 ] n=1,714,321 lab=2,827 | unlab(1,539,915) acc G~/G: fuse  41.6/  -   lp  58.4 | feature s: fuse 33.99
+2026-11-27 19:59:56  [t=071 ] n=1,738,811 lab=2,869 | feature s: fuse 34.25
+2026-11-27 20:00:54  [t=072 ] n=1,763,301 lab=2,910 | feature s: fuse 34.99
+2026-11-27 20:01:56  [t=073 ] n=1,787,792 lab=2,951 | feature s: fuse 36.95
+2026-11-27 20:02:57  [t=074 ] n=1,812,282 lab=2,992 | feature s: fuse 36.96
+2026-11-27 20:04:04  [t=075 ] n=1,836,772 lab=3,031 | feature s: fuse 38.51
+2026-11-27 20:05:08  [t=076 ] n=1,861,263 lab=3,072 | feature s: fuse 39.33
+2026-11-27 20:06:14  [t=077 ] n=1,885,753 lab=3,113 | feature s: fuse 40.40
+2026-11-27 20:07:23  [t=078 ] n=1,910,243 lab=3,156 | feature s: fuse 41.08
+2026-11-27 20:08:32  [t=079 ] n=1,934,733 lab=3,199 | feature s: fuse 41.19
+2026-11-27 20:10:29  [t=080 ] n=1,959,224 lab=3,239 | unlab(1,759,972) acc G~/G: fuse  43.0/  -   lp  59.3 | feature s: fuse 44.38
+2026-11-27 20:11:42  [t=081 ] n=1,983,714 lab=3,280 | feature s: fuse 44.86
+2026-11-27 20:12:58  [t=082 ] n=2,008,204 lab=3,321 | feature s: fuse 45.33
+2026-11-27 20:14:16  [t=083 ] n=2,032,695 lab=3,360 | feature s: fuse 47.63
+2026-11-27 20:15:34  [t=084 ] n=2,057,185 lab=3,401 | feature s: fuse 47.49
+2026-11-27 20:16:57  [t=085 ] n=2,081,675 lab=3,440 | feature s: fuse 49.17
+2026-11-27 20:18:20  [t=086 ] n=2,106,165 lab=3,480 | feature s: fuse 50.77
+2026-11-27 20:19:45  [t=087 ] n=2,130,656 lab=3,523 | feature s: fuse 51.68
+2026-11-27 20:21:12  [t=088 ] n=2,155,146 lab=3,564 | feature s: fuse 53.10
+2026-11-27 20:22:40  [t=089 ] n=2,179,636 lab=3,604 | feature s: fuse 53.73
+2026-11-27 20:25:07  [t=090 ] n=2,204,127 lab=3,644 | unlab(1,980,088) acc G~/G: fuse  45.2/  -   lp  59.8 | feature s: fuse 56.25
+2026-11-27 20:26:39  [t=091 ] n=2,228,617 lab=3,685 | feature s: fuse 55.76
+2026-11-27 20:28:12  [t=092 ] n=2,253,107 lab=3,725 | feature s: fuse 57.30
+2026-11-27 20:29:46  [t=093 ] n=2,277,597 lab=3,765 | feature s: fuse 57.13
+2026-11-27 20:31:24  [t=094 ] n=2,302,088 lab=3,804 | feature s: fuse 60.02
+2026-11-27 20:33:04  [t=095 ] n=2,326,578 lab=3,845 | feature s: fuse 59.48
+2026-11-27 20:34:45  [t=096 ] n=2,351,068 lab=3,887 | feature s: fuse 61.90
+2026-11-27 20:36:30  [t=097 ] n=2,375,559 lab=3,929 | feature s: fuse 64.51
+2026-11-27 20:38:18  [t=098 ] n=2,400,049 lab=3,968 | feature s: fuse 65.69
+2026-11-27 20:40:06  [t=099 ] n=2,424,539 lab=4,010 | feature s: fuse 65.58
+2026-11-27 20:43:05  [t=100 ] n=2,449,029 lab=4,052 | unlab(2,200,072) acc G~/G: fuse  47.1/  -   lp  60.1 | feature s: fuse 68.15
+2026-11-27 20:43:05  [done] ogbn-products_bl2_fuse_scarce_k1_r0.025_per_period_sel-valid10_nofull_T100_s1
+===== 2026-11-27 20:43:07 exit code 0 =====
